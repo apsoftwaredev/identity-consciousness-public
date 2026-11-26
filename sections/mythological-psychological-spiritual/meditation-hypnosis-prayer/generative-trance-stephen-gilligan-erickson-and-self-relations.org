@@ -1,0 +1,88 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81ba-aa46-ed8d9f551ad0
+:NOTION_ID: 424a657440a581baaa46ed8d9f551ad0
+:NOTION_URL: https://app.notion.com/p/424a657440a581baaa46ed8d9f551ad0
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
+:PRIVATE_TWIN: 424a6574-40a5-81fc-9057-f7ec66f693e2
+:PRIVATE_NOTION_ID: 424a657440a581fc9057f7ec66f693e2
+:SYNC_HASH: f3a68eab6e2c8a98
+:SYNC_SOURCE: notion
+:END:
+#+title: Generative Trance: Stephen Gilligan, Erickson and Self-Relations
+#+filetags: :public:Mythological_Psychological_and_Spiritual:Psychology:Clinical_Psychology_and_Mental_Health:Hypnosis_and_Trance:Creativity:Self_and_Identity:Mental_Health:Embodied_and_Enactive_Mind:Spirituality:Sub_subtopic:
+#+date: [2026-11-26 Thu 00:20]
+#+language: en
+#+startup: overview
+
+*Version 1.0 · Last public update Nov 26, 2026, 12:20 AM PT ·* [[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][*Version history*]]
+
+Part of [[id:41ea6574-40a5-8154-8b31-c4f8f2788c77][Meditation, Hypnosis, Prayer]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+Generative trance is the name Stephen Gilligan (PhD, psychologist) gives to his approach to trance and change. Gilligan studied with Milton H. Erickson and Gregory Bateson in the 1970s while a student at the University of California, Santa Cruz. He describes three "generations" of Western trance work: (1) traditional, authoritarian hypnosis, where the hypnotist controls a passive subject; (2) Ericksonian hypnosis, where the therapist cooperates with and "utilizes" the client's own unconscious resources; and (3) generative trance, where the person is an active, conscious partner who blends a relaxed, centred body with a creative mind to bring something new into the world ([Gilligan, "What is Generative Trance?"](https://www.youtube.com/watch?v=si7pqAO1axQ)). This page summarises the ideas, their link to Erickson and to Gilligan's "self-relations" psychotherapy, and the state of the evidence. Related: [[id:424a6574-40a5-81b8-a44b-c114f2c8fdb6][Hypnosis and Consciousness Research]].
+
+* Key ideas (as Gilligan describes them)
+
+- *The cooperation principle.* Trance comes from cooperation, not control: the therapist follows and joins the client's patterns before leading. Source: Gilligan, /Therapeutic Trances: The Cooperation Principle in Ericksonian Hypnotherapy/ (Brunner/Mazel, 1987).
+- *Three minds.* Gilligan speaks of a somatic mind (the body and its centre), a cognitive mind (language and planning), and a field mind (the wider relational and cultural field). Creative states connect all three.
+- *COACH versus CRASH states.* A creative "COACH" state (Centred, Open, Aware, Connected, Holding) is contrasted with a reactive "CRASH" state (Contracted, Reactive, Analysis paralysis, Separated, Hurt/Hostile). Source: Gilligan and Dilts, /The Hero's Journey/ (Crown House, 2009) and /Generative Coaching, Vol. 1/ (2021).
+- *Self-relations.* In self-relations psychotherapy, symptoms are treated as parts of experience that need a relationship of "sponsorship" (attentive, kind, skilled presence) rather than suppression. Source: Gilligan, /The Courage to Love: Principles and Practices of Self-Relations Psychotherapy/ (Norton, 1997) and /The Legacy of Milton H. Erickson/ (Zeig, Tucker and Theisen, 2002).
+- *Creative flow.* Generative trance is described as a state of creative flow in which a person can hold opposites and imagine new identities. Source: Gilligan, /Generative Trance: The Experience of Creative Flow/ (Crown House, 2012). Compare Csikszentmihalyi, /Flow/ (1990).
+
+* How it ties to Erickson and to consciousness research
+
+- Erickson's "utilization" and indirect suggestion are the second generation that generative trance builds on (see the Erickson section of [[id:424a6574-40a5-81b8-a44b-c114f2c8fdb6][Hypnosis and Consciousness Research]]).
+- Gilligan's "somatic mind" and "field mind" overlap with embodied and enactive views of mind (see the [[id:424a6574-40a5-8176-8c33-ccbc3ca749c2][Embodied and Enactive Mind]] tag) and with Daniel's [[id:424a6574-40a5-81e1-91ae-e9f1a87fba72][bubble of awareness]] working concept, although Gilligan does not use that phrase.
+- The idea that a calm, centred body supports flexible thinking is compatible with research on top-down regulation in hypnosis ([Terhune et al., 2017](https://doi.org/10.1016/j.neubiorev.2017.02.002)), but that research does not test generative trance itself.
+
+* State of the evidence (please read)
+
+Generative trance and self-relations are clinical and coaching frameworks. We found no randomised controlled trials of generative trance as such. The evidence base is Gilligan's books, case material and training experience. Controlled evidence exists for clinical hypnosis in general, for example for pain ([Thompson et al., 2019](https://doi.org/10.1016/j.neubiorev.2019.02.013)). Treat claims about specific techniques as practitioner knowledge, not established science. Note also: Stephen Gilligan, the psychologist, is a different person from Carol Gilligan, the ethicist (see [[id:424a6574-40a5-81b2-933b-e409a95a50f7][Carol Gilligan and the Ethics of Care]]).
+
+* Starter readings
+
+- Gilligan, S. (1987). /Therapeutic Trances: The Cooperation Principle in Ericksonian Hypnotherapy/. Brunner/Mazel.
+- Gilligan, S. (1997). /The Courage to Love: Principles and Practices of Self-Relations Psychotherapy/. Norton.
+- Gilligan, S. (2012). /Generative Trance: The Experience of Creative Flow/. Crown House.
+- Gilligan, S., and Dilts, R. (2009). /The Hero's Journey: A Voyage of Self-Discovery/. Crown House.
+- Dilts, R., and Gilligan, S. (2021). /Generative Coaching, Volume 1/. International Association for Generative Change.
+- Author site: [stephengilligan.com](https://www.stephengilligan.com/). Erickson context: [Milton H. Erickson Foundation](https://www.erickson-foundation.org/).
+
+* Lectures (YouTube, checked)
+
+- Stephen Gilligan, [What is Generative Trance? The 3 generations of Western trance work](https://www.youtube.com/watch?v=si7pqAO1axQ) (his own channel).
+- Stephen Gilligan, [An exploration of the principles of Generative Trance](https://www.youtube.com/watch?v=J2o_seXeJJw).
+- Stephen Gilligan and Robert Dilts, [Helping Yourself Helping Others](https://www.youtube.com/watch?v=axw2N4IMBlg).
+- Background: [Milton H. Erickson: Going into Trance](https://www.youtube.com/watch?v=HywhydYzMdc), Milton H. Erickson Foundation.
+
+* Tags and cross-references
+
+[[id:424a6574-40a5-81ec-a6c9-d65b71b18956][Hypnosis and Trance]] · [[id:41ea6574-40a5-8129-9320-edbb22dbd70a][Creativity]] · [[id:41ea6574-40a5-8147-9b88-c907fa4e16f2][Self and Identity]] · [[id:41ea6574-40a5-814c-ba7a-e1e71d09fbee][Mental Health]] · [[id:424a6574-40a5-8176-8c33-ccbc3ca749c2][Embodied and Enactive Mind]] · [[id:41ea6574-40a5-812f-876e-fb12c522b501][Spirituality]]. See also: [[id:424a6574-40a5-81b8-a44b-c114f2c8fdb6][Hypnosis and Consciousness Research]], [[id:41ea6574-40a5-812c-b067-f86006acf0bd][Ego States]], [[id:41ea6574-40a5-816c-af06-d2e8dca6a1bb][Engaged Flow]], [[id:41ea6574-40a5-8137-8b40-dd7ab46c4c09][Creativity]].
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research thread on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: Stephen Gilligan's books (1987, 1997, 2012), Gilligan and Dilts (2009, 2021), The Legacy of Milton H. Erickson (2002); stephengilligan.com; Milton H. Erickson Foundation; Csikszentmihalyi (1990); Terhune et al. (2017); Thompson et al. (2019); videos from Stephen Gilligan's own channel and the Milton H. Erickson Foundation.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+** AI tools disclosure
+
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 26, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref).
+- Summaries are general AI-prepared overviews of published work, not Daniel's own views, except where a section is marked as Daniel's working concept.
+
+* Français / French :french:
+*Résumé.* La « transe générative » est l'approche de Stephen Gilligan (psychologue), élève de Milton H. Erickson et de Gregory Bateson dans les années 1970. Il décrit trois générations du travail de transe en Occident : (1) l'hypnose traditionnelle et autoritaire ; (2) l'hypnose ericksonienne, coopérative, qui « utilise » les ressources inconscientes du patient ; (3) la transe générative, où la personne est un partenaire actif et conscient qui unit un corps centré et un esprit créatif.
+
+*Idées clés.* Le principe de coopération (Therapeutic Trances, 1987) ; trois « esprits » : somatique, cognitif et de champ ; l'état COACH (centré, ouvert, attentif, connecté, contenant) opposé à l'état CRASH (contracté, réactif, paralysie de l'analyse, séparé, blessé/hostile) ; la psychothérapie des « relations à soi » (The Courage to Love, 1997), où les symptômes appellent une présence bienveillante plutôt qu'une suppression ; la transe comme flux créatif (Generative Trance, 2012).
+
+*Preuves.* Il s'agit de cadres cliniques et de coaching ; nous n'avons trouvé aucun essai contrôlé sur la transe générative en tant que telle. Les preuves contrôlées concernent l'hypnose clinique en général. Stephen Gilligan (psychologue) n'est pas Carol Gilligan (éthicienne).
+
+Lectures et conférences : voir les listes ci-dessus (en anglais).
+
+** Provenance et outils d'IA (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source (voir la liste ci-dessus). Outils d'IA : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion le 26 novembre 2026 ; tous les liens ont été vérifiés (HTTP, oEmbed YouTube, Crossref). Les résumés sont des aperçus préparés par l'IA, pas les opinions de Daniel, sauf indication contraire. Relecture humaine : en attente de Daniel. Contact : DanBoice@adaptivephilosophy.foundation.

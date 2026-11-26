@@ -3,8 +3,8 @@
 :NOTION_ID: 41ea657440a5811c8406dfb3d9256039
 :NOTION_URL: https://app.notion.com/p/41ea657440a5811c8406dfb3d9256039
 :VISIBILITY: public
-:VERSION: 1.0
-:LAST_UPDATE: [2026-11-19 Thu 17:07]
+:VERSION: 1.1
+:LAST_UPDATE: [2026-11-25 Wed 23:46]
 :PRIVATE_TWIN: 41da6574-40a5-812b-9e54-cf2231ad28e9
 :PRIVATE_NOTION_ID: 41da657440a5812b9e54cf2231ad28e9
 :SLUG: consciousness
@@ -12,12 +12,12 @@
 :ROAM_TITLE: IC/Consciousness/Consciousness
 :SITE_URL: https://research.dan.credit/consciousness/consciousness
 :FIRESTORE_PATH: ic_public/root/byPath/consciousness~consciousness
-:SYNC_HASH: 813be05a9304c3a7
+:SYNC_HASH: 91ef9fc9ff232541
 :SYNC_SOURCE: notion
 :END:
 #+title: Consciousness
 #+filetags: :public:Consciousness:Philosophy_of_Mind:Section:
-#+date: [2026-11-19 Thu 17:07]
+#+date: [2026-11-25 Wed 23:46]
 #+language: en
 #+startup: overview
 
@@ -39,6 +39,7 @@ Consciousness is the fact of subjective experience: what it is like to see, feel
 - [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]] (landing page of this map)
 - [[https://app.notion.com/p/411a657440a581eca219f51cfc089bd5][Thread: Consciousness & philosophy of mind]] (public research thread)
 - [[https://app.notion.com/p/411a657440a581029bb3d5d17325feaa][Research Threads (map of my mind)]] (public map of research threads)
+- [[id:424a6574-40a5-8169-82de-f52026892d29][Consciousness Research Directory]] (new, Nov 25, 2026: state of the field, current thinkers, study plans, reading lists, SEP/IEP/PhilPapers references, logical fallacies, tag guide)
 
 -----
 
@@ -56,7 +57,7 @@ Penseurs et philosophes essentiels :
 - *William James* : Psychologue et philosophe ; « courant de conscience », Principes de psychologie (1890), Les formes multiples de l'expérience religieuse (1902).
 - *Daniel Dennett* : Philosophe ; La conscience expliquée (1991) et l'expérience de pensée « Où suis-je ? » (1978).
 
-Lectures recommandées (pages publiques, titres conservés tels quels) : Identity and Consciousness: Public Research Map ; Thread: Consciousness & philosophy of mind ; Research Threads (map of my mind).
+Lectures recommandées (pages publiques, titres conservés tels quels) : Identity and Consciousness: Public Research Map ; Thread: Consciousness & philosophy of mind ; Research Threads (map of my mind) ; Consciousness Research Directory (nouveau, 25 novembre 2026).
 
 
 Mise en page préparée avec Cadmus (assistant IA) le 19 novembre 2026 à partir de la carte Roam de Daniel ; les sujets et les idées sont ceux de Daniel Bryan Boice. Les résumés et les listes de penseurs sont des aperçus généraux préparés par l'IA, et non les opinions de Daniel.

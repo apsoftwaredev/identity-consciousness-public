@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81a3-9d17-fbbfa77e99f5
+:NOTION_ID: 424a657440a581a39d17fbbfa77e99f5
+:NOTION_URL: https://app.notion.com/p/424a657440a581a39d17fbbfa77e99f5
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: 50f28654fc201d10
+:SYNC_SOURCE: notion
+:END:
+#+title: Argument and Reasoning
+#+filetags: :Tag:Argument_and_Reasoning:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Argumentation et raisonnement

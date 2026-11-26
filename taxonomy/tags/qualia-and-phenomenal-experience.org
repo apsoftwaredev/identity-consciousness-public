@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-8170-aa41-d2978e25ecfe
+:NOTION_ID: 424a657440a58170aa41d2978e25ecfe
+:NOTION_URL: https://app.notion.com/p/424a657440a58170aa41d2978e25ecfe
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: d32c3d75697946c7
+:SYNC_SOURCE: notion
+:END:
+#+title: Qualia and Phenomenal Experience
+#+filetags: :Tag:Qualia_and_Phenomenal_Experience:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Qualia et expérience phénoménale

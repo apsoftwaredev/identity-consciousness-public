@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-8136-92c1-dee242ab459a
+:NOTION_ID: 424a657440a5813692c1dee242ab459a
+:NOTION_URL: https://app.notion.com/p/424a657440a5813692c1dee242ab459a
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: d44fa5f4d4095b27
+:SYNC_SOURCE: notion
+:END:
+#+title: Justice and Social Contract
+#+filetags: :Tag:Justice_and_Social_Contract:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Justice et contrat social

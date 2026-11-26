@@ -3,8 +3,8 @@
 :NOTION_ID: 41ea657440a581548b31c4f8f2788c77
 :NOTION_URL: https://app.notion.com/p/41ea657440a581548b31c4f8f2788c77
 :VISIBILITY: public
-:VERSION: 1.0
-:LAST_UPDATE: [2026-11-19 Thu 17:07]
+:VERSION: 1.1
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 41da6574-40a5-81e1-bee5-d5561c700b1c
 :PRIVATE_NOTION_ID: 41da657440a581e1bee5d5561c700b1c
 :SLUG: meditation-hypnosis-prayer
@@ -12,12 +12,12 @@
 :ROAM_TITLE: IC/Mythological, Psychological, and Spiritual/Meditation, Hypnosis, Prayer
 :SITE_URL: https://research.dan.credit/mythological-psychological-spiritual/meditation-hypnosis-prayer
 :FIRESTORE_PATH: ic_public/root/byPath/mythological-psychological-spiritual~meditation-hypnosis-prayer
-:SYNC_HASH: 8feb9033e34a661b
+:SYNC_HASH: e3b43baf267d6335
 :SYNC_SOURCE: notion
 :END:
 #+title: Meditation, Hypnosis, Prayer
 #+filetags: :public:Mythological_Psychological_and_Spiritual:Psychology:Consciousness:Spirituality:Subtopic:
-#+date: [2026-11-19 Thu 17:07]
+#+date: [2026-11-26 Thu 00:20]
 #+language: en
 #+startup: overview
 
@@ -40,6 +40,8 @@ This topic covers meditation, hypnosis, and prayer as practices that change atte
 - [[https://app.notion.com/p/411a657440a581eca219f51cfc089bd5][Thread: Consciousness & philosophy of mind]] (public research thread)
 - [[https://app.notion.com/p/411a657440a58188b2c2e73a7b74b527][Thread: The Bigger Picture (spirituality & Eastern philosophy)]] (public research thread)
 - [[https://app.notion.com/p/411a657440a581029bb3d5d17325feaa][Research Threads (map of my mind)]] (public map of research threads)
+- [[id:424a6574-40a5-81b8-a44b-c114f2c8fdb6][Hypnosis and Consciousness Research]] (new, Nov 26, 2026: theories, brain findings and the Erickson line)
+- [[id:424a6574-40a5-81ba-aa46-ed8d9f551ad0][Generative Trance: Stephen Gilligan, Erickson and Self-Relations]] (new, Nov 26, 2026: Stephen Gilligan's approach, Erickson and self-relations)
 
 -----
 
@@ -56,7 +58,7 @@ Penseurs et philosophes essentiels :
 - *Milton Erickson* : Psychiatre (penseur clé du domaine) ; l'hypnose ericksonienne.
 - *Jon Kabat-Zinn* : Scientifique (penseur clé du domaine) ; la réduction du stress basée sur la pleine conscience.
 
-Lectures recommandées (pages publiques, titres conservés tels quels) : Mythological, Psychological, and Spiritual ; Thread: Medical hypnosis & mind-body healing ; Thread: Consciousness & philosophy of mind ; Thread: The Bigger Picture (spirituality & Eastern philosophy) ; Research Threads (map of my mind).
+Lectures recommandées (pages publiques, titres conservés tels quels) : Mythological, Psychological, and Spiritual ; Thread: Medical hypnosis & mind-body healing ; Thread: Consciousness & philosophy of mind ; Thread: The Bigger Picture (spirituality & Eastern philosophy) ; Research Threads (map of my mind) ; Hypnosis and Consciousness Research (nouveau, 26 novembre 2026 : théories, cerveau et lignée d'Erickson) ; Generative Trance: Stephen Gilligan, Erickson and Self-Relations (nouveau, 26 novembre 2026 : l'approche de Stephen Gilligan, Erickson et les relations à soi).
 
 
 Mise en page préparée avec Cadmus (assistant IA) le 19 novembre 2026 à partir de la carte Roam de Daniel ; les sujets et les idées sont ceux de Daniel Bryan Boice. Les résumés et les listes de penseurs sont des aperçus généraux préparés par l'IA, et non les opinions de Daniel.

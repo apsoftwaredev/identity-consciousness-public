@@ -1,0 +1,95 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81b2-933b-e409a95a50f7
+:NOTION_ID: 424a657440a581b2933be409a95a50f7
+:NOTION_URL: https://app.notion.com/p/424a657440a581b2933be409a95a50f7
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
+:PRIVATE_TWIN: 424a6574-40a5-8165-9d6c-e08bfa8564c3
+:PRIVATE_NOTION_ID: 424a657440a581659d6ce08bfa8564c3
+:SYNC_HASH: 8ba36a383b6f9fee
+:SYNC_SOURCE: notion
+:END:
+#+title: Carol Gilligan and the Ethics of Care
+#+filetags: :public:Ethics:Ethics_and_Virtue:Psychology:Ethics_of_Care:Virtue:Emotion:Community:Development_and_Learning:Society_and_Politics:Subtopic:
+#+date: [2026-11-26 Thu 00:20]
+#+language: en
+#+startup: overview
+
+*Version 1.0 · Last public update Nov 26, 2026, 12:20 AM PT ·* [[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][*Version history*]]
+
+Part of [[id:41ea6574-40a5-8178-afb4-cd5cd9ddc40c][Ethics]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+Carol Gilligan (born 1936), a psychologist who worked with Lawrence Kohlberg at Harvard, argued in /In a Different Voice/ (1982) that standard theories of moral development heard only one "voice": a voice of justice, rights and impartial rules. Interviewing women about real decisions, she heard a second voice, a voice of *care*, which asks how to respond to particular people in relationships and how to avoid hurting and abandoning anyone. Her work started the *ethics of care*, developed by Nel Noddings, Joan Tronto, Virginia Held, Eva Feder Kittay and others. Main references: [IEP: Care Ethics](https://iep.utm.edu/care-eth/) (Sander-Staudt), [SEP: Feminist Ethics](https://plato.stanford.edu/entries/feminism-ethics/), [PhilPapers: Ethics of Care](https://philpapers.org/browse/ethics-of-care).
+
+* Key ideas
+
+- *Two moral orientations.* The justice orientation reasons from rights, fairness and universal principles; the care orientation reasons from relationships, needs and responsibility. Gilligan presented them as different, not as higher and lower stages.
+- *Critique of Kohlberg.* Kohlberg's stage scale had been built mainly from interviews with boys and men, and tended to score care-based reasoning lower. Gilligan argued this was a bias in the theory, not a deficit in the people.
+- *Relationships are basic.* Persons are interdependent from the start; dependency (as child, patient, elder, carer) is a normal part of life, not an exception (Kittay, /Love's Labor/, 1999).
+- *Caring as practice.* Tronto (/Moral Boundaries/, 1993) lists four phases of care: caring about (noticing need), taking care of (responsibility), care-giving (competence), care-receiving (responsiveness). Noddings (/Caring/, 1984) stresses engrossment and receptive attention to the one cared for.
+- *Care and politics.* Held (/The Ethics of Care/, 2006) and Tronto argue that care is a political value too: who does caring work, and who pays for it, are questions of justice.
+- *Later Gilligan.* In /Joining the Resistance/ (2011) and later work, Gilligan frames care ethics as a human (not just female) ethic, and patriarchy as what silences the caring voice.
+
+* Debate and evidence
+
+| Point | Source |
+| ----- | ----- |
+| Reviews found little or no overall sex difference in Kohlberg scores. | [Walker, 1984](https://doi.org/10.2307/1130121) |
+| A meta-analysis found small differences in orientation (women slightly more care, men slightly more justice), smaller than the popular story suggests. | [Jaffee and Hyde, 2000](https://doi.org/10.1037/0033-2909.126.5.703) |
+| Some feminists worried that linking care to women could reinforce stereotypes; Gilligan replied that the point is the voice, not the gender. | [IEP: Care Ethics](https://iep.utm.edu/care-eth/) |
+| Is care a full ethical theory or a virtue within other theories? Michael Slote argues for a care-based ethics grounded in empathy (/The Ethics of Care and Empathy/, 2007). | [SEP: Feminist Ethics](https://plato.stanford.edu/entries/feminism-ethics/) |
+| Can care and justice be combined? Many now hold that each needs the other (Held, 2006; Kittay's critique of Rawls). | See [[id:424a6574-40a5-8169-9eb5-fb468c939984][Rawls's Original Position]] |
+
+* Connections in this map
+
+- *With justice.* Rawls's veil of ignorance asks what is fair to anyone; care ethics asks what this person needs from me now. See [[id:424a6574-40a5-8169-9eb5-fb468c939984][Rawls's Original Position]].
+- *With non-dual ethics.* Both reject the picture of isolated, self-sufficient selves; care ethics does it through relationship, non-dual ethics through metaphysics. See [[id:424a6574-40a5-816f-9c07-ceb6e4d30317][Non-Dual Ethics]].
+- *Name check.* Carol Gilligan (ethics of care) is a different person from Stephen Gilligan (generative trance; see [[id:424a6574-40a5-81ba-aa46-ed8d9f551ad0][Generative Trance]]).
+
+* Starter readings
+
+- Gilligan, C. (1982/1993). /In a Different Voice: Psychological Theory and Women's Development/. Harvard University Press.
+- Noddings, N. (1984). /Caring: A Feminine Approach to Ethics and Moral Education/. University of California Press.
+- Tronto, J. (1993). /Moral Boundaries: A Political Argument for an Ethic of Care/. Routledge.
+- Held, V. (2006). /The Ethics of Care: Personal, Political, and Global/. Oxford University Press.
+- Kittay, E. F. (1999). /Love's Labor: Essays on Women, Equality, and Dependency/. Routledge.
+- Gilligan, C. (2011). /Joining the Resistance/. Polity.
+
+* Lectures (YouTube, checked)
+
+- [Carol Gilligan on Women and Moral Development](https://www.youtube.com/watch?v=2W_9MozRoKE), Big Think.
+- Carol Gilligan, ["Moral Injury and the Ethics of Care"](https://www.youtube.com/watch?v=axTmbbXPJ8g), Fundació Grífols.
+
+* Tags and cross-references
+
+[[id:424a6574-40a5-81ca-8648-c4fa55472562][Ethics of Care]] · [[id:41ea6574-40a5-819b-b732-e9a3d08305c7][Ethics]] · [[id:41ea6574-40a5-812e-9cb7-e44528986ee0][Virtue]] · [[id:41ea6574-40a5-8116-ac5f-d96dc37d045f][Emotion]] · [[id:41ea6574-40a5-816a-a51b-fe28850fbcd1][Community]] · [[id:41ea6574-40a5-81b7-99f1-c077ab04366c][Development and Learning]] · [[id:41ea6574-40a5-81fd-8ea0-dd1749dc2d05][Society and Politics]]. See also: [[id:41ea6574-40a5-8111-9708-ea45ff11f8e9][Helping Others]], [[id:41ea6574-40a5-81af-acc0-eca6b9e87f47][Empathy and Emotional Intelligence]], [[id:41ea6574-40a5-8192-ab01-ca713c65bf45][Family Systems]], [[id:41ea6574-40a5-8136-b2b8-e79e45886229][Growth and Psychological Development]].
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research thread on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: IEP 'Care Ethics' (Sander-Staudt); SEP 'Feminist Ethics'; PhilPapers 'Ethics of Care'; Gilligan (1982, 2011); Noddings (1984); Tronto (1993); Held (2006); Kittay (1999); Slote (2007); Walker (1984); Jaffee and Hyde (2000); videos from Big Think and Fundació Grífols.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+** AI tools disclosure
+
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 26, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref).
+- Summaries are general AI-prepared overviews of published work, not Daniel's own views, except where a section is marked as Daniel's working concept.
+
+* Français / French :french:
+*Résumé.* Carol Gilligan (née en 1936), psychologue et collègue de Lawrence Kohlberg à Harvard, soutient dans /Une voix différente/ (1982) que les théories du développement moral n'entendaient qu'une voix : celle de la justice, des droits et des règles impartiales. En interrogeant des femmes sur des décisions réelles, elle entend une seconde voix, celle du *soin* (care), qui demande comment répondre à des personnes précises dans des relations, sans blesser ni abandonner personne. Son travail lance l'*éthique du care* (Noddings, Tronto, Held, Kittay).
+
+*Idées clés.* Deux orientations morales, différentes et non hiérarchisées ; critique du biais de l'échelle de Kohlberg ; la dépendance comme part normale de la vie (Kittay) ; les quatre phases du soin selon Tronto ; l'attention réceptive (Noddings) ; le care comme valeur politique (Held, Tronto) ; plus tard, Gilligan présente le care comme une éthique humaine, non seulement féminine.
+
+*Débat.* Walker (1984) ne trouve guère de différence de sexe dans les scores de Kohlberg ; la méta-analyse de Jaffee et Hyde (2000) montre de petites différences d'orientation ; certaines féministes craignent un renforcement des stéréotypes ; on discute si le care est une théorie complète ou une vertu (Slote, 2007) ; beaucoup pensent aujourd'hui que justice et care ont besoin l'un de l'autre.
+
+*Attention aux noms.* Carol Gilligan (éthique du care) n'est pas Stephen Gilligan (transe générative).
+
+Lectures et conférences : voir les listes ci-dessus (en anglais).
+
+** Provenance et outils d'IA (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source (voir la liste ci-dessus). Outils d'IA : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion le 26 novembre 2026 ; tous les liens ont été vérifiés (HTTP, oEmbed YouTube, Crossref). Les résumés sont des aperçus préparés par l'IA, pas les opinions de Daniel, sauf indication contraire. Relecture humaine : en attente de Daniel. Contact : DanBoice@adaptivephilosophy.foundation.

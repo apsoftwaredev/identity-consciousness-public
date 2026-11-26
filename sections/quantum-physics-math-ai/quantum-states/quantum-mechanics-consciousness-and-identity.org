@@ -1,0 +1,101 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-8191-a619-c40e8c2c408c
+:NOTION_ID: 424a657440a58191a619c40e8c2c408c
+:NOTION_URL: https://app.notion.com/p/424a657440a58191a619c40e8c2c408c
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
+:PRIVATE_TWIN: 424a6574-40a5-81f0-aa08-c4b8ea6eeaab
+:PRIVATE_NOTION_ID: 424a657440a581f0aa08c4b8ea6eeaab
+:SYNC_HASH: b2b851e91b15f3da
+:SYNC_SOURCE: notion
+:END:
+#+title: Quantum Mechanics, Consciousness and Identity
+#+filetags: :public:Quantum_Physics_Mathematics_and_Statistics_Data_:Science_Mathematics_and_Computing:Philosophy_of_Mind:Metaphysics_and_Epistemology:Quantum_Mind:Quantum_Physics:Consciousness:Self_and_Identity:Philosophy_of_Science:Hard_Problem:Reality:Sub_subtopic:
+#+date: [2026-11-26 Thu 00:20]
+#+language: en
+#+startup: overview
+
+*Version 1.0 · Last public update Nov 26, 2026, 12:20 AM PT ·* [[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][*Version history*]]
+
+Part of [[id:41ea6574-40a5-8130-8a46-d40b0ccae903][Quantum States]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+Quantum mechanics is the most accurate physical theory we have, but what it says about reality is disputed: this is the "measurement problem" ([SEP: Measurement in Quantum Theory](https://plato.stanford.edu/entries/qt-measurement/)). Since the 1930s some physicists and philosophers have suggested that consciousness and quantum theory are linked, either because the mind causes measurement outcomes, or because the brain uses quantum effects. This page sets out the main proposals fairly, with the strongest criticisms, and marks what is *mainstream*, *minority* or *speculative*. It also asks what quantum theory implies for personal identity. Main overview: [SEP: Quantum Approaches to Consciousness](https://plato.stanford.edu/entries/qt-consciousness/) (Atmanspacher).
+
+* The measurement problem in one paragraph
+
+The Schrödinger equation lets a system be in a superposition of possibilities, but every measurement shows one definite result. Interpretations differ on why: the wave function "collapses" (Copenhagen; [collapse theories](https://plato.stanford.edu/entries/qm-collapse/)); there are hidden particle positions ([Bohmian mechanics](https://plato.stanford.edu/entries/qm-bohm/)); all outcomes occur in branching worlds ([Everett / many worlds](https://plato.stanford.edu/entries/qm-everett/)); facts are relative to systems ([relational QM](https://plato.stanford.edu/entries/qm-relational/)); or the quantum state is an agent's belief ([QBism](https://plato.stanford.edu/entries/quantum-bayesian/)). Overviews: [SEP: Philosophical Issues in Quantum Theory](https://plato.stanford.edu/entries/qt-issues/), [IEP: Interpretations of Quantum Mechanics](https://iep.utm.edu/int-qm/).
+
+* Proposals linking quantum theory and consciousness
+
+| Proposal | Claim | Status and main criticism |
+| ----- | ----- | ----- |
+| *von Neumann–London–Bauer–Wigner* | The chain of measurement can be cut anywhere; it ends in the observer's consciousness, which causes collapse. von Neumann (1932), London and Bauer (1939), Wigner, "Remarks on the mind-body question" (1961). | *Minority.* Wigner later dropped the view. Critics ask what counted as an observer before minds existed. Chalmers and McQueen (2022) revived a testable version combined with IIT ([arXiv:2105.02314](https://arxiv.org/abs/2105.02314)). |
+| *Orch-OR (Penrose–Hameroff)* | Consciousness consists of moments of "objective reduction" of quantum states in neuronal microtubules, orchestrated by biology; Penrose links this to non-computable understanding (Gödel). [Hameroff and Penrose, 2014](https://doi.org/10.1016/j.plrev.2013.08.002). | *Minority, contested.* [Tegmark (2000)](https://doi.org/10.1103/PhysRevE.61.4194) estimated decoherence times far too short for brain function; [Hagan, Hameroff and Tuszynski (2002)](https://doi.org/10.1103/PhysRevE.65.061901) replied with longer estimates. An underground experiment ruled out the simplest version of the Diósi–Penrose collapse model ([Donadi et al., 2021](https://doi.org/10.1038/s41567-020-1008-4)). Supporters cite microtubule energy migration ([Kalra et al., 2023](https://doi.org/10.1021/acscentsci.2c01114)) and a rat study where a microtubule-stabilising drug delayed anaesthetic unconsciousness ([Khan et al., 2024](https://doi.org/10.1523/ENEURO.0291-24.2024)); these are suggestive, not a test of Orch-OR itself. |
+| *Stapp's quantum Zeno mind* | Mental effort holds brain states in place through repeated "observation". Stapp, /Mind, Matter and Quantum Mechanics/ (1993). | *Speculative.* Same decoherence objections. |
+| *Decoherence-based views* | Interaction with the environment makes superpositions practically invisible, explaining classical appearance without consciousness ([Zurek, 2003](https://doi.org/10.1103/RevModPhys.75.715); [SEP: Decoherence](https://plato.stanford.edu/entries/qm-decoherence/)). | *Mainstream physics.* Decoherence does not by itself solve the measurement problem, but removes most of the motivation for consciousness-caused collapse. |
+| *QBism* | The quantum state expresses an agent's degrees of belief about future experiences; measurement is an agent's action ([Fuchs, Mermin and Schack, 2014](https://doi.org/10.1119/1.4874855)). | *Respected interpretation, minority.* It gives the experiencing agent a central role but does not say consciousness causes anything physical. Critics say it is too subjective. |
+| *Wigner's friend, new versions* | Thought experiments and small optical tests suggest that different observers may not share absolute facts ([Frauchiger and Renner, 2018](https://doi.org/10.1038/s41467-018-05739-8); [Proietti et al., 2019](https://doi.org/10.1126/sciadv.aaw9832)). | *Active research.* The "observers" in the experiments are photons, not conscious beings; the results constrain interpretations, not theories of mind. |
+
+* Quantum theory and personal identity
+
+- *Many worlds.* If Everett is right, a person branches at each measurement. Who is "you" after branching? See [SEP: Many-Worlds Interpretation](https://plato.stanford.edu/entries/qm-manyworlds/) and [SEP: Personal Identity](https://plato.stanford.edu/entries/identity-personal/); compare Parfit, /Reasons and Persons/ (1984), on fission.
+- *No-cloning.* An unknown quantum state cannot be copied ([Wootters and Zurek, 1982](https://doi.org/10.1038/299802a0)). If a person's identity depended on quantum states (as Orch-OR suggests), perfect "uploading" or duplication would be impossible; if it does not, the theorem is irrelevant to identity.
+- *Relational and QBist views* make facts relative to observers or agents, which fits a perspectival picture of the self, and connects with Daniel's [[id:424a6574-40a5-81e1-91ae-e9f1a87fba72][bubble of awareness]] working concept.
+
+* How to read claims about "quantum consciousness"
+
+- Ask which interpretation the claim needs, and whether physicists who hold that interpretation agree.
+- Separate the physics (decoherence times, collapse tests) from the philosophy (why there is experience at all, see [[id:424a6574-40a5-81c7-84c0-c98fd012c536][Hard Problem]]).
+- Popular claims that "the observer creates reality" usually rely on the minority von Neumann–Wigner reading. Flag them as contested.
+
+* Starter readings
+
+- Atmanspacher, H. [Quantum Approaches to Consciousness](https://plato.stanford.edu/entries/qt-consciousness/), SEP.
+- Myrvold, W. [Philosophical Issues in Quantum Theory](https://plato.stanford.edu/entries/qt-issues/), SEP.
+- Penrose, R. (1994). /Shadows of the Mind/. Oxford University Press.
+- Hameroff, S., and Penrose, R. (2014). [Consciousness in the universe: a review of the 'Orch OR' theory](https://doi.org/10.1016/j.plrev.2013.08.002). /Physics of Life Reviews/, 11(1).
+- Tegmark, M. (2000). [Importance of quantum decoherence in brain processes](https://doi.org/10.1103/PhysRevE.61.4194). /Physical Review E/, 61.
+- Gao, S. (ed.) (2022). /Consciousness and Quantum Mechanics/. Oxford University Press (includes Chalmers and McQueen).
+- Carroll, S. (2019). /Something Deeply Hidden/. Dutton (Everett for general readers).
+- Bibliographies: [PhilPapers: Consciousness and Physics](https://philpapers.org/browse/consciousness-and-physics); [PhilPapers: Interpretation of Quantum Mechanics](https://philpapers.org/browse/interpretation-of-quantum-mechanics).
+
+* Lectures (YouTube, checked)
+
+- Roger Penrose and Stuart Hameroff, [Consciousness and the Physics of the Brain](https://www.youtube.com/watch?v=xGbgDf4HCHU), Qualcomm Institute (UC San Diego).
+- Sean Carroll, [The quantum revolution explained](https://www.youtube.com/watch?v=dCrbOmBsTRk), The Royal Institution.
+- Christopher Fuchs, ["QBism and the Philosophers"](https://www.youtube.com/watch?v=I2w-BtI01sA), Foundations of Physics @Harvard.
+- Sean Carroll, [The problem with pretending quantum mechanics makes sense](https://www.youtube.com/watch?v=u9YiM7LZ6b0), Big Think.
+
+* Tags and cross-references
+
+[[id:424a6574-40a5-81bd-b67d-e449b5c2060c][Quantum Mind]] · [[id:41ea6574-40a5-8193-9985-c232cc851068][Quantum Physics]] · [[id:41ea6574-40a5-81fb-8c8f-f4e6aef50c67][Consciousness]] · [[id:41ea6574-40a5-8147-9b88-c907fa4e16f2][Self and Identity]] · [[id:41ea6574-40a5-8156-b7d2-c220c1aa708f][Philosophy of Science]] · [[id:424a6574-40a5-81c7-84c0-c98fd012c536][Hard Problem]] · [[id:41ea6574-40a5-8146-aecf-c84bfa3ffee9][Reality]]. See also: [[id:41ea6574-40a5-8140-b5ec-c484975d011d][Problems of Quantum Mechanics]], [[id:41ea6574-40a5-8130-8a46-d40b0ccae903][Quantum States]], [[id:41ea6574-40a5-8102-b024-e16a944a499d][Relativity and Consciousness]], [[id:424a6574-40a5-816e-a556-d9b30f21b21e][State of the Field]].
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research thread on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: SEP 'Quantum Approaches to Consciousness' (Atmanspacher), 'Measurement in Quantum Theory', 'Philosophical Issues in Quantum Theory' (Myrvold), 'Collapse Theories', 'Bohmian Mechanics', 'Everett', 'Many-Worlds', 'Relational QM', 'QBism', 'Decoherence', 'Personal Identity'; IEP 'Interpretations of Quantum Mechanics'; PhilPapers 'Consciousness and Physics' and 'Interpretation of Quantum Mechanics'; Hameroff and Penrose (2014); Tegmark (2000); Hagan, Hameroff and Tuszynski (2002); Donadi et al. (2021); Kalra et al. (2023); Khan et al. (2024); Zurek (2003); Fuchs, Mermin and Schack (2014); Frauchiger and Renner (2018); Proietti et al. (2019); Wootters and Zurek (1982); Chalmers and McQueen (2022); von Neumann (1932); Wigner (1961); Stapp (1993); Parfit (1984); videos from the Qualcomm Institute, The Royal Institution, Foundations of Physics @Harvard and Big Think.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+** AI tools disclosure
+
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 26, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref).
+- Summaries are general AI-prepared overviews of published work, not Daniel's own views, except where a section is marked as Daniel's working concept.
+
+* Français / French :french:
+*Résumé.* La mécanique quantique est la théorie physique la plus précise, mais son interprétation reste débattue (le « problème de la mesure »). Depuis les années 1930, certains proposent un lien avec la conscience. Cette page présente ces propositions avec leurs critiques et indique ce qui est *courant*, *minoritaire* ou *spéculatif*.
+
+*Propositions.* (1) von Neumann, London et Bauer, Wigner : la conscience de l'observateur provoque la réduction du paquet d'ondes — minoritaire ; Wigner a abandonné cette idée ; Chalmers et McQueen (2022) en proposent une version testable. (2) Orch-OR de Penrose et Hameroff : des réductions objectives dans les microtubules neuronaux — minoritaire et contestée ; Tegmark (2000) juge la décohérence beaucoup trop rapide ; une expérience souterraine a exclu la version la plus simple du modèle Diósi–Penrose (Donadi et al., 2021) ; certains résultats sur les microtubules (2023, 2024) sont suggestifs mais ne testent pas Orch-OR. (3) Stapp et l'effet Zénon — spéculatif. (4) La décohérence (Zurek) explique l'apparence classique sans conscience — physique courante. (5) Le QBisme (Fuchs, Mermin, Schack) : l'état quantique exprime les croyances d'un agent — interprétation respectée mais minoritaire. (6) Nouvelles versions de « l'ami de Wigner » (Frauchiger et Renner, 2018 ; Proietti et al., 2019) — recherche active ; les « observateurs » y sont des photons.
+
+*Identité personnelle.* Dans l'interprétation des mondes multiples, une personne se divise à chaque mesure (cf. Parfit sur la fission). Le théorème de non-clonage (Wootters et Zurek, 1982) n'interdirait la duplication d'une personne que si son identité dépendait d'états quantiques.
+
+*Conseil de lecture.* Demandez quelle interprétation une affirmation suppose ; séparez la physique de la question philosophique de l'expérience ; signalez comme contestée l'idée que « l'observateur crée la réalité ».
+
+Lectures et conférences : voir les listes ci-dessus (en anglais).
+
+** Provenance et outils d'IA (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source (voir la liste ci-dessus). Outils d'IA : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion le 26 novembre 2026 ; tous les liens ont été vérifiés (HTTP, oEmbed YouTube, Crossref). Les résumés sont des aperçus préparés par l'IA, pas les opinions de Daniel, sauf indication contraire. Relecture humaine : en attente de Daniel. Contact : DanBoice@adaptivephilosophy.foundation.

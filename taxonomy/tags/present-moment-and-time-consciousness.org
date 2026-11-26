@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81e0-bf77-f4ea0093a7d2
+:NOTION_ID: 424a657440a581e0bf77f4ea0093a7d2
+:NOTION_URL: https://app.notion.com/p/424a657440a581e0bf77f4ea0093a7d2
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: b28cb3bc3b037a9a
+:SYNC_SOURCE: notion
+:END:
+#+title: Present Moment and Time Consciousness
+#+filetags: :Tag:Present_Moment_and_Time_Consciousness:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Moment présent et conscience du temps

@@ -1,0 +1,77 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-8169-82de-f52026892d29
+:NOTION_ID: 424a657440a5816982def52026892d29
+:NOTION_URL: https://app.notion.com/p/424a657440a5816982def52026892d29
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-25 Wed 23:46]
+:PRIVATE_TWIN: 424a6574-40a5-81c7-89e6-c7e84a241d7b
+:PRIVATE_NOTION_ID: 424a657440a581c789e6c7e84a241d7b
+:SYNC_HASH: f61a5f0000b03690
+:SYNC_SOURCE: notion
+:END:
+#+title: Consciousness Research Directory
+#+filetags: :public:Consciousness:Philosophy_of_Mind:Development_and_Learning:Theories_of_Consciousness:Hard_Problem:Subtopic:
+#+date: [2026-11-25 Wed 23:46]
+#+language: en
+#+startup: overview
+
+/Version 1.0 · Last public update Nov 25, 2026, 11:46 PM PT ·/ /[[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][Version history]]/
+
+Part of [[id:41ea6574-40a5-811c-8406-dfb3d9256039][Consciousness]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+#+begin_quote
+
+*Start here.* A guided directory for studying consciousness and philosophy of mind: where the field is now, who is doing the work, how to learn it step by step, what to read, where the best free references are, how to spot bad arguments, and how pages are tagged.
+
+#+end_quote
+
+* Summary
+
+This directory gathers the research build Daniel requested on Nov 25, 2026. It sits under the Consciousness section and links out to the Philosophical / Logic section for reasoning tools. Every page is bilingual (French toggle), carries its own Version and Last public update, and cites its sources.
+
+* Pages in this directory
+
+1. [[id:424a6574-40a5-816e-a556-d9b30f21b21e][State of the Field: Consciousness Research and Philosophy of Mind (2026)]] · where the field stands now: problems, theories, evidence, AI debates, survey data
+2. [[id:424a6574-40a5-8190-8a80-c04c4385f397][Key Current Thinkers in Consciousness and Philosophy of Mind]] · living thinkers with one-line positions (Dennett and Searle marked deceased)
+3. [[id:424a6574-40a5-8128-ba29-eeee281292ef][Study Plans: Philosophy of Mind and Consciousness]] · beginner, intermediate and advanced learning paths
+4. [[id:424a6574-40a5-81f9-9db7-e757ef28c313][Reading Lists by Topic: Consciousness and Philosophy of Mind]] · intro, primary and current readings for 15 topics
+5. [[id:424a6574-40a5-8167-9601-e8583483f456][Reference Library: SEP, IEP and PhilPapers Entries]] · exact SEP, IEP and PhilPapers entries per topic, plus other reference sites
+6. [[id:424a6574-40a5-811f-80ab-f6c0eaa035cf][Logical Fallacies: Formal and Informal]] · formal and informal fallacies with definitions and examples (in the Logic section)
+7. [[id:424a6574-40a5-81b9-ad81-d9cdb1969529][Concept and Logic Tag Guide]] · the shared tag scheme and 14 new concept tags
+
+* Quick start
+
+- New to the topic? Begin with *Study Plans → Path 1* and the Chalmers and Seth talks.
+- Want the big picture? Read *State of the Field*, then the *Key Current Thinkers*.
+- Writing or debating? Keep *Logical Fallacies* open and use the checklist.
+
+* Starter resources
+
+- Read: [SEP: Consciousness](https://plato.stanford.edu/entries/consciousness/) · [IEP: Consciousness](https://iep.utm.edu/consciousness/) · [PhilPapers: Consciousness](https://philpapers.org/browse/consciousness)
+- Watch: [How do you explain consciousness?](https://www.youtube.com/watch?v=uhRhtFFhNzQ) (David Chalmers, TED) · [Your Brain Hallucinates Your Conscious Reality](https://www.youtube.com/watch?v=lyu7v7nWzfo) (Anil Seth, TED) · [The illusion of consciousness](https://www.youtube.com/watch?v=fjbWr3ODbAo) (Daniel Dennett, TED)
+
+* Related pages in this map
+
+- [[id:41ea6574-40a5-811c-8406-dfb3d9256039][Consciousness]] (section) · [[id:41ea6574-40a5-8101-b42c-d0fbf2e53424][Theories of Consciousness, maps of current controversies]] · [[id:41ea6574-40a5-8100-9576-e648dfb52935][Consciousness and Machines / Nonorganic Consciousness]] · [[id:41ea6574-40a5-816e-b01e-fa25747ab69d][Logic]] · [[id:41ea6574-40a5-819f-b654-ee337d3bae06][Philosophy of Mind]] (category)
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research build on a voice call on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy, PhilPapers, TED (YouTube).
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 25, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref). Summaries are general AI-prepared overviews, not Daniel's own views.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+* Français / French :french:
+*Commencez ici.* Un répertoire guidé pour étudier la conscience et la philosophie de l'esprit : l'état actuel du domaine, les personnes qui font la recherche, comment apprendre pas à pas, quoi lire, où trouver les meilleures références gratuites, comment repérer les mauvais arguments et comment les pages sont étiquetées.
+
+*Résumé :* ce répertoire rassemble le travail de recherche demandé par Daniel le 25 novembre 2026. Il se trouve dans la section Conscience et renvoie à la section Philosophique / Logique pour les outils de raisonnement. Chaque page est bilingue, affiche sa version et sa dernière mise à jour publique, et cite ses sources.
+
+*Pages :* État du domaine (2026) ; Penseurs actuels clés ; Parcours d'étude ; Listes de lecture par thème ; Bibliothèque de références (SEP, IEP, PhilPapers) ; Sophismes logiques formels et informels ; Guide des étiquettes de concepts et de logique.
+
+*Démarrage rapide :* débutant ? Parcours 1 et conférences de Chalmers et Seth. Vue d'ensemble ? État du domaine puis Penseurs actuels. Pour écrire ou débattre : la page des sophismes et sa liste de vérification.
+
+** Provenance (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source. Outils : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion ; tous les liens ont été vérifiés. Les résumés sont des aperçus généraux préparés par l'IA, pas les opinions de Daniel. Relecture humaine : en attente de Daniel.

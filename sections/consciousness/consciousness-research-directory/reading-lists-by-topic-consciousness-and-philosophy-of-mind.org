@@ -1,0 +1,140 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81f9-9db7-e757ef28c313
+:NOTION_ID: 424a657440a581f99db7e757ef28c313
+:NOTION_URL: https://app.notion.com/p/424a657440a581f99db7e757ef28c313
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-25 Wed 23:46]
+:PRIVATE_TWIN: 424a6574-40a5-8122-9f0a-ef4aacaca0f3
+:PRIVATE_NOTION_ID: 424a657440a581229f0aef4aacaca0f3
+:SYNC_HASH: d9ae3eb2b42c0376
+:SYNC_SOURCE: notion
+:END:
+#+title: Reading Lists by Topic: Consciousness and Philosophy of Mind
+#+filetags: :public:Consciousness:Philosophy_of_Mind:Logic_Language_and_Meaning:Development_and_Learning:Hard_Problem:Physicalism:Panpsychism:Illusionism:Embodied_and_Enactive_Mind:Free_Will:Self_and_Identity:Mind_and_Machines:Sub_subtopic:
+#+date: [2026-11-25 Wed 23:46]
+#+language: en
+#+startup: overview
+
+/Version 1.0 · Last public update Nov 25, 2026, 11:46 PM PT ·/ /[[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][Version history]]/
+
+Part of [[id:424a6574-40a5-8169-82de-f52026892d29][Consciousness Research Directory]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+Reading lists by topic for consciousness and philosophy of mind. Each topic has three tiers: *Intro* (free encyclopedia entries), *Primary texts* (the papers and books that started or define the debate), and *Current* (recent work). Free links are given wherever they exist; books are listed by author, title, publisher and year so you can find a library or used copy.
+
+* General introductions
+
+- Susan Blackmore, /Consciousness: A Very Short Introduction/ (Oxford UP, 2nd ed. 2017).
+- Susan Blackmore and Emily T. Troscianko, /Consciousness: An Introduction/ (Routledge, 3rd ed. 2018).
+- John Heil, /Philosophy of Mind: A Contemporary Introduction/ (Routledge, 4th ed. 2019).
+- Jaegwon Kim, /Philosophy of Mind/ (Westview, 3rd ed. 2011).
+- Paul Churchland, /Matter and Consciousness/ (MIT Press, 3rd ed. 2013).
+- David Chalmers (ed.), /Philosophy of Mind: Classical and Contemporary Readings/ (Oxford UP; 2nd ed. 2021).
+- Free: [SEP: Consciousness](https://plato.stanford.edu/entries/consciousness/); [IEP: Consciousness](https://iep.utm.edu/consciousness/); [IEP: Philosophy of Mind](https://iep.utm.edu/mind/).
+
+* The hard problem and qualia
+
+- Intro: [IEP: Hard Problem of Consciousness](https://iep.utm.edu/hard-problem-of-conciousness/); [SEP: Qualia](https://plato.stanford.edu/entries/qualia/).
+- Primary: Nagel, ["What Is It Like to Be a Bat?"](https://doi.org/10.2307/2183914) (1974); Jackson, ["Epiphenomenal Qualia"](https://doi.org/10.2307/2960077) (1982); Levine, "Materialism and Qualia: The Explanatory Gap" (/Pacific Philosophical Quarterly/, 1983); Chalmers, ["Facing Up to the Problem of Consciousness"](https://consc.net/papers/facing.pdf) (1995); Chalmers, /The Conscious Mind/ (Oxford UP, 1996).
+- Current: [SEP: Zombies](https://plato.stanford.edu/entries/zombies/); [PhilPapers: The Hard Problem](https://philpapers.org/browse/the-hard-problem-of-consciousness).
+
+* Physicalism, dualism and functionalism
+
+- Intro: [SEP: Physicalism](https://plato.stanford.edu/entries/physicalism/); [SEP: Dualism](https://plato.stanford.edu/entries/dualism/); [SEP: Functionalism](https://plato.stanford.edu/entries/functionalism/).
+- Primary: Ryle, /The Concept of Mind/ (1949); Smart, "Sensations and Brain Processes" (1959); [SEP: Mind–Brain Identity Theory](https://plato.stanford.edu/entries/mind-identity/); [SEP: Epiphenomenalism](https://plato.stanford.edu/entries/epiphenomenalism/); [SEP: Mental Causation](https://plato.stanford.edu/entries/mental-causation/).
+- Current: [SEP: Emergent Properties](https://plato.stanford.edu/entries/properties-emergent/); [PhilPapers: Physicalism about the Mind](https://philpapers.org/browse/physicalism-about-the-mind).
+
+* Global workspace theory
+
+- Intro: [PhilPapers: Global Workspace Theory](https://philpapers.org/browse/global-workspace-theory).
+- Primary: Baars, /A Cognitive Theory of Consciousness/ (Cambridge UP, 1988); [Dehaene & Changeux 2011](https://doi.org/10.1016/j.neuron.2011.03.018).
+- Current: Dehaene, /Consciousness and the Brain/ (Viking, 2014); [Mashour, Roelfsema, Changeux & Dehaene 2020](https://doi.org/10.1016/j.neuron.2020.01.026).
+
+* Integrated information theory
+
+- Intro: [IEP: Integrated Information Theory](https://iep.utm.edu/int-info/).
+- Primary: [Tononi 2004](https://doi.org/10.1186/1471-2202-5-42); [Tononi, Boly, Massimini & Koch 2016](https://doi.org/10.1038/nrn.2016.44).
+- Current: [Albantakis et al. 2023, IIT 4.0](https://doi.org/10.1371/journal.pcbi.1011465); Koch, /The Feeling of Life Itself/ (MIT Press, 2019); critique: [Fleming et al. 2023](https://doi.org/10.31234/osf.io/zsr78).
+
+* Higher-order theories
+
+- Intro: [SEP: Higher-Order Theories](https://plato.stanford.edu/entries/consciousness-higher/); [IEP](https://iep.utm.edu/higher-order-theories-of-consciousness/).
+- Primary: Rosenthal, /Consciousness and Mind/ (Oxford UP, 2005); [Lau & Rosenthal 2011](https://doi.org/10.1016/j.tics.2011.05.009).
+- Current: [Brown, Lau & LeDoux 2019](https://doi.org/10.1016/j.tics.2019.06.009); Lau, /In Consciousness We Trust/ (Oxford UP, 2022).
+
+* Recurrent processing and the phenomenal/access debate
+
+- Primary: [Block 1995](https://doi.org/10.1017/S0140525X00038188); [Lamme 2006](https://doi.org/10.1016/j.tics.2006.09.001).
+- Current: Block, /The Border Between Seeing and Thinking/ (Oxford UP, 2023); [PhilPapers: Phenomenal Consciousness](https://philpapers.org/browse/phenomenal-consciousness).
+
+* Predictive processing
+
+- Intro: [PhilPapers: Predictive Processing](https://philpapers.org/browse/predictive-processing).
+- Primary: [Clark 2013, "Whatever Next?"](https://doi.org/10.1017/S0140525X12000477); Hohwy, /The Predictive Mind/ (Oxford UP, 2013).
+- Current: Seth, /Being You/ (2021); Clark, /The Experience Machine/ (2023).
+
+* Illusionism
+
+- Intro: [PhilPapers: Illusionism](https://philpapers.org/browse/illusionism-about-consciousness); [Frankish: Illusionism](https://www.keithfrankish.com/illusionism/).
+- Primary: Dennett, /Consciousness Explained/ (1991); Frankish, "Illusionism as a Theory of Consciousness," /Journal of Consciousness Studies/ 23(11–12) (2016).
+- Current: Graziano, /Rethinking Consciousness/ (2019); [Graziano & Webb 2015](https://doi.org/10.3389/fpsyg.2015.00500).
+
+* Panpsychism, Russellian monism and idealism
+
+- Intro: [SEP: Panpsychism](https://plato.stanford.edu/entries/panpsychism/); [IEP: Panpsychism](https://iep.utm.edu/panpsych/); [SEP: Russellian Monism](https://plato.stanford.edu/entries/russellian-monism/); [SEP: Neutral Monism](https://plato.stanford.edu/entries/neutral-monism/).
+- Primary: Strawson, "Realistic Monism," /Journal of Consciousness Studies/ 13(10–11) (2006).
+- Current: Goff, /Galileo's Error/ (2019); [PhilPapers: Panpsychism](https://philpapers.org/browse/panpsychism).
+
+* Embodied, enactive and extended mind
+
+- Intro: [SEP: Embodied Cognition](https://plato.stanford.edu/entries/embodied-cognition/); [IEP: Embodied Cognition](https://iep.utm.edu/embodied-cognition/).
+- Primary: Varela, Thompson & Rosch, /The Embodied Mind/ (MIT Press, 1991); [Clark & Chalmers 1998, "The Extended Mind"](https://doi.org/10.1093/analys/58.1.7); Noë, /Action in Perception/ (MIT Press, 2004).
+- Current: Thompson, /Mind in Life/ (Harvard UP, 2007); [PhilPapers: Embodiment and Situated Cognition](https://philpapers.org/browse/embodiment-and-situated-cognition).
+
+* Neuroscience of consciousness
+
+- Intro: [SEP: Neuroscience of Consciousness](https://plato.stanford.edu/entries/consciousness-neuroscience/).
+- Primary: Crick & Koch, "Towards a Neurobiological Theory of Consciousness" (/Seminars in the Neurosciences/, 1990); [Koch et al. 2016](https://doi.org/10.1038/nrn.2016.22).
+- Current: [Seth & Bayne 2022](https://doi.org/10.1038/s41583-022-00587-4); [Cogitate Consortium 2025](https://doi.org/10.1038/s41586-025-08888-1); Solms, /The Hidden Spring/ (2021); Damasio, /Feeling & Knowing/ (2021).
+
+* Machine and AI consciousness
+
+- Intro: [SEP: Artificial Intelligence](https://plato.stanford.edu/entries/artificial-intelligence/); [SEP: Computational Theory of Mind](https://plato.stanford.edu/entries/computational-mind/); [IEP: Artificial Intelligence](https://iep.utm.edu/art-inte/).
+- Primary: [Searle 1980, "Minds, Brains, and Programs"](https://doi.org/10.1017/S0140525X00005756); [SEP: The Chinese Room](https://plato.stanford.edu/entries/chinese-room/).
+- Current: [Butlin et al. 2023](https://arxiv.org/abs/2308.08708); [Chalmers 2023](https://arxiv.org/abs/2303.07103) ([Boston Review version](https://www.bostonreview.net/articles/could-a-large-language-model-be-conscious/)); Schneider, /Artificial You/ (2019); Birch, /The Edge of Sentience/ (2024); [PhilPapers: Machine Consciousness](https://philpapers.org/browse/machine-consciousness).
+
+* Self, personal identity and free will
+
+- Intro: [SEP: Personal Identity](https://plato.stanford.edu/entries/identity-personal/); [SEP: Self-Consciousness](https://plato.stanford.edu/entries/self-consciousness/); [SEP: Free Will](https://plato.stanford.edu/entries/freewill/).
+- Primary: Parfit, /Reasons and Persons/ (Oxford UP, 1984); Metzinger, /Being No One/ (MIT Press, 2003).
+- Current: Metzinger, /The Ego Tunnel/ (2009); [SEP: Intentionality](https://plato.stanford.edu/entries/intentionality/).
+
+* Animal consciousness and other minds
+
+- Intro: [SEP: Animal Consciousness](https://plato.stanford.edu/entries/consciousness-animal/); [SEP: Other Minds](https://plato.stanford.edu/entries/other-minds/).
+- Current: [New York Declaration on Animal Consciousness (2024)](https://sites.google.com/nyu.edu/nydeclaration/declaration); Carruthers, /Human and Animal Minds/ (Oxford UP, 2019); Birch (2024).
+
+* Logic, argument and fallacies
+
+- Free: [forall x: Calgary](https://forallx.openlogicproject.org/); [Open Logic Project](https://openlogicproject.org/); [SEP: Fallacies](https://plato.stanford.edu/entries/fallacies/); [IEP: Fallacies](https://iep.utm.edu/fallacy/); [SEP: Informal Logic](https://plato.stanford.edu/entries/logic-informal/); [SEP: Critical Thinking](https://plato.stanford.edu/entries/critical-thinking/).
+- Books: Hamblin, /Fallacies/ (Methuen, 1970); Walton, /Informal Logic: A Pragmatic Approach/ (Cambridge UP, 2nd ed. 2008); Copi, Cohen & Rodych, /Introduction to Logic/ (Routledge).
+- See this map's [[id:424a6574-40a5-811f-80ab-f6c0eaa035cf][Logical Fallacies: Formal and Informal]] page.
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research build on a voice call on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: each book and paper is cited with author, title, publisher or journal, year, and DOI where one exists (DOIs verified through Crossref); SEP, IEP and PhilPapers entries.
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 25, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref). Summaries are general AI-prepared overviews, not Daniel's own views.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+* Français / French :french:
+*Résumé :* listes de lecture par thème sur la conscience et la philosophie de l'esprit. Chaque thème a trois niveaux : *Introduction* (entrées d'encyclopédies gratuites), *Textes fondateurs* (articles et livres qui ont lancé ou défini le débat) et *Travaux actuels*. Les liens gratuits sont donnés partout où ils existent ; les livres sont cités par auteur, titre, éditeur et année.
+
+*Thèmes :* introductions générales (Blackmore ; Heil ; Kim ; Churchland ; anthologie de Chalmers) ; problème difficile et qualia (Nagel 1974, Jackson 1982, Levine 1983, Chalmers 1995 et 1996) ; physicalisme, dualisme et fonctionnalisme ; espace de travail global (Baars 1988, Dehaene) ; information intégrée (Tononi, Koch, IIT 4.0 et ses critiques) ; théories d'ordre supérieur (Rosenthal, Lau, LeDoux) ; traitement récurrent et débat phénoménal/accès (Block, Lamme) ; traitement prédictif (Clark, Hohwy, Seth) ; illusionnisme (Dennett, Frankish, Graziano) ; panpsychisme, monisme russellien et idéalisme (Strawson, Goff) ; esprit incarné, énactif et étendu (Varela, Thompson, Rosch ; Clark et Chalmers ; Noë) ; neurosciences de la conscience (Crick et Koch ; Cogitate 2025) ; conscience des machines et des IA (Searle 1980 ; Butlin et al. 2023 ; Chalmers 2023 ; Birch 2024) ; soi, identité personnelle et libre arbitre (Parfit, Metzinger) ; conscience animale (Déclaration de New York 2024) ; logique, argumentation et sophismes (forall x ; Hamblin ; Walton).
+
+** Provenance (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source. Outils : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion ; tous les liens ont été vérifiés. Les résumés sont des aperçus généraux préparés par l'IA, pas les opinions de Daniel. Relecture humaine : en attente de Daniel.

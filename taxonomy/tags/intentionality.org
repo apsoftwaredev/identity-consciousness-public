@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-8162-a0bd-c172623d6903
+:NOTION_ID: 424a657440a58162a0bdc172623d6903
+:NOTION_URL: https://app.notion.com/p/424a657440a58162a0bdc172623d6903
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: 6f8c22f4fe8c88ae
+:SYNC_SOURCE: notion
+:END:
+#+title: Intentionality
+#+filetags: :Tag:Intentionality:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Intentionnalité

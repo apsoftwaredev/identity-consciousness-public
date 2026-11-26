@@ -1,0 +1,102 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-8169-9eb5-fb468c939984
+:NOTION_ID: 424a657440a581699eb5fb468c939984
+:NOTION_URL: https://app.notion.com/p/424a657440a581699eb5fb468c939984
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
+:PRIVATE_TWIN: 424a6574-40a5-81c0-9730-ddac2ac075aa
+:PRIVATE_NOTION_ID: 424a657440a581c09730ddac2ac075aa
+:SYNC_HASH: d5ad900a2caf6f62
+:SYNC_SOURCE: notion
+:END:
+#+title: Rawls's Original Position: Justice as Fairness and the Veil of Ignorance
+#+filetags: :public:Philosophical:Social_and_Political_Philosophy:Ethics_and_Virtue:Justice_and_Social_Contract:Ethics:Society_and_Politics:Self_and_Identity:Argument_and_Reasoning:Computing_and_AI:Sub_subtopic:
+#+date: [2026-11-26 Thu 00:20]
+#+language: en
+#+startup: overview
+
+*Version 1.0 · Last public update Nov 26, 2026, 12:20 AM PT ·* [[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][*Version history*]]
+
+Part of [[id:41ea6574-40a5-81c3-95a1-ca3235938bac][Justice and Fairness]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+John Rawls (1921–2002) asked: what principles of justice would free and equal people choose if they did not know their own place in society? In the *original position*, the parties choose principles from behind a *veil of ignorance*: they do not know their class, talents, sex, race, religion or conception of the good. Rawls argued they would choose "justice as fairness": equal basic liberties for all, fair equality of opportunity, and the *difference principle*, under which inequalities are allowed only if they benefit the least advantaged. Main references: [SEP: Original Position](https://plato.stanford.edu/entries/original-position/) (Freeman), [SEP: John Rawls](https://plato.stanford.edu/entries/rawls/) (Wenar), [IEP: John Rawls](https://iep.utm.edu/rawls/).
+
+* Key ideas
+
+- *Justice as fairness.* Principles are fair because they come from a fair choice situation. Rawls, /A Theory of Justice/ (1971; revised 1999), and /Justice as Fairness: A Restatement/ (2001).
+- *Two principles.* (1) Each person has an equal claim to a fully adequate scheme of basic rights and liberties. (2) Social and economic inequalities must (a) attach to positions open to all under fair equality of opportunity, and (b) be to the greatest benefit of the least advantaged (the difference principle). The first principle has priority.
+- *Maximin reasoning.* Under deep uncertainty with very high stakes, the parties would choose the option whose worst outcome is best.
+- *Reflective equilibrium.* We test principles against our considered judgements about cases and adjust both until they fit.
+- *Political liberalism.* Later, Rawls asked how citizens with different religions and philosophies can share one "overlapping consensus" on justice (/Political Liberalism/, 1993).
+
+* Main criticisms
+
+| Critic | Objection |
+| ----- | ----- |
+| John Harsanyi ([1975](https://doi.org/10.2307/1959090)) | Rational choosers behind the veil would maximise average utility, not use maximin. |
+| Robert Nozick, /Anarchy, State, and Utopia/ (1974) | Justice is about how holdings arose (entitlement), not about patterns of distribution; "liberty upsets patterns". |
+| Michael Sandel, /Liberalism and the Limits of Justice/ (1982) | The "unencumbered self" behind the veil ignores how community and attachments make us who we are. |
+| Susan Moller Okin, /Justice, Gender, and the Family/ (1989) | The family must be subject to justice too; otherwise gender inequality is hidden. |
+| Amartya Sen, /The Idea of Justice/ (2009) | Comparing real options and capabilities matters more than designing a perfectly just institution. |
+| Care ethicists | Impartial contract thinking leaves out dependency and caring labour (see [[id:424a6574-40a5-81b2-933b-e409a95a50f7][Carol Gilligan and the Ethics of Care]]; Kittay, /Love's Labor/, 1999). |
+
+* Experiments and current uses
+
+- In lab experiments, groups that deliberated behind a simulated veil of ignorance usually chose a floor constraint (a guaranteed minimum) with average-income maximisation, not pure maximin. Frohlich and Oppenheimer, /Choosing Justice/ (University of California Press, 1992).
+- Veil-of-ignorance reasoning makes people more willing to accept choices that help the greater number ([Huang, Greene and Bazerman, 2019](https://doi.org/10.1073/pnas.1910125116)).
+- AI alignment: the veil has been proposed as a fair way to choose principles for AI systems ([Gabriel, 2020](https://doi.org/10.1007/s11023-020-09539-2)); in experiments, people behind a veil preferred AI that helps the worst off ([Weidinger et al., 2023](https://doi.org/10.1073/pnas.2213709120)).
+
+* Connection to identity and consciousness
+
+The veil asks you to reason without knowing which person you will be. That is a thought experiment about personal identity as much as about justice. It sits naturally beside the non-dual question "which bubble of awareness am I?" (see [[id:424a6574-40a5-816f-9c07-ceb6e4d30317][Non-Dual Ethics]] and [[id:424a6574-40a5-81e1-91ae-e9f1a87fba72][The Bubble of Awareness]]): both ask us to set aside the accident of our particular position.
+
+* Starter readings
+
+- Rawls, J. (1999). /A Theory of Justice/, revised edition, chapters 1–3. Harvard University Press.
+- Rawls, J. (2001). /Justice as Fairness: A Restatement/. Harvard University Press (the shortest full statement).
+- Freeman, S. (2007). /Rawls/. Routledge.
+- Nozick, R. (1974). /Anarchy, State, and Utopia/, chapter 7. Basic Books.
+- Sandel, M. (2009). /Justice: What's the Right Thing to Do?/, chapter 6. Farrar, Straus and Giroux.
+- Encyclopedia entries: [SEP: Original Position](https://plato.stanford.edu/entries/original-position/), [SEP: John Rawls](https://plato.stanford.edu/entries/rawls/), [SEP: Contractarianism](https://plato.stanford.edu/entries/contractarianism/), [SEP: Justice](https://plato.stanford.edu/entries/justice/), [IEP: John Rawls](https://iep.utm.edu/rawls/); bibliographies: [PhilPapers: The Original Position](https://philpapers.org/browse/the-original-position), [PhilPapers: John Rawls](https://philpapers.org/browse/john-rawls).
+
+* Lectures (YouTube, checked)
+
+- [Political: Original Position](https://www.youtube.com/watch?v=nO5me_5c8dM), Wireless Philosophy.
+- Michael Sandel, [Justice, Episode 08: "What's a Fair Start?"](https://www.youtube.com/watch?v=VcL66zx_6No), Harvard University.
+- [What Is Justice?: Crash Course Philosophy #40](https://www.youtube.com/watch?v=H0CTHVCkm90), CrashCourse.
+
+* Tags and cross-references
+
+[[id:424a6574-40a5-8136-92c1-dee242ab459a][Justice and Social Contract]] · [[id:41ea6574-40a5-819b-b732-e9a3d08305c7][Ethics]] · [[id:41ea6574-40a5-81fd-8ea0-dd1749dc2d05][Society and Politics]] · [[id:41ea6574-40a5-8147-9b88-c907fa4e16f2][Self and Identity]] · [[id:424a6574-40a5-81a3-9d17-fbbfa77e99f5][Argument and Reasoning]] · [[id:41ea6574-40a5-81b5-adec-e04d4abcfa21][Computing and AI]]. See also: [[id:41ea6574-40a5-81c3-95a1-ca3235938bac][Justice and Fairness]], [[id:41ea6574-40a5-81ba-a524-f48493c6c919][Individual Rights and the State]], [[id:41ea6574-40a5-81f0-b19f-d9622f337092][Optimal Community Arrangements and Systems]].
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research thread on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: SEP 'Original Position' (Freeman), 'John Rawls' (Wenar), 'Contractarianism', 'Justice'; IEP 'John Rawls'; PhilPapers 'The Original Position' and 'John Rawls'; Rawls (1971/1999, 1993, 2001); Harsanyi (1975); Nozick (1974); Sandel (1982, 2009); Okin (1989); Sen (2009); Kittay (1999); Frohlich and Oppenheimer (1992); Huang, Greene and Bazerman (2019); Gabriel (2020); Weidinger et al. (2023); Freeman (2007); videos from Wireless Philosophy, Harvard University and CrashCourse.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+** AI tools disclosure
+
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 26, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref).
+- Summaries are general AI-prepared overviews of published work, not Daniel's own views, except where a section is marked as Daniel's working concept.
+
+* Français / French :french:
+*Résumé.* John Rawls (1921–2002) demande : quels principes de justice des personnes libres et égales choisiraient-elles si elles ignoraient leur place dans la société ? Dans la *position originelle*, on choisit derrière un *voile d'ignorance* (classe, talents, sexe, origine, religion, conception du bien inconnus). Rawls soutient qu'on choisirait la « justice comme équité » : des libertés de base égales, une juste égalité des chances et le *principe de différence* (les inégalités ne sont permises que si elles profitent aux plus défavorisés).
+
+*Idées clés.* Deux principes, avec priorité de la liberté ; raisonnement du « maximin » ; équilibre réfléchi ; libéralisme politique et « consensus par recoupement » (1993).
+
+*Critiques.* Harsanyi (1975) : maximiser l'utilité moyenne ; Nozick (1974) : la justice dépend de l'histoire des possessions ; Sandel (1982) : un « soi désengagé » ; Okin (1989) : la famille doit aussi être juste ; Sen (2009) : comparer les capacités réelles ; l'éthique du care : la dépendance et le travail de soin sont oubliés.
+
+*Expériences et usages.* En laboratoire, les groupes choisissent souvent un revenu minimum garanti plutôt que le maximin pur (Frohlich et Oppenheimer, 1992) ; le voile favorise le « plus grand bien » (Huang et al., 2019) ; il est proposé pour aligner l'IA sur des principes justes (Gabriel, 2020 ; Weidinger et al., 2023).
+
+*Lien avec l'identité.* Le voile demande de raisonner sans savoir quelle personne on sera : c'est aussi une expérience de pensée sur l'identité, proche de la question non duelle « quelle bulle de conscience suis-je ? ».
+
+Lectures et conférences : voir les listes ci-dessus (en anglais).
+
+** Provenance et outils d'IA (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source (voir la liste ci-dessus). Outils d'IA : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion le 26 novembre 2026 ; tous les liens ont été vérifiés (HTTP, oEmbed YouTube, Crossref). Les résumés sont des aperçus préparés par l'IA, pas les opinions de Daniel, sauf indication contraire. Relecture humaine : en attente de Daniel. Contact : DanBoice@adaptivephilosophy.foundation.

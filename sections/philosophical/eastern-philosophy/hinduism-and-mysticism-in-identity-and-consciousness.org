@@ -1,0 +1,108 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-812d-ae00-f68efbfe5d45
+:NOTION_ID: 424a657440a5812dae00f68efbfe5d45
+:NOTION_URL: https://app.notion.com/p/424a657440a5812dae00f68efbfe5d45
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
+:PRIVATE_TWIN: 424a6574-40a5-812a-a061-c317579ddb5e
+:PRIVATE_NOTION_ID: 424a657440a5812aa061c317579ddb5e
+:SYNC_HASH: 0f29aa750a858a3f
+:SYNC_SOURCE: notion
+:END:
+#+title: Hinduism and Mysticism in Identity and Consciousness
+#+filetags: :public:Philosophical:Religion_Spirituality_and_Myth:Philosophy_of_Mind:Metaphysics_and_Epistemology:Non_Duality_and_Advaita:Mysticism_and_Religious_Experience:Eastern_Thought:Religion:Spirituality:Self_and_Identity:Consciousness:Panpsychism:Sub_subtopic:
+#+date: [2026-11-26 Thu 00:20]
+#+language: en
+#+startup: overview
+
+*Version 1.0 · Last public update Nov 26, 2026, 12:20 AM PT ·* [[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][*Version history*]]
+
+Part of [[id:41ea6574-40a5-8172-ac76-e11a1cbc7609][Eastern Philosophy]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+Indian philosophy has studied consciousness and the self for nearly three thousand years. In Hindu traditions the central question is the relation between *Atman* (the self, or pure witnessing awareness) and *Brahman* (ultimate reality). Advaita ("non-dual") Vedanta, systematised by Śaṅkara (about 8th century CE), answers that they are identical: the true self is consciousness itself, and the sense of a separate, limited self comes from ignorance (avidyā). This page outlines the key texts and ideas, the Upanishadic map of states of consciousness, the wider literature on mystical experience, and how these views meet current philosophy of mind. Main references: [SEP: Śaṅkara](https://plato.stanford.edu/entries/shankara/), [IEP: Advaita Vedānta](https://iep.utm.edu/advaita-vedanta/), [IEP: Upaniṣads](https://iep.utm.edu/upanisad/), [SEP: Mysticism](https://plato.stanford.edu/entries/mysticism/).
+
+* Key ideas
+
+- *Atman and Brahman.* The Upaniṣads teach that the inner self and ultimate reality are one: "tat tvam asi", "you are that" (Chāndogya Upaniṣad 6.8.7), and "aham brahmāsmi", "I am Brahman" ([Bṛhadāraṇyaka Upaniṣad 1.4.10](https://www.sacred-texts.com/hin/sbe15/sbe15055.htm), Müller translation). Translation used for study: Olivelle, /Upaniṣads/ (Oxford World's Classics, 1996).
+- *Witness consciousness (sākṣin).* In Advaita, awareness is the unchanging witness of every mental state; thoughts, feelings and the ego are objects that appear to it.
+- *Superimposition (adhyāsa) and ignorance (avidyā).* We mistake the self for the body and mind, as one mistakes a rope for a snake in dim light (Śaṅkara's classic example).
+- *Levels of reality.* The world is real at the practical level (vyāvahārika) but not ultimately (pāramārthika). This "two-level" view is a key point of debate with other Vedānta schools.
+- *Other Vedānta schools disagree.* Rāmānuja's Viśiṣṭādvaita (qualified non-dualism) keeps real individual selves within Brahman; Madhva's Dvaita (dualism) holds that selves and God are distinct. Non-dualism is one Hindu view, not the only one.
+- *Sāṃkhya–Yoga.* Pure consciousness (puruṣa) is distinct from matter-mind (prakṛti); Patañjali's /Yoga Sūtras/ treat meditation as stilling the fluctuations of mind (citta-vṛtti) so the seer rests in itself.
+
+* States of consciousness
+
+The Māṇḍūkya Upaniṣad describes four "quarters" of the self: waking (jāgrat), dreaming (svapna), dreamless deep sleep (suṣupti), and a fourth (turīya), the pure awareness that underlies the other three. Evan Thompson's /Waking, Dreaming, Being/ (2015) puts this map in dialogue with sleep and dream science, lucid dreaming and meditation research. See also [[id:41ea6574-40a5-81c8-a565-eaa82393f367][Dreams]] and [[id:41ea6574-40a5-81b4-81a7-fd6e1f70af26][Altered Consciousness]].
+
+* Mystical experience: the literature
+
+| Author / study | Contribution |
+| ----- | ----- |
+| William James, /The Varieties of Religious Experience/ (1902) ([text](https://en.wikisource.org/wiki/The_Varieties_of_Religious_Experience)) | Four marks of mystical states: ineffable, noetic (felt as knowledge), transient, passive. |
+| W. T. Stace, /Mysticism and Philosophy/ (1960) | A common core across traditions: "introvertive" (pure consciousness) and "extrovertive" (unity of all things) types. |
+| Steven Katz, "Language, Epistemology, and Mysticism" (1978) | Constructivist reply: experiences are shaped by the concepts and practices of each tradition; there is no pure common core. |
+| Robert Forman (ed.), /The Problem of Pure Consciousness/ (1990) | Defends "pure consciousness events" without content, against Katz. |
+| [Hood (1975)](https://doi.org/10.2307/1384454) | The Mysticism Scale, a questionnaire based on Stace, still used in research. |
+| [Griffiths et al. (2006)](https://doi.org/10.1007/s00213-006-0457-5) | Psilocybin given under controlled conditions occasioned mystical-type experiences that participants rated as highly meaningful months later. |
+| Thomas Metzinger, /The Elephant and the Blind/ (2024) | Phenomenology of "minimal phenomenal experience" (pure awareness) from over 500 meditators' reports. |
+
+Philosophical assessment, including whether mystical experiences give evidence about reality: [SEP: Mysticism](https://plato.stanford.edu/entries/mysticism/), [SEP: Religious Experience](https://plato.stanford.edu/entries/religious-experience/); bibliographies: [PhilPapers: Religious Experience](https://philpapers.org/browse/religious-experience), [PhilPapers: Vedanta](https://philpapers.org/browse/vedanta), [PhilPapers: Meditation and Consciousness](https://philpapers.org/browse/meditation-and-consciousness).
+
+* Where this meets current philosophy of mind
+
+- *Panpsychism and cosmopsychism.* Some analytic philosophers see a parallel between Brahman as universal consciousness and "cosmopsychism", the view that the universe as a whole is conscious (see [[id:424a6574-40a5-818d-8c69-e1844bcbd3c2][Panpsychism]]). Miri Albahari's "perennial idealism" (2019, /Philosophers' Imprint/) argues for a mystical solution to the mind-body problem.
+- *Self and no-self.* Advaita says the true self is pure awareness; Buddhist philosophy denies a permanent self. Ganeri, /The Self/ (2012), and Albahari, /Analytical Buddhism/ (2006), compare these with Western views.
+- *Caution.* Similar-sounding claims ("all is consciousness") can mean different things in Advaita, idealism, panpsychism and popular spirituality. Check sources before equating them.
+- *Identity theme.* These traditions answer "who am I?" with "awareness itself", which is the background for [[id:424a6574-40a5-816f-9c07-ceb6e4d30317][Non-Dual Ethics]] and for Daniel's [[id:424a6574-40a5-81e1-91ae-e9f1a87fba72][bubble of awareness]] working concept.
+
+* Starter readings
+
+- Olivelle, P. (trans.) (1996). /Upaniṣads/. Oxford World's Classics.
+- Deutsch, E. (1969). /Advaita Vedānta: A Philosophical Reconstruction/. University of Hawaiʻi Press.
+- Ram-Prasad, C. (2002). /Advaita Epistemology and Metaphysics/. RoutledgeCurzon.
+- Thompson, E. (2015). /Waking, Dreaming, Being/. Columbia University Press.
+- James, W. (1902). /The Varieties of Religious Experience/, Lectures XVI–XVII "Mysticism".
+- Encyclopedia entries: [SEP: Śaṅkara](https://plato.stanford.edu/entries/shankara/), [IEP: Advaita Vedānta](https://iep.utm.edu/advaita-vedanta/), [IEP: Upaniṣads](https://iep.utm.edu/upanisad/), [SEP: Mysticism](https://plato.stanford.edu/entries/mysticism/).
+
+* Lectures (YouTube, checked)
+
+- [The Infinite Stories of Hinduism: Crash Course Religions #5](https://www.youtube.com/watch?v=Yw-1HeEIf5M), CrashCourse.
+- Swami Sarvapriyananda, [Advaita Vedanta: The Most Rational Spirituality?](https://www.youtube.com/watch?v=iSoR2Dgowkc), Essentia Foundation (a teacher within the tradition).
+- Evan Thompson, [Waking, Dreaming, Being](https://www.youtube.com/watch?v=StG-dmBWu7k), Talks at Google.
+- W. Clark Gilpin, [Why This Text Matters: The Varieties of Religious Experience](https://www.youtube.com/watch?v=3x9SJAhiYys), University of Chicago Divinity School.
+
+* Tags and cross-references
+
+[[id:424a6574-40a5-81f7-be71-d53cfe65aa53][Non-Duality and Advaita]] · [[id:424a6574-40a5-81dd-81f1-c089da2e1b7d][Mysticism and Religious Experience]] · [[id:41ea6574-40a5-8169-be3c-e863d6477b7e][Eastern Thought]] · [[id:41ea6574-40a5-81d3-9702-fe6eb72648ab][Religion]] · [[id:41ea6574-40a5-812f-876e-fb12c522b501][Spirituality]] · [[id:41ea6574-40a5-8147-9b88-c907fa4e16f2][Self and Identity]] · [[id:41ea6574-40a5-81fb-8c8f-f4e6aef50c67][Consciousness]] · [[id:424a6574-40a5-818d-8c69-e1844bcbd3c2][Panpsychism]]. See also: [[id:41ea6574-40a5-8172-ac76-e11a1cbc7609][Eastern Philosophy]], [[id:41ea6574-40a5-815f-849c-d5a71a65184e][Peak Awareness]], [[id:41ea6574-40a5-8174-89e2-f066cf93bee8][Higher Consciousness]], [[id:41ea6574-40a5-8114-9b5a-e832a8e76889][Theism, Atheism, Pantheism, Dao, Theology]].
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research thread on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: SEP 'Śaṅkara', 'Mysticism', 'Religious Experience'; IEP 'Advaita Vedānta' and 'Upaniṣads'; PhilPapers 'Religious Experience', 'Vedanta', 'Meditation and Consciousness'; Upaniṣads (Olivelle trans.; Müller trans. at sacred-texts.com); James (1902, Wikisource); Stace (1960); Katz (1978); Forman (1990); Hood (1975); Griffiths et al. (2006); Metzinger (2024); Thompson (2015); Albahari (2006, 2019); Ganeri (2012); Deutsch (1969); Ram-Prasad (2002); videos from CrashCourse, Essentia Foundation, Talks at Google and the University of Chicago Divinity School.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+** AI tools disclosure
+
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 26, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref).
+- Summaries are general AI-prepared overviews of published work, not Daniel's own views, except where a section is marked as Daniel's working concept.
+
+* Français / French :french:
+*Résumé.* La philosophie indienne étudie la conscience et le soi depuis près de trois mille ans. Dans les traditions hindoues, la question centrale est le rapport entre l'*Atman* (le soi, la conscience-témoin) et le *Brahman* (la réalité ultime). L'Advaita Vedānta (« non-dualité »), systématisé par Śaṅkara (vers le VIIIe siècle), répond qu'ils sont identiques : le vrai soi est la conscience même, et le sentiment d'un soi séparé vient de l'ignorance (avidyā).
+
+*Idées clés.* « Tu es cela » (Chāndogya 6.8.7) et « Je suis Brahman » (Bṛhadāraṇyaka 1.4.10) ; la conscience-témoin (sākṣin) ; la superposition (adhyāsa) — la corde prise pour un serpent ; deux niveaux de réalité ; d'autres écoles ne sont pas d'accord (Rāmānuja, Madhva) ; Sāṃkhya et Yoga distinguent conscience pure (puruṣa) et matière-esprit (prakṛti).
+
+*États de conscience.* La Māṇḍūkya Upaniṣad décrit la veille, le rêve, le sommeil profond et un « quatrième » (turīya), la conscience pure. Evan Thompson (2015) met cette carte en dialogue avec les sciences du sommeil et de la méditation.
+
+*Expérience mystique.* William James (1902) : ineffable, noétique, transitoire, passive ; Stace (1960) : un noyau commun ; Katz (1978) : l'expérience est construite par chaque tradition ; Forman (1990) : « événements de conscience pure » ; échelle de Hood (1975) ; psilocybine et expériences de type mystique (Griffiths et al., 2006) ; Metzinger (2024) : « expérience phénoménale minimale ».
+
+*Philosophie de l'esprit.* Parallèles avec le panpsychisme et le cosmopsychisme (Albahari, 2019) ; débat soi / non-soi avec le bouddhisme (Ganeri, 2012). Prudence : des formules semblables (« tout est conscience ») n'ont pas le même sens selon les traditions.
+
+Lectures et conférences : voir les listes ci-dessus (en anglais).
+
+** Provenance et outils d'IA (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source (voir la liste ci-dessus). Outils d'IA : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion le 26 novembre 2026 ; tous les liens ont été vérifiés (HTTP, oEmbed YouTube, Crossref). Les résumés sont des aperçus préparés par l'IA, pas les opinions de Daniel, sauf indication contraire. Relecture humaine : en attente de Daniel. Contact : DanBoice@adaptivephilosophy.foundation.

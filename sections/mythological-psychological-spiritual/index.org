@@ -40,6 +40,8 @@ Section page: [[id:41ea6574-40a5-8179-bb70-d36484b4ccbe][Mythological, Psycholog
 - [[id:41ea6574-40a5-81c7-9c35-ebffcc54ba64][Magic]]
 - [[id:41ea6574-40a5-815c-9f52-db123baff2cf][Manifesting Realities]]
 - [[id:41ea6574-40a5-8154-8b31-c4f8f2788c77][Meditation, Hypnosis, Prayer]]
+  - [[id:424a6574-40a5-81ba-aa46-ed8d9f551ad0][Generative Trance: Stephen Gilligan, Erickson and Self-Relations]]
+  - [[id:424a6574-40a5-81b8-a44b-c114f2c8fdb6][Hypnosis and Consciousness Research]]
 - [[id:41ea6574-40a5-81f6-8d49-c4a924a1293b][Mythic Journeys]]
 - [[id:41ea6574-40a5-814f-8940-f36cfef23ba3][Narratives and Life Objectives]]
 - [[id:41ea6574-40a5-8154-9478-e3920eeb3c09][Organizational Dynamics and Psychology]]

@@ -3,8 +3,8 @@
 :NOTION_ID: 41ea657440a581c395a1ca3235938bac
 :NOTION_URL: https://app.notion.com/p/41ea657440a581c395a1ca3235938bac
 :VISIBILITY: public
-:VERSION: 1.0
-:LAST_UPDATE: [2026-11-19 Thu 17:07]
+:VERSION: 1.1
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 41da6574-40a5-8141-94b1-f3e0c5334ac4
 :PRIVATE_NOTION_ID: 41da657440a5814194b1f3e0c5334ac4
 :SLUG: justice-and-fairness
@@ -12,12 +12,12 @@
 :ROAM_TITLE: IC/Philosophical/Justice and Fairness
 :SITE_URL: https://research.dan.credit/philosophical/justice-and-fairness
 :FIRESTORE_PATH: ic_public/root/byPath/philosophical~justice-and-fairness
-:SYNC_HASH: 6bb05afe2b599a07
+:SYNC_HASH: 3ab54c577dfe7c5d
 :SYNC_SOURCE: notion
 :END:
 #+title: Justice and Fairness
 #+filetags: :public:Philosophical:Social_and_Political_Philosophy:Society_and_Politics:Ethics:Subtopic:
-#+date: [2026-11-19 Thu 17:07]
+#+date: [2026-11-26 Thu 00:20]
 #+language: en
 #+startup: overview
 
@@ -37,6 +37,7 @@ Justice and fairness concern what people are owed and how benefits and burdens s
 
 - [[id:41ea6574-40a5-8107-99bc-ec3e160a2ca8][Philosophical]] (parent page in this map)
 - [[https://app.notion.com/p/411a657440a581029bb3d5d17325feaa][Research Threads (map of my mind)]] (public map of research threads)
+- [[id:424a6574-40a5-8169-9eb5-fb468c939984][Rawls's Original Position: Justice as Fairness and the Veil of Ignorance]] (new, Nov 26, 2026: justice as fairness and the veil of ignorance)
 
 -----
 
@@ -53,7 +54,7 @@ Penseurs et philosophes essentiels :
 - *Plato* : Philosophe ; la République, la théorie des Idées et les dialogues socratiques.
 - *Aristotle* : Philosophe ; Éthique à Nicomaque (la vertu comme juste milieu), fondateur de la logique formelle, Métaphysique.
 
-Lectures recommandées (pages publiques, titres conservés tels quels) : Philosophical ; Research Threads (map of my mind).
+Lectures recommandées (pages publiques, titres conservés tels quels) : Philosophical ; Research Threads (map of my mind) ; Rawls's Original Position: Justice as Fairness and the Veil of Ignorance (nouveau, 26 novembre 2026 : la justice comme équité et le voile d'ignorance).
 
 
 Mise en page préparée avec Cadmus (assistant IA) le 19 novembre 2026 à partir de la carte Roam de Daniel ; les sujets et les idées sont ceux de Daniel Bryan Boice. Les résumés et les listes de penseurs sont des aperçus généraux préparés par l'IA, et non les opinions de Daniel.

@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-8176-8c33-ccbc3ca749c2
+:NOTION_ID: 424a657440a581768c33ccbc3ca749c2
+:NOTION_URL: https://app.notion.com/p/424a657440a581768c33ccbc3ca749c2
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: 6f23824916f19190
+:SYNC_SOURCE: notion
+:END:
+#+title: Embodied and Enactive Mind
+#+filetags: :Tag:Embodied_and_Enactive_Mind:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Esprit incarné et énactif

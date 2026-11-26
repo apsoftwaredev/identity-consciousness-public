@@ -1,0 +1,110 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81b9-ad81-d9cdb1969529
+:NOTION_ID: 424a657440a581b9ad81d9cdb1969529
+:NOTION_URL: https://app.notion.com/p/424a657440a581b9ad81d9cdb1969529
+:VISIBILITY: public
+:VERSION: 1.1
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
+:PRIVATE_TWIN: 424a6574-40a5-810b-b918-c1d562126748
+:PRIVATE_NOTION_ID: 424a657440a5810bb918c1d562126748
+:SYNC_HASH: 077a1c15ba54a502
+:SYNC_SOURCE: notion
+:END:
+#+title: Concept and Logic Tag Guide
+#+filetags: :public:Consciousness:Philosophy_of_Mind:Logic_Language_and_Meaning:Knowledge:Logic_and_Mathematics:Formal_Logic:Informal_Logic_and_Fallacies:Sub_subtopic:
+#+date: [2026-11-26 Thu 00:20]
+#+language: en
+#+startup: overview
+
+/Version 1.1 · Last public update Nov 26, 2026, 12:20 AM PT ·/ /[[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][Version history]]/
+
+Part of [[id:424a6574-40a5-8169-82de-f52026892d29][Consciousness Research Directory]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+The shared tag scheme for the Identity and Consciousness map, extended on Nov 25, 2026 with concept tags for philosophy of mind and logic. Tags live in the <mention url="https://app.notion.com/p/41ea657440a58182aafed4fc292b3bc5" type="database">Research Tags</mention> database; every page in <mention url="https://app.notion.com/p/41ea657440a58182a13bd573cacaeb46" type="database">Research Map Pages</mention> can carry several. Open any tag to see every page that uses it, or use the database's *By Tag* view. The 32 existing broad tags were kept and reused; 14 narrower concept tags were added only where no existing tag fit.
+
+* How to tag a page
+
+1. Pick *one or two broad tags* (existing scheme) for the area: for example Consciousness, Self and Identity, Mind and Machines, Logic and Mathematics.
+2. Add *concept tags* (new) only for ideas the page actually discusses: for example Hard Problem, Functionalism, Informal Logic and Fallacies.
+3. Keep Topic (the 8 sections) and Category (the 11 fields) as they are; tags cut across them.
+4. Don't create a new tag for a single page. Propose it here first; Daniel approves new tags.
+
+* New philosophy concept tags
+
+- [[id:424a6574-40a5-81c7-84c0-c98fd012c536][Hard Problem]] · why physical processes are accompanied by experience
+- [[id:424a6574-40a5-8170-aa41-d2978e25ecfe][Qualia and Phenomenal Experience]] · the felt qualities of experience
+- [[id:424a6574-40a5-8156-bc6e-f4415c2a114b][Physicalism]] · everything mental is physical or grounded in the physical
+- [[id:424a6574-40a5-81a9-bbb8-ebad03b57777][Dualism]] · mind and matter are distinct
+- [[id:424a6574-40a5-811f-b74a-facd3a8fa7e1][Functionalism]] · mental states are defined by causal role
+- [[id:424a6574-40a5-818d-8c69-e1844bcbd3c2][Panpsychism]] · experience is fundamental and widespread
+- [[id:424a6574-40a5-81b2-b057-d3015d8cd597][Illusionism]] · phenomenal properties are an introspective illusion
+- [[id:424a6574-40a5-81c7-872d-efc230dababf][Theories of Consciousness]] · GWT, IIT, higher-order, predictive processing, RPT, AST
+- [[id:424a6574-40a5-8176-8c33-ccbc3ca749c2][Embodied and Enactive Mind]] · mind depends on body and action
+- [[id:424a6574-40a5-8162-a0bd-c172623d6903][Intentionality]] · the 'aboutness' of mental states
+- [[id:424a6574-40a5-815a-b31a-fb8f01383cb4][Free Will]] · control over choices
+
+* New logic concept tags
+
+- [[id:424a6574-40a5-819c-87bd-c6d3522de94b][Formal Logic]] · validity by form; formal fallacies
+- [[id:424a6574-40a5-8106-b130-e9f9d67ccdbb][Informal Logic and Fallacies]] · everyday argument and reasoning errors
+- [[id:424a6574-40a5-81a3-9d17-fbbfa77e99f5][Argument and Reasoning]] · premises, conclusions, deduction, induction, abduction
+
+* Existing broad tags most used with these pages
+
+[[id:41ea6574-40a5-81fb-8c8f-f4e6aef50c67][Consciousness]] · [[id:41ea6574-40a5-8147-9b88-c907fa4e16f2][Self and Identity]] · [[id:41ea6574-40a5-815e-a9e3-d40e6e3888b9][Mind and Machines]] · [[id:41ea6574-40a5-8110-82f0-c26e334b753a][Knowledge]] · [[id:41ea6574-40a5-8146-aecf-c84bfa3ffee9][Reality]] · [[id:41ea6574-40a5-81b6-a1e2-d72d1825e94d][Logic and Mathematics]] · [[id:41ea6574-40a5-8144-8895-da05a294674b][Language and Communication]] · [[id:41ea6574-40a5-8181-96f9-d2f21af3dd33][Brain and Nervous System]] · [[id:41ea6574-40a5-8156-b7d2-c220c1aa708f][Philosophy of Science]] · [[id:41ea6574-40a5-81b7-99f1-c077ab04366c][Development and Learning]] · [[id:41ea6574-40a5-81a9-8f88-cfa2a324baf6][History of Ideas]] · [[id:41ea6574-40a5-8193-9985-c232cc851068][Quantum Physics]] · [[id:41ea6574-40a5-81af-9f24-cdbd823fa05f][Time and Space]] · [[id:41ea6574-40a5-819b-b732-e9a3d08305c7][Ethics]]
+
+* Cross-reference map (concept → where to read)
+
+| Concept tag | Pairs with broad tag | Main pages | Reference |
+| ----- | ----- | ----- | ----- |
+| Hard Problem | Consciousness | State of the Field; Reading Lists | [IEP](https://iep.utm.edu/hard-problem-of-conciousness/) |
+| Qualia and Phenomenal Experience | Consciousness | State of the Field | [SEP](https://plato.stanford.edu/entries/qualia/) |
+| Physicalism / Dualism / Functionalism | Reality; Consciousness | State of the Field; Reading Lists | [SEP Physicalism](https://plato.stanford.edu/entries/physicalism/) |
+| Panpsychism / Illusionism | Consciousness; Reality | State of the Field; Key Thinkers | [SEP Panpsychism](https://plato.stanford.edu/entries/panpsychism/) |
+| Theories of Consciousness | Brain and Nervous System | State of the Field; Study Plans | [PhilPapers](https://philpapers.org/browse/theories-of-consciousness) |
+| Embodied and Enactive Mind | Self and Identity | Reading Lists | [SEP](https://plato.stanford.edu/entries/embodied-cognition/) |
+| Intentionality | Language and Communication | Reading Lists | [SEP](https://plato.stanford.edu/entries/intentionality/) |
+| Free Will | Ethics; Self and Identity | Reading Lists | [SEP](https://plato.stanford.edu/entries/freewill/) |
+| Formal Logic / Argument and Reasoning | Logic and Mathematics | Logical Fallacies; Study Plans | [SEP Classical Logic](https://plato.stanford.edu/entries/logic-classical/) |
+| Informal Logic and Fallacies | Logic and Mathematics; Knowledge | Logical Fallacies | [SEP Fallacies](https://plato.stanford.edu/entries/fallacies/) |
+
+* New concept tags (Nov 26, 2026)
+
+Seven tags added for the new research threads. They follow the same scheme: one narrow concept tag per page plus the broad tags it sits under.
+
+| Concept tag | Broad tags used with it | Where to read | Reference |
+| ----- | ----- | ----- | ----- |
+| [[id:424a6574-40a5-81ec-a6c9-d65b71b18956][Hypnosis and Trance]] | Consciousness; Mental Health | [[id:424a6574-40a5-81b8-a44b-c114f2c8fdb6][Hypnosis and Consciousness Research]], [[id:424a6574-40a5-81ba-aa46-ed8d9f551ad0][Generative Trance]] | [PhilPapers](https://philpapers.org/browse/hypnosis-and-consciousness) |
+| [[id:424a6574-40a5-81bd-b67d-e449b5c2060c][Quantum Mind]] | Quantum Physics; Philosophy of Science | [[id:424a6574-40a5-8191-a619-c40e8c2c408c][Quantum Mechanics, Consciousness and Identity]] | [SEP](https://plato.stanford.edu/entries/qt-consciousness/) |
+| [[id:424a6574-40a5-81f7-be71-d53cfe65aa53][Non-Duality and Advaita]] | Eastern Thought; Spirituality | [[id:424a6574-40a5-812d-ae00-f68efbfe5d45][Hinduism and Mysticism]], [[id:424a6574-40a5-816f-9c07-ceb6e4d30317][Non-Dual Ethics]] | [IEP](https://iep.utm.edu/advaita-vedanta/) |
+| [[id:424a6574-40a5-81dd-81f1-c089da2e1b7d][Mysticism and Religious Experience]] | Religion; Spirituality | [[id:424a6574-40a5-812d-ae00-f68efbfe5d45][Hinduism and Mysticism]] | [SEP](https://plato.stanford.edu/entries/mysticism/) |
+| [[id:424a6574-40a5-8136-92c1-dee242ab459a][Justice and Social Contract]] | Ethics; Society and Politics | [[id:424a6574-40a5-8169-9eb5-fb468c939984][Rawls's Original Position]] | [SEP](https://plato.stanford.edu/entries/original-position/) |
+| [[id:424a6574-40a5-81ca-8648-c4fa55472562][Ethics of Care]] | Ethics; Virtue; Community | [[id:424a6574-40a5-81b2-933b-e409a95a50f7][Carol Gilligan and the Ethics of Care]], [[id:424a6574-40a5-816f-9c07-ceb6e4d30317][Non-Dual Ethics]] | [IEP](https://iep.utm.edu/care-eth/) |
+| [[id:424a6574-40a5-81e0-bf77-f4ea0093a7d2][Present Moment and Time Consciousness]] | Consciousness; Time and Space | [[id:424a6574-40a5-81e1-91ae-e9f1a87fba72][The Bubble of Awareness]] | [SEP](https://plato.stanford.edu/entries/consciousness-temporal/) |
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research build on a voice call on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: tag definitions cite SEP, IEP and PhilPapers entries linked from each tag page.
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 25, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref). Summaries are general AI-prepared overviews, not Daniel's own views.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+* Français / French :french:
+*Résumé :* le schéma d'étiquettes partagé de la carte Identité et conscience, élargi le 25 novembre 2026 avec des étiquettes de concepts en philosophie de l'esprit et en logique. Les 32 étiquettes générales existantes sont conservées ; 14 étiquettes de concepts plus précises ont été ajoutées seulement là où aucune ne convenait.
+
+*Comment étiqueter :* 1) une ou deux étiquettes générales ; 2) des étiquettes de concepts seulement pour les idées réellement traitées ; 3) Sujet et Catégorie restent inchangés ; 4) pas de nouvelle étiquette pour une seule page ; Daniel approuve les nouvelles étiquettes.
+
+*Nouvelles étiquettes de concepts philosophiques :* Problème difficile ; Qualia et expérience phénoménale ; Physicalisme ; Dualisme ; Fonctionnalisme ; Panpsychisme ; Illusionnisme ; Théories de la conscience ; Esprit incarné et énactif ; Intentionnalité ; Libre arbitre.
+
+*Nouvelles étiquettes de logique :* Logique formelle ; Logique informelle et sophismes ; Argumentation et raisonnement.
+
+*Étiquettes générales souvent associées :* Conscience ; Soi et identité ; Esprit et machines ; Connaissance ; Réalité ; Logique et mathématiques ; Langage et communication ; Cerveau et système nerveux ; Philosophie des sciences ; Développement et apprentissage ; Histoire des idées ; Physique quantique ; Temps et espace ; Éthique.
+
+Sept étiquettes ajoutées le 26 novembre 2026 pour les nouveaux fils de recherche : Hypnose et transe ; Esprit quantique ; Non-dualité et Advaita ; Mysticisme et expérience religieuse ; Justice et contrat social ; Éthique du care ; Moment présent et conscience du temps. Même schéma : une étiquette de concept précise par page, avec les étiquettes larges correspondantes.
+
+** Provenance (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source. Outils : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion ; tous les liens ont été vérifiés. Les résumés sont des aperçus généraux préparés par l'IA, pas les opinions de Daniel. Relecture humaine : en attente de Daniel.

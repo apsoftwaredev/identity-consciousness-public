@@ -3,8 +3,8 @@
 :NOTION_ID: 41ea657440a58178afb4cd5cd9ddc40c
 :NOTION_URL: https://app.notion.com/p/41ea657440a58178afb4cd5cd9ddc40c
 :VISIBILITY: public
-:VERSION: 1.0
-:LAST_UPDATE: [2026-11-19 Thu 17:07]
+:VERSION: 1.1
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 41ea6574-40a5-8189-b7cd-cb19285ae5d2
 :PRIVATE_NOTION_ID: 41ea657440a58189b7cdcb19285ae5d2
 :SLUG: ethics
@@ -12,12 +12,12 @@
 :ROAM_TITLE: IC/Ethics/Ethics
 :SITE_URL: https://research.dan.credit/ethics/ethics
 :FIRESTORE_PATH: ic_public/root/byPath/ethics~ethics
-:SYNC_HASH: 0fbdf1e4468121b1
+:SYNC_HASH: 28d9a53ee88ecc83
 :SYNC_SOURCE: notion
 :END:
 #+title: Ethics
 #+filetags: :public:Ethics:Ethics_and_Virtue:Section:
-#+date: [2026-11-19 Thu 17:07]
+#+date: [2026-11-26 Thu 00:20]
 #+language: en
 #+startup: overview
 
@@ -38,6 +38,8 @@ Ethics studies what is good and right and how we ought to treat one another. Thi
 
 - [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]] (landing page of this map)
 - [[https://app.notion.com/p/411a657440a581029bb3d5d17325feaa][Research Threads (map of my mind)]] (public map of research threads)
+- [[id:424a6574-40a5-816f-9c07-ceb6e4d30317][Non-Dual Ethics: What Follows from a Field-of-Awareness View]] (new, Nov 26, 2026: what a non-dual, field-of-awareness view implies for ethics)
+- [[id:424a6574-40a5-81b2-933b-e409a95a50f7][Carol Gilligan and the Ethics of Care]] (new, Nov 26, 2026: Carol Gilligan's different voice and care ethics)
 
 -----
 
@@ -55,7 +57,7 @@ Penseurs et philosophes essentiels :
 - *John Stuart Mill* : Philosophe ; L'utilitarisme (1863) et De la liberté (1859).
 - *John Rawls* : Philosophe ; Théorie de la justice (1971), la justice comme équité.
 
-Lectures recommandées (pages publiques, titres conservés tels quels) : Identity and Consciousness: Public Research Map ; Research Threads (map of my mind).
+Lectures recommandées (pages publiques, titres conservés tels quels) : Identity and Consciousness: Public Research Map ; Research Threads (map of my mind) ; Non-Dual Ethics: What Follows from a Field-of-Awareness View (nouveau, 26 novembre 2026 : ce qu'une vision non duelle implique pour l'éthique) ; Carol Gilligan and the Ethics of Care (nouveau, 26 novembre 2026 : la « voix différente » de Carol Gilligan et l'éthique du care).
 
 
 Mise en page préparée avec Cadmus (assistant IA) le 19 novembre 2026 à partir de la carte Roam de Daniel ; les sujets et les idées sont ceux de Daniel Bryan Boice. Les résumés et les listes de penseurs sont des aperçus généraux préparés par l'IA, et non les opinions de Daniel.

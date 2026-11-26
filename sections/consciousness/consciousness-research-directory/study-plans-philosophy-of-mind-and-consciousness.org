@@ -1,0 +1,98 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-8128-ba29-eeee281292ef
+:NOTION_ID: 424a657440a58128ba29eeee281292ef
+:NOTION_URL: https://app.notion.com/p/424a657440a58128ba29eeee281292ef
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-25 Wed 23:46]
+:PRIVATE_TWIN: 424a6574-40a5-81c2-8810-e07e0ab794ee
+:PRIVATE_NOTION_ID: 424a657440a581c28810e07e0ab794ee
+:SYNC_HASH: 2c32b743f145572c
+:SYNC_SOURCE: notion
+:END:
+#+title: Study Plans: Philosophy of Mind and Consciousness
+#+filetags: :public:Consciousness:Philosophy_of_Mind:Development_and_Learning:Argument_and_Reasoning:Theories_of_Consciousness:Sub_subtopic:
+#+date: [2026-11-25 Wed 23:46]
+#+language: en
+#+startup: overview
+
+/Version 1.0 · Last public update Nov 25, 2026, 11:46 PM PT ·/ /[[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][Version history]]/
+
+Part of [[id:424a6574-40a5-8169-82de-f52026892d29][Consciousness Research Directory]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+Three learning paths for philosophy of mind and consciousness, from first questions to research-level debates. Each path lists weekly units, free readings first (Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy, open textbooks, MIT OpenCourseWare), books to add later, one lecture to watch, and a short exercise. Pace is a suggestion: about 3 to 5 hours a week. Pair each path with the [[id:424a6574-40a5-811f-80ab-f6c0eaa035cf][Logical Fallacies: Formal and Informal]] page as a reasoning check.
+
+* Path 1 · Beginner (6 weeks): "What is a mind?"
+
+Goal: understand the main questions and positions well enough to explain them in your own words.
+
+| Week | Theme | Read (free) | Watch | Exercise |
+| ----- | ----- | ----- | ----- | ----- |
+| 1 | How to argue | [SEP: Argument](https://plato.stanford.edu/entries/argument/); [IEP: Deductive and Inductive Arguments](https://iep.utm.edu/deductive-inductive-arguments/) | [Crash Course Philosophy #2](https://www.youtube.com/watch?v=NKEhdsnKKHs) | Rewrite one news argument as premises and conclusion. |
+| 2 | What is consciousness? | [IEP: Consciousness](https://iep.utm.edu/consciousness/) | [Chalmers, TED](https://www.youtube.com/watch?v=uhRhtFFhNzQ) | Write one paragraph: "easy problems vs hard problem." |
+| 3 | Mind and body | [IEP: Dualism](https://iep.utm.edu/dualism/); [IEP: Functionalism](https://iep.utm.edu/functism/) | [Dennett, TED](https://www.youtube.com/watch?v=fjbWr3ODbAo) | Table: dualism, physicalism, functionalism, one strength and one weakness each. |
+| 4 | What it is like | Nagel, [What Is It Like to Be a Bat?](https://doi.org/10.2307/2183914) (short paper); [IEP: Qualia](https://iep.utm.edu/qualia/) | [Seth, TED](https://www.youtube.com/watch?v=lyu7v7nWzfo) | Describe one experience you cannot fully put into words. |
+| 5 | Minds and machines | [IEP: Chinese Room](https://iep.utm.edu/chineser/) | [Block, Talks at Google](https://www.youtube.com/watch?v=6lHHxcxurhQ) | Could a chatbot be conscious? Argue both sides in 200 words each. |
+| 6 | Self and identity | [IEP: Personal Identity](https://iep.utm.edu/person-i/) | [Goff, TEDx](https://www.youtube.com/watch?v=UCxhoqzEaUE) | Write your current view in one page; note which fallacies you avoided. |
+
+Book to add (optional): Susan Blackmore, /Consciousness: A Very Short Introduction/ (OUP, 2nd ed. 2017).
+
+* Path 2 · Intermediate (10 weeks): theories and arguments
+
+Goal: read primary texts, reconstruct arguments, and compare scientific theories.
+
+1. *Logic tools.* [forall x: Calgary](https://forallx.openlogicproject.org/) (free open textbook), chapters on sentential logic; [IEP: Propositional Logic](https://iep.utm.edu/prop-log/).
+2. *The hard problem.* [Chalmers 1995](https://consc.net/papers/facing.pdf); [SEP: Zombies](https://plato.stanford.edu/entries/zombies/).
+3. *Knowledge argument and explanatory gap.* [Jackson 1982](https://doi.org/10.2307/2960077); [SEP: Qualia: The Knowledge Argument](https://plato.stanford.edu/entries/qualia-knowledge/).
+4. *Access vs phenomenal.* [Block 1995](https://doi.org/10.1017/S0140525X00038188).
+5. *Physicalism and its rivals.* [SEP: Physicalism](https://plato.stanford.edu/entries/physicalism/); [SEP: Mind–Brain Identity](https://plato.stanford.edu/entries/mind-identity/); [SEP: Eliminative Materialism](https://plato.stanford.edu/entries/materialism-eliminative/).
+6. *Global workspace.* [Dehaene & Changeux 2011](https://doi.org/10.1016/j.neuron.2011.03.018). Watch: [Dehaene, Collège de France (in French)](https://www.youtube.com/watch?v=tD06-dheMoM).
+7. *Integrated information.* [IEP: Integrated Information Theory](https://iep.utm.edu/int-info/). Watch: [Koch, MIT CBMM](https://cbmm.mit.edu/video/integrated-information-theory-consciousness-11703).
+8. *Higher-order theories.* [SEP](https://plato.stanford.edu/entries/consciousness-higher/); [IEP](https://iep.utm.edu/higher-order-theories-of-consciousness/).
+9. *Predictive processing and the body.* [Clark 2013](https://doi.org/10.1017/S0140525X12000477). Watch: [Seth, Royal Institution](https://www.youtube.com/watch?v=xRel1JKOEbI).
+10. *Embodied and enactive mind.* [SEP: Embodied Cognition](https://plato.stanford.edu/entries/embodied-cognition/); [Clark & Chalmers 1998](https://doi.org/10.1093/analys/58.1.7).
+
+Free course alongside: [MIT OpenCourseWare 24.09 Minds and Machines](https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/).
+Textbooks to add: John Heil, /Philosophy of Mind: A Contemporary Introduction/ (Routledge); Susan Blackmore and Emily Troscianko, /Consciousness: An Introduction/ (Routledge, 3rd ed. 2018).
+Exercise each week: a one-page argument map (premises, conclusion, strongest objection, reply).
+
+* Path 3 · Advanced (12+ weeks): live research debates
+
+Goal: follow and contribute to current debates; read journals; write a short position paper.
+
+- *State of the art reviews:* [Seth & Bayne 2022](https://doi.org/10.1038/s41583-022-00587-4); [Koch et al. 2016](https://doi.org/10.1038/nrn.2016.22); [SEP: Neuroscience of Consciousness](https://plato.stanford.edu/entries/consciousness-neuroscience/).
+- *Theory tests:* [Cogitate Consortium 2025](https://doi.org/10.1038/s41586-025-08888-1); the IIT "pseudoscience" letter and replies ([Fleming et al. 2023](https://doi.org/10.31234/osf.io/zsr78)); [IIT 4.0](https://doi.org/10.1371/journal.pcbi.1011465); [Mashour et al. 2020](https://doi.org/10.1016/j.neuron.2020.01.026).
+- *Illusionism vs realism:* Frankish's [six-lecture course](https://www.youtube.com/playlist?list=PLiDYw1G3ZEaLizOlf6flLc876ZpsIzmEs); Frankish, "Illusionism as a Theory of Consciousness," /Journal of Consciousness Studies/ 23 (2016).
+- *Panpsychism and Russellian monism:* [SEP: Panpsychism](https://plato.stanford.edu/entries/panpsychism/); [SEP: Russellian Monism](https://plato.stanford.edu/entries/russellian-monism/); Goff, /Galileo's Error/ (2019).
+- *AI consciousness:* [Butlin et al. 2023](https://arxiv.org/abs/2308.08708); [Chalmers 2023](https://arxiv.org/abs/2303.07103); Birch, /The Edge of Sentience/ (2024).
+- *Animal minds:* [SEP: Animal Consciousness](https://plato.stanford.edu/entries/consciousness-animal/); [New York Declaration on Animal Consciousness](https://sites.google.com/nyu.edu/nydeclaration/declaration).
+- *Self and time:* [SEP: Self-Consciousness](https://plato.stanford.edu/entries/self-consciousness/); [SEP: Temporal Consciousness](https://plato.stanford.edu/entries/consciousness-temporal/); [SEP: Unity of Consciousness](https://plato.stanford.edu/entries/consciousness-unity/).
+- *Keep current:* [PhilPapers: Consciousness](https://philpapers.org/browse/consciousness); the journal /Neuroscience of Consciousness/ (Oxford); /Journal of Consciousness Studies/; the [Association for the Scientific Study of Consciousness](https://theassc.org/).
+- *Capstone:* write a 3,000-word position paper defending one theory against its best objection; run it through the [[id:424a6574-40a5-811f-80ab-f6c0eaa035cf][Logical Fallacies: Formal and Informal]] and cite SEP/PhilPapers sources.
+
+* How this fits Adaptive Philosophy
+
+Each path connects to the sections of this map: Consciousness (theories), Identity (self), Quantum/Math/AI (machine minds, Orch-OR), and Biological and Neurological (brain evidence). Log progress on the private twin of this page.
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research build on a voice call on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: SEP, IEP and PhilPapers entries; forall x: Calgary (Open Logic Project); MIT OpenCourseWare 24.09; the primary papers listed with DOIs; Crash Course Philosophy, TED, Royal Institution, Collège de France, MIT CBMM and Talks at Google videos.
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 25, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref). Summaries are general AI-prepared overviews, not Daniel's own views.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+* Français / French :french:
+*Résumé :* trois parcours d'apprentissage en philosophie de l'esprit et sur la conscience, des premières questions aux débats de recherche. Chaque parcours propose des unités hebdomadaires, des lectures gratuites d'abord (Stanford Encyclopedia of Philosophy, Internet Encyclopedia of Philosophy, manuels libres, MIT OpenCourseWare), des livres à ajouter, une conférence à regarder et un exercice. Environ 3 à 5 heures par semaine.
+
+*Parcours 1 · Débutant (6 semaines) : « Qu'est-ce qu'un esprit ? »* Semaine 1 : comment argumenter. Semaine 2 : qu'est-ce que la conscience ? Semaine 3 : l'esprit et le corps (dualisme, fonctionnalisme). Semaine 4 : l'effet que cela fait (Nagel, qualia). Semaine 5 : esprits et machines (chambre chinoise). Semaine 6 : soi et identité. Livre : Susan Blackmore, /Consciousness: A Very Short Introduction/.
+
+*Parcours 2 · Intermédiaire (10 semaines) : théories et arguments.* Outils logiques (forall x) ; problème difficile ; argument de la connaissance ; accès et phénoménal ; physicalisme et rivaux ; espace de travail global (conférence de Dehaene au Collège de France, en français) ; information intégrée ; théories d'ordre supérieur ; traitement prédictif et corps ; esprit incarné et énactif. Cours gratuit : MIT 24.09 Minds and Machines. Exercice hebdomadaire : une carte d'argument d'une page.
+
+*Parcours 3 · Avancé (12 semaines et plus) : débats de recherche actuels.* Synthèses récentes (Seth et Bayne 2022) ; tests de théories (Cogitate 2025, controverse sur l'IIT) ; illusionnisme contre réalisme ; panpsychisme et monisme russellien ; conscience des IA (Butlin et al. 2023, Chalmers 2023, Birch 2024) ; esprits animaux ; soi et temps ; veille (PhilPapers, revues). Projet final : un article de position de 3 000 mots, vérifié avec la liste des sophismes.
+
+** Provenance (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source. Outils : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion ; tous les liens ont été vérifiés. Les résumés sont des aperçus généraux préparés par l'IA, pas les opinions de Daniel. Relecture humaine : en attente de Daniel.

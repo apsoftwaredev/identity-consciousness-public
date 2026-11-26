@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-8156-bc6e-f4415c2a114b
+:NOTION_ID: 424a657440a58156bc6ef4415c2a114b
+:NOTION_URL: https://app.notion.com/p/424a657440a58156bc6ef4415c2a114b
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: 7e5589b83ddcd7d3
+:SYNC_SOURCE: notion
+:END:
+#+title: Physicalism
+#+filetags: :Tag:Physicalism:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Physicalisme

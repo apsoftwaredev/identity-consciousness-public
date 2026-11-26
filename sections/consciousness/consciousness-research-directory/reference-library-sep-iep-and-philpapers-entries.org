@@ -1,0 +1,116 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-8167-9601-e8583483f456
+:NOTION_ID: 424a657440a581679601e8583483f456
+:NOTION_URL: https://app.notion.com/p/424a657440a581679601e8583483f456
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-25 Wed 23:46]
+:PRIVATE_TWIN: 424a6574-40a5-819c-b792-e5a2dcf8ee54
+:PRIVATE_NOTION_ID: 424a657440a5819cb792e5a2dcf8ee54
+:SYNC_HASH: cddc697e611404c4
+:SYNC_SOURCE: notion
+:END:
+#+title: Reference Library: SEP, IEP and PhilPapers Entries
+#+filetags: :public:Consciousness:Philosophy_of_Mind:Logic_Language_and_Meaning:Knowledge:Formal_Logic:Informal_Logic_and_Fallacies:Development_and_Learning:Sub_subtopic:
+#+date: [2026-11-25 Wed 23:46]
+#+language: en
+#+startup: overview
+
+/Version 1.0 · Last public update Nov 25, 2026, 11:46 PM PT ·/ /[[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][Version history]]/
+
+Part of [[id:424a6574-40a5-8169-82de-f52026892d29][Consciousness Research Directory]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+A reference library for this map: the exact Stanford Encyclopedia of Philosophy (SEP), Internet Encyclopedia of Philosophy (IEP) and PhilPapers entries for each topic, plus other major reference sites. All links were checked on Nov 25, 2026. SEP and IEP are free, peer-reviewed and written by specialists; PhilPapers is a free index of philosophy research where each category lists papers, books and surveys.
+
+* How to use these sources
+
+1. Start with the *IEP* entry for a plain-language overview.
+2. Read the *SEP* entry for depth and the standard bibliography.
+3. Open the *PhilPapers* category to see current papers, then follow the most-cited ones.
+4. Cite the entry author and revision date shown at the top of each SEP/IEP page.
+
+* Consciousness (general)
+
+- SEP: [Consciousness](https://plato.stanford.edu/entries/consciousness/) · [Unity of Consciousness](https://plato.stanford.edu/entries/consciousness-unity/) · [Temporal Consciousness](https://plato.stanford.edu/entries/consciousness-temporal/) · [Consciousness and Intentionality](https://plato.stanford.edu/entries/consciousness-intentionality/)
+- IEP: [Consciousness](https://iep.utm.edu/consciousness/)
+- PhilPapers: [Consciousness](https://philpapers.org/browse/consciousness) · [Phenomenal Consciousness](https://philpapers.org/browse/phenomenal-consciousness) · [Theories of Consciousness](https://philpapers.org/browse/theories-of-consciousness)
+
+* Hard problem, qualia, zombies
+
+- SEP: [Qualia](https://plato.stanford.edu/entries/qualia/) · [Qualia: The Knowledge Argument](https://plato.stanford.edu/entries/qualia-knowledge/) · [Zombies](https://plato.stanford.edu/entries/zombies/)
+- IEP: [Hard Problem of Consciousness](https://iep.utm.edu/hard-problem-of-conciousness/) · [Qualia](https://iep.utm.edu/qualia/)
+- PhilPapers: [The Hard Problem of Consciousness](https://philpapers.org/browse/the-hard-problem-of-consciousness) · [Qualia](https://philpapers.org/browse/qualia)
+
+* Mind–body positions
+
+- SEP: [Physicalism](https://plato.stanford.edu/entries/physicalism/) · [Dualism](https://plato.stanford.edu/entries/dualism/) · [Functionalism](https://plato.stanford.edu/entries/functionalism/) · [Mind–Brain Identity Theory](https://plato.stanford.edu/entries/mind-identity/) · [Eliminative Materialism](https://plato.stanford.edu/entries/materialism-eliminative/) · [Epiphenomenalism](https://plato.stanford.edu/entries/epiphenomenalism/) · [Mental Causation](https://plato.stanford.edu/entries/mental-causation/) · [Emergent Properties](https://plato.stanford.edu/entries/properties-emergent/)
+- IEP: [Dualism](https://iep.utm.edu/dualism/) · [Functionalism](https://iep.utm.edu/functism/) · [Philosophy of Mind](https://iep.utm.edu/mind/)
+- PhilPapers: [Philosophy of Mind](https://philpapers.org/browse/philosophy-of-mind) · [Physicalism about the Mind](https://philpapers.org/browse/physicalism-about-the-mind) · [Dualism](https://philpapers.org/browse/dualism) · [Functionalism](https://philpapers.org/browse/functionalism)
+
+* Scientific theories of consciousness
+
+- SEP: [Neuroscience of Consciousness](https://plato.stanford.edu/entries/consciousness-neuroscience/) · [Higher-Order Theories](https://plato.stanford.edu/entries/consciousness-higher/) · [Representational Theories](https://plato.stanford.edu/entries/consciousness-representational/)
+- IEP: [Integrated Information Theory](https://iep.utm.edu/int-info/) · [Higher-Order Theories](https://iep.utm.edu/higher-order-theories-of-consciousness/)
+- PhilPapers: [Global Workspace Theory](https://philpapers.org/browse/global-workspace-theory) · [Integrated Information Theory](https://philpapers.org/browse/integrated-information-theory) · [Higher-Order Theories](https://philpapers.org/browse/higher-order-theories-of-consciousness) · [Predictive Processing](https://philpapers.org/browse/predictive-processing) · [Representationalism](https://philpapers.org/browse/representationalism) · [Neuroscience of Consciousness](https://philpapers.org/browse/neuroscience-of-consciousness)
+
+* Illusionism, panpsychism, monism
+
+- SEP: [Panpsychism](https://plato.stanford.edu/entries/panpsychism/) · [Russellian Monism](https://plato.stanford.edu/entries/russellian-monism/) · [Neutral Monism](https://plato.stanford.edu/entries/neutral-monism/)
+- IEP: [Panpsychism](https://iep.utm.edu/panpsych/)
+- PhilPapers: [Illusionism about Consciousness](https://philpapers.org/browse/illusionism-about-consciousness) · [Panpsychism](https://philpapers.org/browse/panpsychism)
+
+* Embodied, enactive, phenomenology
+
+- SEP: [Embodied Cognition](https://plato.stanford.edu/entries/embodied-cognition/) · [Phenomenology](https://plato.stanford.edu/entries/phenomenology/) · [The Problem of Perception](https://plato.stanford.edu/entries/perception-problem/)
+- IEP: [Embodied Cognition](https://iep.utm.edu/embodied-cognition/) · [Phenomenology](https://iep.utm.edu/phenom/)
+- PhilPapers: [Embodiment and Situated Cognition](https://philpapers.org/browse/embodiment-and-situated-cognition)
+
+* Minds, machines and AI
+
+- SEP: [Artificial Intelligence](https://plato.stanford.edu/entries/artificial-intelligence/) · [Computational Theory of Mind](https://plato.stanford.edu/entries/computational-mind/) · [The Chinese Room Argument](https://plato.stanford.edu/entries/chinese-room/) · [Automated Reasoning](https://plato.stanford.edu/entries/reasoning-automated/)
+- IEP: [Artificial Intelligence](https://iep.utm.edu/art-inte/) · [Chinese Room Argument](https://iep.utm.edu/chineser/)
+- PhilPapers: [Machine Consciousness](https://philpapers.org/browse/machine-consciousness)
+
+* Self, identity, other minds, free will
+
+- SEP: [Personal Identity](https://plato.stanford.edu/entries/identity-personal/) · [Self-Consciousness](https://plato.stanford.edu/entries/self-consciousness/) · [Other Minds](https://plato.stanford.edu/entries/other-minds/) · [Animal Consciousness](https://plato.stanford.edu/entries/consciousness-animal/) · [Intentionality](https://plato.stanford.edu/entries/intentionality/) · [Free Will](https://plato.stanford.edu/entries/freewill/)
+- IEP: [Personal Identity](https://iep.utm.edu/person-i/)
+
+* Logic, argument and fallacies
+
+- SEP: [Fallacies](https://plato.stanford.edu/entries/fallacies/) · [Informal Logic](https://plato.stanford.edu/entries/logic-informal/) · [Classical Logic](https://plato.stanford.edu/entries/logic-classical/) · [Logical Consequence](https://plato.stanford.edu/entries/logical-consequence/) · [Modal Logic](https://plato.stanford.edu/entries/logic-modal/) · [Abduction](https://plato.stanford.edu/entries/abduction/) · [Argument](https://plato.stanford.edu/entries/argument/) · [Critical Thinking](https://plato.stanford.edu/entries/critical-thinking/)
+- IEP: [Fallacies](https://iep.utm.edu/fallacy/) · [Deductive and Inductive Arguments](https://iep.utm.edu/deductive-inductive-arguments/) · [Propositional Logic](https://iep.utm.edu/prop-log/) · [Argument](https://iep.utm.edu/argument/)
+- PhilPapers: [Fallacies](https://philpapers.org/browse/fallacies) · [Informal Logic](https://philpapers.org/browse/informal-logic) · [Logic and Philosophy of Logic](https://philpapers.org/browse/logic-and-philosophy-of-logic)
+
+* Other major reference sites
+
+- [PhilPapers 2020 Survey](https://survey2020.philpeople.org/): what professional philosophers believe (Bourget and Chalmers).
+- [Routledge Encyclopedia of Philosophy](https://www.rep.routledge.com/) (subscription; many libraries provide access).
+- [Open Logic Project](https://openlogicproject.org/) and [forall x: Calgary](https://forallx.openlogicproject.org/) (free logic textbooks).
+- [The Fallacy Files](https://www.fallacyfiles.org/) (Gary N. Curtis; taxonomy of fallacies with examples).
+- [Wireless Philosophy (Wi-Phi)](https://www.wi-phi.com/videos/) (free short philosophy videos).
+- [MIT OpenCourseWare 24.09 Minds and Machines](https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/) (free course).
+- [David Chalmers' video lectures](https://consc.net/video-lectures/).
+- [Association for the Scientific Study of Consciousness](https://theassc.org/).
+- Journals: /Neuroscience of Consciousness/ (Oxford UP, open access); /Journal of Consciousness Studies/ (Imprint Academic); /Philosophy and Phenomenological Research/; /Behavioral and Brain Sciences/.
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research build on a voice call on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: Stanford Encyclopedia of Philosophy ([plato.stanford.edu](http://plato.stanford.edu)), Internet Encyclopedia of Philosophy ([iep.utm.edu](http://iep.utm.edu)), PhilPapers ([philpapers.org](http://philpapers.org)), PhilPapers 2020 Survey, Routledge Encyclopedia of Philosophy, Open Logic Project, The Fallacy Files, Wireless Philosophy, MIT OpenCourseWare, [consc.net](http://consc.net), the ASSC.
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 25, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref). Summaries are general AI-prepared overviews, not Daniel's own views.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+* Français / French :french:
+*Résumé :* bibliothèque de références pour cette carte : les entrées exactes de la Stanford Encyclopedia of Philosophy (SEP), de l'Internet Encyclopedia of Philosophy (IEP) et de PhilPapers pour chaque thème, ainsi que d'autres grands sites de référence. Tous les liens ont été vérifiés le 25 novembre 2026. La SEP et l'IEP sont gratuites, évaluées par des pairs et rédigées par des spécialistes ; PhilPapers est un index gratuit de la recherche en philosophie.
+
+*Mode d'emploi :* 1) commencez par l'IEP pour une vue d'ensemble ; 2) lisez la SEP pour approfondir ; 3) ouvrez la catégorie PhilPapers pour les travaux récents ; 4) citez l'auteur de l'entrée et sa date de révision.
+
+*Rubriques :* conscience (général) ; problème difficile, qualia, zombies ; positions corps-esprit ; théories scientifiques de la conscience ; illusionnisme, panpsychisme, monisme ; esprit incarné, énactif, phénoménologie ; esprits, machines et IA ; soi, identité, autres esprits, libre arbitre ; logique, argumentation et sophismes ; autres sites (enquête PhilPapers 2020, Routledge Encyclopedia, Open Logic Project, Fallacy Files, Wi-Phi, MIT OCW, conférences de Chalmers, ASSC, revues). Les liens sont dans la version anglaise ci-dessus.
+
+** Provenance (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source. Outils : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion ; tous les liens ont été vérifiés. Les résumés sont des aperçus généraux préparés par l'IA, pas les opinions de Daniel. Relecture humaine : en attente de Daniel.

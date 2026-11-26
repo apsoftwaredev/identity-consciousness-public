@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-819c-87bd-c6d3522de94b
+:NOTION_ID: 424a657440a5819c87bdc6d3522de94b
+:NOTION_URL: https://app.notion.com/p/424a657440a5819c87bdc6d3522de94b
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: 66c4818d8c4d72bd
+:SYNC_SOURCE: notion
+:END:
+#+title: Formal Logic
+#+filetags: :Tag:Formal_Logic:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Logique formelle

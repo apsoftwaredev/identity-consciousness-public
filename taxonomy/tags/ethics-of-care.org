@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81ca-8648-c4fa55472562
+:NOTION_ID: 424a657440a581ca8648c4fa55472562
+:NOTION_URL: https://app.notion.com/p/424a657440a581ca8648c4fa55472562
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: 1da72b8f598cba25
+:SYNC_SOURCE: notion
+:END:
+#+title: Ethics of Care
+#+filetags: :Tag:Ethics_of_Care:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Éthique du care

@@ -12,5 +12,6 @@ Section page: [[id:41ea6574-40a5-81be-8f8d-c45f539d4d62][Quantum Physics, Mathem
 - [[id:41ea6574-40a5-8191-99d8-c819e82f734f][Neural Networks]]
 - [[id:41ea6574-40a5-813f-9e05-ef525d176ff9][Order, Chaos, and Complexity]]
 - [[id:41ea6574-40a5-8130-8a46-d40b0ccae903][Quantum States]]
+  - [[id:424a6574-40a5-8191-a619-c40e8c2c408c][Quantum Mechanics, Consciousness and Identity]]
 - [[id:41ea6574-40a5-8106-a39b-c7e20e5a1226][Time and Space]]
   - [[id:41ea6574-40a5-8102-b024-e16a944a499d][Relativity and Consciousness]]

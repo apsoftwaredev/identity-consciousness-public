@@ -1,0 +1,110 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-8190-8a80-c04c4385f397
+:NOTION_ID: 424a657440a581908a80c04c4385f397
+:NOTION_URL: https://app.notion.com/p/424a657440a581908a80c04c4385f397
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-25 Wed 23:46]
+:PRIVATE_TWIN: 424a6574-40a5-81a8-b33f-db0974e0f37e
+:PRIVATE_NOTION_ID: 424a657440a581a8b33fdb0974e0f37e
+:SYNC_HASH: 1a032757d8b3b523
+:SYNC_SOURCE: notion
+:END:
+#+title: Key Current Thinkers in Consciousness and Philosophy of Mind
+#+filetags: :public:Consciousness:Philosophy_of_Mind:Biology_and_Neuroscience:Theories_of_Consciousness:History_of_Ideas:Mind_and_Machines:Sub_subtopic:
+#+date: [2026-11-25 Wed 23:46]
+#+language: en
+#+startup: overview
+
+/Version 1.0 · Last public update Nov 25, 2026, 11:46 PM PT ·/ /[[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][Version history]]/
+
+Part of [[id:424a6574-40a5-8169-82de-f52026892d29][Consciousness Research Directory]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+Who is shaping consciousness research and philosophy of mind today, with a one-line position for each and a place to start. Living thinkers are listed first; recently deceased figures whose work still drives the debate are listed separately and marked. Affiliations change, so check each person's own page before citing one.
+
+* Philosophers (living)
+
+- *David Chalmers* (NYU): named the hard problem; argues experience is not explained by function alone; open to panpsychism; writes on AI and LLM consciousness. Start: /The Conscious Mind/ (1996); [Facing Up to the Problem of Consciousness](https://consc.net/papers/facing.pdf).
+- *Thomas Nagel* (NYU, emeritus): subjective point of view cannot be captured by objective science as now conceived. Start: [What Is It Like to Be a Bat?](https://doi.org/10.2307/2183914) (1974); /Mind and Cosmos/ (2012).
+- *Ned Block* (NYU): phenomenal vs access consciousness; argues experience can overflow what we can report. Start: [On a Confusion about a Function of Consciousness](https://doi.org/10.1017/S0140525X00038188) (1995).
+- *Patricia Churchland* (UC San Diego): neurophilosophy; the mind is to be understood through the brain. Start: /Neurophilosophy/ (1986); /Touching a Nerve/ (2013).
+- *Paul Churchland* (UC San Diego): eliminative materialism; folk psychology may be replaced by neuroscience. Start: /Matter and Consciousness/ (3rd ed., 2013); [SEP: Eliminative Materialism](https://plato.stanford.edu/entries/materialism-eliminative/).
+- *Keith Frankish* (Sheffield): illusionism; phenomenal properties are an introspective illusion. Start: [Illusionism page](https://www.keithfrankish.com/illusionism/).
+- *Philip Goff* (Durham): panpsychism; consciousness is the intrinsic nature of matter. Start: /Galileo's Error/ (2019).
+- *Galen Strawson*: "realistic monism"; a real physicalism leads to panpsychism. Start: "Realistic Monism," /Journal of Consciousness Studies/ 13 (2006).
+- *David Rosenthal* (CUNY Graduate Center): higher-order thought theory. Start: /Consciousness and Mind/ (2005); [SEP: Higher-Order Theories](https://plato.stanford.edu/entries/consciousness-higher/).
+- *Peter Carruthers* (Maryland): higher-order and workspace views; questions whether there is a fact of the matter about animal consciousness. Start: /Human and Animal Minds/ (2019).
+- *Jesse Prinz* (CUNY Graduate Center): AIR theory, consciousness arises from attended intermediate-level representations. Start: /The Conscious Brain/ (2012).
+- *Andy Clark* (Sussex): predictive processing and the extended mind. Start: [Whatever Next?](https://doi.org/10.1017/S0140525X12000477) (2013); /The Experience Machine/ (2023).
+- *Jakob Hohwy* (Monash): predictive processing and the self. Start: /The Predictive Mind/ (2013).
+- *Evan Thompson* (British Columbia): enactivism and contemplative science. Start: /Mind in Life/ (2007); /Waking, Dreaming, Being/ (2014).
+- *Alva Noë* (UC Berkeley): perception is something we do, not something that happens in us. Start: /Action in Perception/ (2004); /Out of Our Heads/ (2009).
+- *Thomas Metzinger* (Mainz, emeritus): self-model theory; there is no self, only a transparent self-model. Start: /The Ego Tunnel/ (2009).
+- *Eric Schwitzgebel* (UC Riverside): skeptic about introspection and about confident AI-consciousness claims. Start: /The Weirdness of the World/ (2024).
+- *Susan Schneider* (Florida Atlantic): tests for machine consciousness. Start: /Artificial You/ (2019).
+- *Jonathan Birch* (LSE): sentience under uncertainty, animals and AI. Start: /The Edge of Sentience/ (OUP, 2024, open access).
+- *Michael Tye* (Texas at Austin): representationalism about experience. Start: [SEP: Representational Theories](https://plato.stanford.edu/entries/consciousness-representational/).
+
+* Scientists (living)
+
+- *Anil Seth* (Sussex): experience as "controlled hallucination," grounded in the living body. Start: /Being You/ (2021); [TED talk](https://www.youtube.com/watch?v=lyu7v7nWzfo).
+- *Christof Koch* (Allen Institute): proponent of IIT; formerly worked with Francis Crick on neural correlates. Start: /The Feeling of Life Itself/ (2019).
+- *Giulio Tononi* (Wisconsin–Madison): originator of integrated information theory. Start: [Tononi 2004](https://doi.org/10.1186/1471-2202-5-42); [IIT 4.0](https://doi.org/10.1371/journal.pcbi.1011465).
+- *Stanislas Dehaene* (Collège de France): global neuronal workspace; signatures of conscious access. Start: /Consciousness and the Brain/ (2014).
+- *Bernard Baars*: originated global workspace theory. Start: /A Cognitive Theory of Consciousness/ (1988).
+- *Hakwan Lau*: higher-order "perceptual reality monitoring." Start: /In Consciousness We Trust/ (2022); [Lau & Rosenthal 2011](https://doi.org/10.1016/j.tics.2011.05.009).
+- *Victor Lamme* (Amsterdam): recurrent processing theory. Start: [Lamme 2006](https://doi.org/10.1016/j.tics.2006.09.001).
+- *Michael Graziano* (Princeton): attention schema theory. Start: /Rethinking Consciousness/ (2019).
+- *Karl Friston* (UCL): free-energy principle behind predictive processing.
+- *Antonio Damasio* (USC): feeling and homeostasis as the root of mind. Start: /Feeling & Knowing/ (2021).
+- *Mark Solms* (Cape Town): consciousness begins in brainstem affect. Start: /The Hidden Spring/ (2021).
+- *Joseph LeDoux* (NYU): higher-order view of emotional experience.
+- *Liad Mudrik and Lucia Melloni*: leaders of adversarial collaborations that pit theories against each other ([Cogitate 2025](https://doi.org/10.1038/s41586-025-08888-1)).
+- *Roger Penrose and Stuart Hameroff*: Orch-OR, a quantum theory of consciousness (minority view; links to the Quantum section of this map).
+- *Donald Hoffman* (UC Irvine): interface theory; perception hides reality. Start: /The Case Against Reality/ (2019).
+
+* Recently deceased, still central
+
+- *Daniel Dennett* (1942 – April 19, 2024): consciousness as a "user illusion"; multiple drafts model; heterophenomenology. Start: /Consciousness Explained/ (1991); [TED: The illusion of consciousness](https://www.youtube.com/watch?v=fjbWr3ODbAo).
+- *John Searle* (1932 – September 17, 2025): biological naturalism; Chinese Room argument. Start: [Minds, Brains, and Programs](https://doi.org/10.1017/S0140525X00005756) (1980).
+- *Fred Dretske* (1932 – 2013): representational naturalism.
+- *Jerry Fodor* (1935 – 2017): language of thought; skeptic of massive modularity.
+
+* Classic figures (for history)
+
+René Descartes (dualism), William James (stream of consciousness), Edmund Husserl (phenomenology; [SEP](https://plato.stanford.edu/entries/phenomenology/)), Gilbert Ryle (/The Concept of Mind/, 1949), U. T. Place and J. J. C. Smart (identity theory; [SEP](https://plato.stanford.edu/entries/mind-identity/)), Hilary Putnam (functionalism), Francis Crick (/The Astonishing Hypothesis/, 1994), Derek Parfit (personal identity, /Reasons and Persons/, 1984).
+
+* Watch
+
+- [How do you explain consciousness?](https://www.youtube.com/watch?v=uhRhtFFhNzQ) · Chalmers · TED
+- [Is there consciousness beyond the brain?](https://www.youtube.com/watch?v=UCxhoqzEaUE) · Goff · TEDxNewEngland
+- [How the brain shapes reality](https://www.youtube.com/watch?v=A1Ghrd7NBtk) · Andy Clark · The Royal Institution
+- [Hakwan Lau: Can Science Settle Consciousness?](https://www.youtube.com/watch?v=mlprlpY1gmA) · Consciousness Live!
+- [Chalmers' own list of video lectures](https://consc.net/video-lectures/)
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research build on a voice call on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: the named works of each thinker; death dates for Daniel Dennett (April 19, 2024) and John Searle (September 17, 2025; The Guardian obituary and APA In Memoriam); SEP and PhilPapers; TED, TEDx, Royal Institution and Consciousness Live! videos; [consc.net](http://consc.net).
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 25, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref). Summaries are general AI-prepared overviews, not Daniel's own views.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+* Français / French :french:
+*Résumé :* les personnes qui façonnent aujourd'hui la recherche sur la conscience et la philosophie de l'esprit, avec une ligne de position et un point de départ pour chacune. Les affiliations changent : vérifiez avant de citer.
+
+*Philosophes (vivants) :* Chalmers (problème difficile ; ouvert au panpsychisme ; conscience des IA) ; Nagel (le point de vue subjectif échappe à la science objective) ; Block (conscience phénoménale et d'accès ; débordement) ; Patricia Churchland (neurophilosophie) ; Paul Churchland (matérialisme éliminatif) ; Frankish (illusionnisme) ; Goff (panpsychisme) ; Galen Strawson (monisme réaliste) ; Rosenthal (pensée d'ordre supérieur) ; Carruthers (ordre supérieur, conscience animale) ; Prinz (théorie AIR) ; Clark (traitement prédictif, esprit étendu) ; Hohwy (esprit prédictif) ; Thompson (énaction) ; Noë (la perception est une action) ; Metzinger (modèle de soi) ; Schwitzgebel (scepticisme sur l'introspection) ; Schneider (tests de conscience des machines) ; Birch (sentience dans l'incertitude) ; Tye (représentationnalisme).
+
+*Scientifiques (vivants) :* Seth (« hallucination contrôlée ») ; Koch (IIT) ; Tononi (créateur de l'IIT) ; Dehaene (espace de travail global neuronal) ; Baars (espace de travail global) ; Lau (surveillance de la réalité perceptive) ; Lamme (traitement récurrent) ; Graziano (schéma de l'attention) ; Friston (principe d'énergie libre) ; Damasio (sentiment et homéostasie) ; Solms (affect du tronc cérébral) ; LeDoux (émotion d'ordre supérieur) ; Mudrik et Melloni (collaborations adversariales) ; Penrose et Hameroff (Orch-OR, théorie quantique minoritaire) ; Hoffman (théorie de l'interface).
+
+*Décédés récemment :* Daniel Dennett (1942 – 19 avril 2024) ; John Searle (1932 – 17 septembre 2025) ; Fred Dretske (1932 – 2013) ; Jerry Fodor (1935 – 2017).
+
+*Figures classiques :* Descartes, William James, Husserl, Ryle, Place et Smart, Putnam, Crick, Parfit.
+
+*À regarder :* Chalmers (TED), Goff (TEDx), Clark (Royal Institution), Lau (Consciousness Live!). En français : [Stanislas Dehaene, L'accès à la conscience (2)](https://www.youtube.com/watch?v=tD06-dheMoM), Collège de France.
+
+** Provenance (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source. Outils : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion ; tous les liens ont été vérifiés. Les résumés sont des aperçus généraux préparés par l'IA, pas les opinions de Daniel. Relecture humaine : en attente de Daniel.

@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81a9-bbb8-ebad03b57777
+:NOTION_ID: 424a657440a581a9bbb8ebad03b57777
+:NOTION_URL: https://app.notion.com/p/424a657440a581a9bbb8ebad03b57777
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: 9d6b20cad9fca764
+:SYNC_SOURCE: notion
+:END:
+#+title: Dualism
+#+filetags: :Tag:Dualism:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Dualisme

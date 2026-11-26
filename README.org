@@ -29,7 +29,7 @@ Notion is the source for this pull. The assistant refreshes snapshots under raw/
 
 The script overwrites generated files in place and never deletes files, so later copies under C:/Users/DanBPC/org stay safe if extra notes are added. A later, allowlisted Org-to-Notion push is a separate step and is not enabled here.
 
-This public snapshot includes 166 topic/landing pages, 8 topics, 11 categories, and 32 tags, plus the version history log.
+This public snapshot includes 182 topic/landing pages, 8 topics, 11 categories, and 53 tags, plus the version history log.
 
 Twelve duplicate public rows that were moved to a private holding page are excluded.
 
@@ -39,4 +39,4 @@ The public map is open for anyone who is kind. The Director maintains a banned-l
 
 * Provenance
 
-Mirrored on 2026-11-19 8:10 PM PT from Daniel Bryan Boice's Notion workspace (Adaptive Philosophy Foundation). Cadmus (AI assistant) built this Org-mode tree. Quoted words in the Consciousness discussion Ethos section are Daniel's.
+Mirrored on 2026-11-26 12:22 AM PT from Daniel Bryan Boice's Notion workspace (Adaptive Philosophy Foundation). Cadmus (AI assistant) built this Org-mode tree. Quoted words in the Consciousness discussion Ethos section are Daniel's.

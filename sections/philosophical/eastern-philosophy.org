@@ -3,8 +3,8 @@
 :NOTION_ID: 41ea657440a58172ac76e11a1cbc7609
 :NOTION_URL: https://app.notion.com/p/41ea657440a58172ac76e11a1cbc7609
 :VISIBILITY: public
-:VERSION: 1.0
-:LAST_UPDATE: [2026-11-19 Thu 17:07]
+:VERSION: 1.1
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 41da6574-40a5-81b1-b829-d313b991ef92
 :PRIVATE_NOTION_ID: 41da657440a581b1b829d313b991ef92
 :SLUG: eastern-philosophy
@@ -12,12 +12,12 @@
 :ROAM_TITLE: IC/Philosophical/Eastern Philosophy
 :SITE_URL: https://research.dan.credit/philosophical/eastern-philosophy
 :FIRESTORE_PATH: ic_public/root/byPath/philosophical~eastern-philosophy
-:SYNC_HASH: 81819a77db40b568
+:SYNC_HASH: 5a4f8c6a03508961
 :SYNC_SOURCE: notion
 :END:
 #+title: Eastern Philosophy
 #+filetags: :public:Philosophical:Metaphysics_and_Epistemology:Eastern_Thought:Spirituality:Subtopic:
-#+date: [2026-11-19 Thu 17:07]
+#+date: [2026-11-26 Thu 00:20]
 #+language: en
 #+startup: overview
 
@@ -39,6 +39,7 @@ Eastern philosophy includes Indian, Chinese, Japanese, and other Asian tradition
 - [[id:41ea6574-40a5-8107-99bc-ec3e160a2ca8][Philosophical]] (parent page in this map)
 - [[https://app.notion.com/p/411a657440a58188b2c2e73a7b74b527][Thread: The Bigger Picture (spirituality & Eastern philosophy)]] (public research thread)
 - [[https://app.notion.com/p/411a657440a581029bb3d5d17325feaa][Research Threads (map of my mind)]] (public map of research threads)
+- [[id:424a6574-40a5-812d-ae00-f68efbfe5d45][Hinduism and Mysticism in Identity and Consciousness]] (new, Nov 26, 2026: Advaita Vedanta, Atman and Brahman, states of consciousness, mystical experience)
 
 -----
 
@@ -56,7 +57,7 @@ Penseurs et philosophes essentiels :
 - *Nagarjuna* : Philosophe bouddhiste ; fondateur du Madhyamaka, la philosophie de la vacuité.
 - *Adi Shankara* : Philosophe ; le maître classique de l'Advaita Vedanta (non-dualisme).
 
-Lectures recommandées (pages publiques, titres conservés tels quels) : Philosophical ; Thread: The Bigger Picture (spirituality & Eastern philosophy) ; Research Threads (map of my mind).
+Lectures recommandées (pages publiques, titres conservés tels quels) : Philosophical ; Thread: The Bigger Picture (spirituality & Eastern philosophy) ; Research Threads (map of my mind) ; Hinduism and Mysticism in Identity and Consciousness (nouveau, 26 novembre 2026 : Advaita Vedānta, Atman et Brahman, états de conscience, expérience mystique).
 
 
 Mise en page préparée avec Cadmus (assistant IA) le 19 novembre 2026 à partir de la carte Roam de Daniel ; les sujets et les idées sont ceux de Daniel Bryan Boice. Les résumés et les listes de penseurs sont des aperçus généraux préparés par l'IA, et non les opinions de Daniel.

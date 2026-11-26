@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81c7-84c0-c98fd012c536
+:NOTION_ID: 424a657440a581c784c0c98fd012c536
+:NOTION_URL: https://app.notion.com/p/424a657440a581c784c0c98fd012c536
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: 5071d9d9be76e1c1
+:SYNC_SOURCE: notion
+:END:
+#+title: Hard Problem
+#+filetags: :Tag:Hard_Problem:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Problème difficile

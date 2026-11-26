@@ -1,0 +1,134 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-811f-80ab-f6c0eaa035cf
+:NOTION_ID: 424a657440a5811f80abf6c0eaa035cf
+:NOTION_URL: https://app.notion.com/p/424a657440a5811f80abf6c0eaa035cf
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-25 Wed 23:46]
+:PRIVATE_TWIN: 424a6574-40a5-81ad-b00a-d8575193b2df
+:PRIVATE_NOTION_ID: 424a657440a581adb00ad8575193b2df
+:SYNC_HASH: a7e4b6bc17c82500
+:SYNC_SOURCE: notion
+:END:
+#+title: Logical Fallacies: Formal and Informal
+#+filetags: :public:Philosophical:Logic_Language_and_Meaning:Informal_Logic_and_Fallacies:Formal_Logic:Argument_and_Reasoning:Logic_and_Mathematics:Knowledge:Sub_subtopic:
+#+date: [2026-11-25 Wed 23:46]
+#+language: en
+#+startup: overview
+
+/Version 1.0 · Last public update Nov 25, 2026, 11:46 PM PT ·/ /[[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][Version history]]/
+
+Part of [[id:41ea6574-40a5-816e-b01e-fa25747ab69d][Logic]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+A fallacy is a common pattern of bad reasoning that can look persuasive. *Formal fallacies* are errors in the logical form of an argument, so the conclusion does not follow no matter what the content is. *Informal fallacies* are errors in content, relevance, language or evidence. Each entry below gives a short definition, a plain example, and (where useful) an example from debates about mind and consciousness. Naming a fallacy is not a refutation by itself: check whether the pattern really fits, since some look-alikes (for example, citing a genuine expert) can be reasonable. Sources: [SEP: Fallacies](https://plato.stanford.edu/entries/fallacies/), [IEP: Fallacies](https://iep.utm.edu/fallacy/), [SEP: Informal Logic](https://plato.stanford.edu/entries/logic-informal/).
+
+* Formal fallacies
+
+| Fallacy | Form | Example |
+| ----- | ----- | ----- |
+| *Affirming the consequent* | If P then Q. Q. So P. | "If it rained, the street is wet. The street is wet, so it rained." (A sprinkler could have done it.) |
+| *Denying the antecedent* | If P then Q. Not P. So not Q. | "If it is a dog, it is a mammal. It is not a dog, so it is not a mammal." |
+| *Undistributed middle* | All A are B. All C are B. So all A are C. | "All cats are mammals; all dogs are mammals; so all cats are dogs." |
+| *Affirming a disjunct* | P or Q. P. So not Q. | "She is a scientist or a philosopher. She is a scientist, so she is not a philosopher." (Inclusive "or" allows both.) |
+| *Illicit major / minor* | A term is distributed in the conclusion but not in its premise. | "All philosophers are thinkers; no scientists are philosophers; so no scientists are thinkers." |
+| *Existential fallacy* | Concluding that something exists from only universal premises. | "All unicorns have horns, so some unicorn has a horn." |
+| *Quantifier shift* | Every X has some Y. So some Y is had by every X. | "Every experience has a cause, so there is one cause of every experience." |
+
+Mind example: "If a system is conscious, it reports experiences. This chatbot reports experiences. So it is conscious." That is affirming the consequent; reports can come from other causes.
+
+* Informal fallacies: relevance
+
+- *Ad hominem* · attacking the person instead of the argument. /Example:/ "Ignore his theory of mind; he was fired from his last job." Variants: /tu quoque/ ("you do it too"), /circumstantial/ ("you only say that because…").
+- *Straw man* · misrepresenting a view to make it easier to attack. /Example:/ "Panpsychists think rocks have feelings and opinions." (Most panpsychists claim only very simple experience at the fundamental level.)
+- *Red herring* · changing the subject to distract. /Example:/ Asked whether a theory makes testable predictions, the reply turns to how popular its founder is.
+- *Appeal to authority (ad verecundiam)* · treating someone's say-so as proof, especially outside their expertise or against expert consensus. /Example:/ "A famous physicist says consciousness is quantum, so it is." (Citing a relevant expert as evidence is fine; treating it as decisive is the fallacy.)
+- *Appeal to popularity (ad populum)* · true because many believe it. /Example:/ "Most people believe in a soul, so dualism is true." (Note: the [PhilPapers survey](https://survey2020.philpeople.org/) reports what philosophers believe; it is evidence about opinion, not proof.)
+- *Appeal to emotion / to pity / to fear* · emotion in place of reasons. /Example:/ "If machines can be conscious, life is meaningless, so they can't be."
+- *Appeal to ignorance (ad ignorantiam)* · true because not proven false, or false because not proven true. /Example:/ "No one has explained consciousness physically, so it is non-physical."
+- *Appeal to nature* · natural means good or true. /Example:/ "Biological brains are natural, so only they can be conscious."
+- *Genetic fallacy* · judging a claim by its origin. /Example:/ "That idea came from a religious tradition, so it must be wrong."
+- *Tone policing / poisoning the well* · discrediting a source in advance. /Example:/ "Before you hear her, remember she's a materialist."
+
+* Informal fallacies: presumption and evidence
+
+- *False dilemma (false dichotomy)* · only two options offered when more exist. /Example:/ "Either consciousness is a soul or it's an illusion." (Functionalism, panpsychism, neutral monism and others exist.)
+- *Begging the question / circular reasoning* · the conclusion is assumed in a premise. /Example:/ "Machines can't be conscious because only living things have experiences."
+- *Loaded (complex) question* · a question that presupposes something unproven. /Example:/ "Why do materialists ignore experience?"
+- *Slippery slope* · claiming a small step must lead to an extreme without showing the links. /Example:/ "If we grant animals sentience, next we'll have to give insects the vote."
+- *Hasty generalization* · a broad conclusion from too few cases. /Example:/ "My meditation felt like pure awareness, so all consciousness is pure awareness."
+- *Cherry picking (suppressed evidence)* · citing only the supporting data. /Example:/ quoting the parts of the Cogitate study that hurt a rival theory and omitting the parts that hurt one's own ([Cogitate 2025](https://doi.org/10.1038/s41586-025-08888-1)).
+- *False cause (post hoc; correlation ≠ causation)* · assuming that because B followed or accompanies A, A caused B. /Example:/ "This brain area lights up during experience, so it produces experience." (A neural correlate is not yet an explanation.)
+- *Composition* · what is true of parts is true of the whole. /Example:/ "No neuron is conscious, so the brain isn't." (Also the reverse, *division*: "The brain is conscious, so each neuron is.")
+- *No true Scotsman* · redefining a group to dodge a counterexample. /Example:/ "No real scientist takes panpsychism seriously." "But this one does." "Then he's not a real scientist."
+- *Moving the goalposts* · changing the standard of proof after it is met. /Example:/ "Show me an AI that passes the test." … "Passing the test doesn't count."
+- *Burden of proof shift* · demanding that others disprove your claim. /Example:/ "Prove my chatbot isn't conscious."
+- *Anecdotal evidence* · using a personal story in place of systematic evidence.
+- *Texas sharpshooter* · finding a pattern after the fact and treating it as predicted.
+- *Middle ground (argument to moderation)* · assuming the compromise between two views must be right.
+- *Sunk cost* · continuing because of what was already invested.
+
+* Informal fallacies: ambiguity and language
+
+- *Equivocation* · a key word shifts meaning mid-argument. /Example:/ "Computers process information; consciousness is information; so computers are conscious." ("Information" means different things in each premise.)
+- *Amphiboly* · ambiguous grammar. /Example:/ "The philosopher saw the scientist with the telescope."
+- *Accent / quoting out of context* · changing meaning through emphasis or selective quotation.
+- *Reification* · treating an abstraction as a concrete thing. /Example:/ "The Self decided to move my arm."
+- *Category mistake* · applying a concept to the wrong kind of thing (Gilbert Ryle's term). /Example:/ asking where "the university" is after being shown every building.
+- *Mereological fallacy* · attributing to a part (the brain) what only applies to the whole person. /Example:/ "My brain believes it's raining."
+- *Homunculus fallacy* · explaining a capacity by positing a little inner agent that has the same capacity. /Example:/ "We see because an inner observer watches images in the brain."
+
+* Quick checklist before you publish an argument
+
+1. Can I state the conclusion and each premise in one sentence?
+2. Is the form valid (no affirming the consequent or denying the antecedent)?
+3. Are the key words used the same way throughout?
+4. Have I represented the opposing view as its best defenders would?
+5. Have I considered more than two options?
+6. Is my evidence a pattern or a few cases? Did I include the evidence against me?
+7. Am I relying on who said it rather than why it is true?
+
+* Watch
+
+- [Introduction to Critical Thinking (playlist, incl. fallacies)](https://www.youtube.com/playlist?list=PLtKNX4SfKpzX_bhh4LOEWEGy3pkLmFDmk) · Wireless Philosophy
+- [Straw Man Fallacy](https://www.youtube.com/watch?v=hfil34ayaEU) · Wireless Philosophy
+- [How to Argue: Philosophical Reasoning](https://www.youtube.com/watch?v=NKEhdsnKKHs) and [Induction & Abduction](https://www.youtube.com/watch?v=-wrCpLJ1XAw) · Crash Course Philosophy
+
+* Further reading
+
+- [SEP: Fallacies](https://plato.stanford.edu/entries/fallacies/) (Hans Hansen) · [IEP: Fallacies](https://iep.utm.edu/fallacy/) (Bradley Dowden) · [SEP: Informal Logic](https://plato.stanford.edu/entries/logic-informal/) · [SEP: Classical Logic](https://plato.stanford.edu/entries/logic-classical/) · [PhilPapers: Fallacies](https://philpapers.org/browse/fallacies) · [PhilPapers: Informal Logic](https://philpapers.org/browse/informal-logic)
+- [The Fallacy Files](https://www.fallacyfiles.org/) · [forall x: Calgary](https://forallx.openlogicproject.org/) (free textbook)
+- C. L. Hamblin, /Fallacies/ (Methuen, 1970); Douglas Walton, /Informal Logic: A Pragmatic Approach/ (Cambridge UP, 2nd ed. 2008).
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research build on a voice call on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: SEP 'Fallacies' (Hans Hansen) and 'Informal Logic'; IEP 'Fallacies' (Bradley Dowden); PhilPapers; The Fallacy Files; Hamblin (1970); Walton (2008); Wireless Philosophy and Crash Course videos; Cogitate Consortium (2025). Examples were written for this page.
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 25, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref). Summaries are general AI-prepared overviews, not Daniel's own views.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+* Français / French :french:
+*Résumé :* un sophisme est un schéma de raisonnement fautif qui peut sembler convaincant. Les *sophismes formels* sont des erreurs dans la forme logique ; les *sophismes informels* sont des erreurs de contenu, de pertinence, de langage ou de preuve. Nommer un sophisme ne suffit pas à réfuter : vérifiez que le schéma s'applique vraiment.
+
+*Sophismes formels :*
+
+- *Affirmation du conséquent* : si P alors Q ; Q ; donc P. « S'il a plu, la rue est mouillée ; la rue est mouillée ; donc il a plu. »
+- *Négation de l'antécédent* : si P alors Q ; non P ; donc non Q.
+- *Moyen terme non distribué* : « Tous les chats sont des mammifères ; tous les chiens aussi ; donc les chats sont des chiens. »
+- *Affirmation d'un disjoint* : P ou Q ; P ; donc non Q (le « ou » inclusif permet les deux).
+- *Majeure ou mineure illicite*, *sophisme existentiel*, *inversion des quantificateurs* (« toute expérience a une cause, donc une seule cause explique toutes les expériences »).
+- Exemple sur l'esprit : « Un système conscient rapporte des expériences ; ce chatbot en rapporte ; donc il est conscient » = affirmation du conséquent.
+
+*Pertinence :* ad hominem (attaquer la personne) ; homme de paille (déformer la thèse adverse) ; hareng rouge (diversion) ; appel à l'autorité ; appel à la popularité ; appel à l'émotion, à la pitié ou à la peur ; appel à l'ignorance ; appel à la nature ; sophisme génétique (juger par l'origine) ; empoisonnement du puits.
+
+*Présomption et preuve :* faux dilemme ; pétition de principe (raisonnement circulaire) ; question piège ; pente glissante ; généralisation hâtive ; sélection des données (cherry picking) ; fausse cause (corrélation n'est pas causalité : un corrélat neuronal n'est pas encore une explication) ; composition et division ; « aucun vrai Écossais » ; déplacement des poteaux de but ; renversement de la charge de la preuve ; preuve anecdotique ; tireur d'élite texan ; juste milieu ; coûts irrécupérables.
+
+*Ambiguïté et langage :* équivoque (un mot change de sens, par exemple « information ») ; amphibologie ; citation hors contexte ; réification ; erreur de catégorie (Ryle) ; sophisme méréologique (« mon cerveau croit qu'il pleut ») ; sophisme de l'homoncule.
+
+*Liste de vérification :* énoncer conclusion et prémisses ; vérifier la validité ; garder le même sens des mots ; présenter la meilleure version de la thèse adverse ; envisager plus de deux options ; inclure les preuves contraires ; s'appuyer sur les raisons, pas sur la personne.
+
+** Provenance (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source. Outils : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion ; tous les liens ont été vérifiés. Les résumés sont des aperçus généraux préparés par l'IA, pas les opinions de Daniel. Relecture humaine : en attente de Daniel.

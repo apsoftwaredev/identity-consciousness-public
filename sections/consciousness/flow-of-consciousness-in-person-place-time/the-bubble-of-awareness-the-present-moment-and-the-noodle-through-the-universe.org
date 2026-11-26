@@ -1,0 +1,106 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81e1-91ae-e9f1a87fba72
+:NOTION_ID: 424a657440a581e191aee9f1a87fba72
+:NOTION_URL: https://app.notion.com/p/424a657440a581e191aee9f1a87fba72
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
+:PRIVATE_TWIN: 424a6574-40a5-81a9-91c2-dec84ab64c45
+:PRIVATE_NOTION_ID: 424a657440a581a991c2dec84ab64c45
+:SYNC_HASH: c407c6bf82ed8dcf
+:SYNC_SOURCE: notion
+:END:
+#+title: The Bubble of Awareness: The Present Moment and the 'Noodle' Through the Universe
+#+filetags: :public:Consciousness:Philosophy_of_Mind:Metaphysics_and_Epistemology:Present_Moment_and_Time_Consciousness:Time_and_Space:Self_and_Identity:Qualia_and_Phenomenal_Experience:Panpsychism:Reality:Sub_subtopic:
+#+date: [2026-11-26 Thu 00:20]
+#+language: en
+#+startup: overview
+
+*Version 1.0 · Last public update Nov 26, 2026, 12:20 AM PT ·* [[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][*Version history*]]
+
+Part of [[id:41ea6574-40a5-81fa-b9c0-d4bc408259e8][Flow of Consciousness in Person, Place, Time]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+#+begin_quote
+
+*Whose idea is this?* The "bubble" or "field of awareness" and the "noodle through the universe" are *Daniel Bryan Boice's own working concept and metaphor* (from his notes, November 2026). They are not taken from any published author. The cited literature below is related work that the concept can be compared with, not its source.
+
+#+end_quote
+
+* Summary
+
+Daniel's working concept: what any of us actually has is a *bubble of awareness*: the present moment of one's field of experience, here and now. Each such bubble is a place where the universe is presently aware of itself. Over a lifetime, the bubble traces a path through space and time, like a *little noodle through the universe*: a thin, continuous thread of moments, surrounded by possible pasts and futures. Earlier experiences are carried forward as memory in the present state of the brain. This page states the concept in plain words and places it beside the philosophy and science of the present moment, the stream of consciousness and the unity of experience.
+
+* The concept in five points (working draft for Daniel to review)
+
+1. *Bubble.* Experience is always given as a present field: sights, sounds, body feelings and thoughts held together at once.
+2. *Present.* The bubble is not an instant; it has a short duration, a "now" with some width.
+3. *Universe aware.* Each bubble is one of the places where the universe is, at this moment, aware.
+4. *Noodle.* Followed through time, one person's bubbles form a continuous thread, a "noodle" through space-time; the past survives in the present as memory.
+5. *Possibilities.* Around the bubble lie possible futures (and alternative readings of the past); choice and intention point the noodle in a direction.
+
+* Related ideas in the literature
+
+| Point | Closest published ideas | Sources |
+| ----- | ----- | ----- |
+| Bubble (unified present field) | The unity of consciousness; consciousness as a "unified field" | [SEP: The Unity of Consciousness](https://plato.stanford.edu/entries/consciousness-unity/); [Searle, 2000](https://doi.org/10.1146/annurev.neuro.23.1.557); Bayne, /The Unity of Consciousness/ (2010) |
+| Present with width | The *specious present*: E. R. Clay's term (1882), made famous by William James: "the practically cognized present is no knife-edge, but a saddle-back" | [James, /Principles of Psychology/, ch. XV](https://psychclassics.yorku.ca/James/Principles/prin15.htm); [SEP: Temporal Consciousness](https://plato.stanford.edu/entries/consciousness-temporal/) (Dainton); [PhilPapers: The Specious Present](https://philpapers.org/browse/the-specious-present) |
+| Past held in the present | Husserl's *retention* and *protention*: each now holds the just-past and anticipates the about-to-come | [IEP: Phenomenology and Time-Consciousness](https://iep.utm.edu/phe-time/); [SEP: Husserl](https://plato.stanford.edu/entries/husserl/) |
+| How long is "now"? | Psychology finds windows of about 2 to 3 seconds for the felt present | [Pöppel, 1997](https://doi.org/10.1016/S1364-6613(97)01008-5); [Wittmann, 2011](https://doi.org/10.3389/fnint.2011.00066) |
+| Stream | James's *stream of consciousness* (1890); Dainton, /Stream of Consciousness/ (2000) | [SEP: William James](https://plato.stanford.edu/entries/james/) |
+| Noodle through space-time | A *worldline* in relativity; in metaphysics, a person as a four-dimensional "space-time worm" (perdurantism) | [SEP: Temporal Parts](https://plato.stanford.edu/entries/temporal-parts/); Sider, /Four-Dimensionalism/ (2001) |
+| Universe aware through us | Cosmopsychism and panpsychism; Advaita's Brahman as consciousness | [[id:424a6574-40a5-818d-8c69-e1844bcbd3c2][Panpsychism]] tag; [[id:424a6574-40a5-812d-ae00-f68efbfe5d45][Hinduism and Mysticism]] |
+| Present-moment awareness as practice | Mindfulness and meditation research | [PhilPapers: Meditation and Consciousness](https://philpapers.org/browse/meditation-and-consciousness); Thompson, /Waking, Dreaming, Being/ (2015) |
+
+* Open questions for the concept
+
+- *Whose "presently"?* Relativity says distant events have no single, observer-independent "now" ([SEP: Being and Becoming in Modern Physics](https://plato.stanford.edu/entries/spacetime-bebecome/)). If the universe is "presently aware" in many bubbles, "presently" may need to be defined locally, along each noodle, not across the whole universe. Rovelli's /The Order of Time/ (2018) is a readable guide.
+- *Gaps.* What happens to the noodle in dreamless sleep or anaesthesia? Is it one thread with gaps, or several threads? (Compare Parfit and [SEP: Personal Identity](https://plato.stanford.edu/entries/identity-personal/).)
+- *Edges.* Where does one bubble end? Is the boundary in the brain, in the body, or in the wider field of relationships (compare Gilligan's "field mind", [[id:424a6574-40a5-81ba-aa46-ed8d9f551ad0][Generative Trance]])?
+- *Branching.* If the many-worlds interpretation is right, does the noodle branch? See [[id:424a6574-40a5-8191-a619-c40e8c2c408c][Quantum Mechanics, Consciousness and Identity]].
+- *Ethics.* What follows if every bubble is a place where the universe is aware? See [[id:424a6574-40a5-816f-9c07-ceb6e4d30317][Non-Dual Ethics]].
+
+* Starter readings
+
+- James, W. (1890). /The Principles of Psychology/, chapters IX ("The Stream of Thought") and XV ("The Perception of Time").
+- Dainton, B. [Temporal Consciousness](https://plato.stanford.edu/entries/consciousness-temporal/), SEP; and /Stream of Consciousness/ (Routledge, 2000).
+- Husserl, E. (1928/1991). /On the Phenomenology of the Consciousness of Internal Time/. Trans. J. Brough, Kluwer.
+- Varela, F. (1999). "The specious present: a neurophenomenology of time consciousness", in Petitot et al. (eds.), /Naturalizing Phenomenology/, Stanford University Press.
+- Bayne, T. (2010). /The Unity of Consciousness/. Oxford University Press.
+- Rovelli, C. (2018). /The Order of Time/. Riverhead.
+
+* Lectures (YouTube, checked)
+
+- Yuval Dolev, [Time and Consciousness: Why Phenomenology Matters](https://www.youtube.com/watch?v=AKWB5Xd7baE), Israel Institute for Advanced Studies.
+- Matthew Segall, [William James on "The Stream of Consciousness"](https://www.youtube.com/watch?v=Xc3Vjr4YXA4), Footnotes2Plato.
+- Evan Thompson, [Waking, Dreaming, Being](https://www.youtube.com/watch?v=StG-dmBWu7k), Talks at Google.
+
+* Tags and cross-references
+
+[[id:424a6574-40a5-81e0-bf77-f4ea0093a7d2][Present Moment and Time Consciousness]] · [[id:41ea6574-40a5-81fb-8c8f-f4e6aef50c67][Consciousness]] · [[id:41ea6574-40a5-81af-9f24-cdbd823fa05f][Time and Space]] · [[id:41ea6574-40a5-8147-9b88-c907fa4e16f2][Self and Identity]] · [[id:424a6574-40a5-8170-aa41-d2978e25ecfe][Qualia and Phenomenal Experience]] · [[id:424a6574-40a5-818d-8c69-e1844bcbd3c2][Panpsychism]] · [[id:41ea6574-40a5-8146-aecf-c84bfa3ffee9][Reality]]. See also: [[id:41ea6574-40a5-81fa-b9c0-d4bc408259e8][Flow of Consciousness in Person, Place, Time]], [[id:41ea6574-40a5-819d-8ffc-fb497b86149c][Consciousness and Location]], [[id:41ea6574-40a5-8102-b024-e16a944a499d][Relativity and Consciousness]].
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research thread on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: Daniel Bryan Boice's own notes (Nov 2026) for the concept; SEP 'The Unity of Consciousness', 'Temporal Consciousness' (Dainton), 'Husserl', 'William James', 'Temporal Parts', 'Being and Becoming in Modern Physics', 'Personal Identity'; IEP 'Phenomenology and Time-Consciousness'; PhilPapers 'The Specious Present' and 'Meditation and Consciousness'; James (1890, via York University Classics in the History of Psychology); Clay (1882); Husserl (1928/1991); Varela (1999); Pöppel (1997); Wittmann (2011); Searle (2000); Bayne (2010); Dainton (2000); Sider (2001); Rovelli (2018); Thompson (2015); videos from the Israel Institute for Advanced Studies, Footnotes2Plato and Talks at Google.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+** AI tools disclosure
+
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 26, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref).
+- Summaries are general AI-prepared overviews of published work, not Daniel's own views, except where a section is marked as Daniel's working concept.
+
+* Français / French :french:
+*De qui est cette idée ?* La « bulle » ou le « champ de conscience » et la « petite nouille à travers l'univers » sont le *concept de travail et la métaphore de Daniel Bryan Boice* (ses notes, novembre 2026), et non ceux d'un auteur publié. La littérature citée est un point de comparaison, pas une source.
+
+*Résumé.* Ce que chacun a réellement, c'est une *bulle de conscience* : le moment présent de son champ d'expérience. Chaque bulle est un lieu où l'univers est présentement conscient de lui-même. Au fil d'une vie, la bulle trace un chemin dans l'espace et le temps, comme une *petite nouille à travers l'univers*, entourée de passés et d'avenirs possibles ; le passé survit dans le présent sous forme de mémoire.
+
+*Idées voisines.* L'unité de la conscience (Searle, Bayne) ; le *présent spécieux* (Clay, 1882 ; William James : le présent n'est pas une lame de couteau mais une « selle ») ; la rétention et la protention de Husserl ; une fenêtre de 2 à 3 secondes pour le présent vécu (Pöppel, Wittmann) ; le flux de conscience (James, Dainton) ; la ligne d'univers et le « ver d'espace-temps » (perdurantisme, Sider) ; le cosmopsychisme et le Brahman de l'Advaita ; la pleine conscience.
+
+*Questions ouvertes.* La relativité n'admet pas de « maintenant » universel : « présentement » doit peut-être se définir le long de chaque nouille. Que devient la nouille pendant le sommeil profond ? Où finit une bulle ? La nouille se ramifie-t-elle si l'interprétation des mondes multiples est vraie ? Quelles conséquences éthiques (voir Éthique non duelle) ?
+
+Lectures et conférences : voir les listes ci-dessus (en anglais).
+
+** Provenance et outils d'IA (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source (voir la liste ci-dessus). Outils d'IA : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion le 26 novembre 2026 ; tous les liens ont été vérifiés (HTTP, oEmbed YouTube, Crossref). Les résumés sont des aperçus préparés par l'IA, pas les opinions de Daniel, sauf indication contraire. Relecture humaine : en attente de Daniel. Contact : DanBoice@adaptivephilosophy.foundation.

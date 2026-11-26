@@ -1,0 +1,100 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-816f-9c07-ceb6e4d30317
+:NOTION_ID: 424a657440a5816f9c07ceb6e4d30317
+:NOTION_URL: https://app.notion.com/p/424a657440a5816f9c07ceb6e4d30317
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
+:PRIVATE_TWIN: 424a6574-40a5-811b-ad55-fa2b51e085f4
+:PRIVATE_NOTION_ID: 424a657440a5811bad55fa2b51e085f4
+:SYNC_HASH: 9fa4aabc096bfed3
+:SYNC_SOURCE: notion
+:END:
+#+title: Non-Dual Ethics: What Follows from a Field-of-Awareness View
+#+filetags: :public:Ethics:Ethics_and_Virtue:Religion_Spirituality_and_Myth:Non_Duality_and_Advaita:Eastern_Thought:Self_and_Identity:Community:Virtue:Ethics_of_Care:Subtopic:
+#+date: [2026-11-26 Thu 00:20]
+#+language: en
+#+startup: overview
+
+*Version 1.0 · Last public update Nov 26, 2026, 12:20 AM PT ·* [[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][*Version history*]]
+
+Part of [[id:41ea6574-40a5-8178-afb4-cd5cd9ddc40c][Ethics]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+If the self is not a separate thing but awareness itself, or one point of view within a single field of awareness, what follows for how we should live? This page collects the main arguments that a non-dual or "field of awareness" view supports ethics of compassion and care, the main objections, and the classic sources from Hindu, Buddhist and Western philosophy. It is the ethical companion to [[id:424a6574-40a5-812d-ae00-f68efbfe5d45][Hinduism and Mysticism in Identity and Consciousness]] and to Daniel's [[id:424a6574-40a5-81e1-91ae-e9f1a87fba72][bubble of awareness]] working concept. It sets out positions for study; it does not claim the argument is settled.
+
+* The core argument
+
+1. My sense of being a separate self is, at least partly, a construction or illusion (Advaita: avidyā; Buddhism: anattā, no-self; Parfit: personal identity is "not what matters").
+2. If so, the boundary between my welfare and yours is less deep than it seems.
+3. So the usual reason to favour myself over others weakens, and concern for others becomes the natural or rational response.
+
+* Sources for the argument
+
+- *Upaniṣads and Gītā.* "One who sees all beings in the self and the self in all beings does not shrink from anyone" (Īśa Upaniṣad 6, Olivelle trans.). The Bhagavad Gītā (6.29–6.32) praises the yogi who sees the self in all beings and judges others' joy and sorrow by their own.
+- *Schopenhauer.* In /On the Basis of Morality/ (1840) compassion (Mitleid) is the only genuine moral motive, and it rests on the metaphysical insight that individuality is appearance; he cites "tat tvam asi" ([SEP: Schopenhauer](https://plato.stanford.edu/entries/schopenhauer/)).
+- *Buddhist ethics.* Śāntideva (8th century) argues that since there is no owner of suffering, all suffering should be removed, mine or not (/Bodhicaryāvatāra/ 8.101–103). See [SEP: Ethics in Indian and Tibetan Buddhism](https://plato.stanford.edu/entries/ethics-indian-buddhism/); Goodman, /Consequences of Compassion/ (2009); Garfield, /Buddhist Ethics: A Philosophical Exploration/ (2022).
+- *Parfit.* /Reasons and Persons/ (1984): once we accept reductionism about persons, "the wall of my glass tunnel disappeared" and we may care less about our own future and more about others ([SEP: Personal Identity](https://plato.stanford.edu/entries/identity-personal/)).
+- *Deep ecology.* Arne Naess's "ecological self" (1987) extends identification to living things and places, grounding environmental care in a wider sense of self.
+
+* Objections and replies
+
+| Objection | Short statement | Typical reply |
+| ----- | ----- | ----- |
+| *Indifference* | If all is one and the world is ultimately unreal, why act at all? Albert Schweitzer pressed a version against Indian thought (/Indian Thought and Its Development/, 1935). | The Gītā's karma yoga: act fully, without attachment to results; Advaita keeps ethics at the practical (vyāvahārika) level. |
+| *No victims, no wrongs* | Without separate persons, there are no rights holders to wrong. | Suffering is real as experienced, whoever "owns" it; Śāntideva's argument targets suffering, not owners. |
+| *Is–ought gap* | A metaphysical fact about selves does not by itself yield a duty. | Defenders say it removes a false reason for selfishness rather than creating a new duty. |
+| *Erasing difference* | "We are all one" can ignore real injustice and real differences of power. Historically, Vedānta coexisted with caste hierarchy, which B. R. Ambedkar criticised (/Annihilation of Caste/, 1936). | Non-dual insight must be joined with justice (see [[id:424a6574-40a5-8169-9eb5-fb468c939984][Rawls's Original Position]]) and with attention to particular relationships (see [[id:424a6574-40a5-81b2-933b-e409a95a50f7][Ethics of Care]]). |
+| *Spiritual bypassing* | Using spiritual ideas to avoid painful emotions or responsibilities (John Welwood's term, 1984). | Pair practice with psychological honesty and accountability. |
+
+* A field-of-awareness view of ethics (Daniel's working connection)
+
+Daniel's working concept pictures each person's present experience as a "bubble" or field of awareness in the universe (see [[id:424a6574-40a5-81e1-91ae-e9f1a87fba72][The Bubble of Awareness]]). One way to draw ethics from it, offered here for discussion and not attributed to any published author: if every bubble is a place where the universe is presently aware, then harming another field of awareness is harming a place of the same kind as one's own; caring for the shared field (relationships, communities, environment) is caring for the conditions of awareness itself. This sits closest to Schopenhauer's compassion ethics and to Naess's ecological self, and it should be tested against the objections above.
+
+* Starter readings
+
+- Schopenhauer, A. (1840). /On the Basis of Morality/. Trans. E. F. J. Payne, Hackett.
+- Śāntideva. /The Bodhicaryāvatāra/. Trans. K. Crosby and A. Skilton, Oxford World's Classics (1995).
+- Parfit, D. (1984). /Reasons and Persons/, Part III. Oxford University Press.
+- Garfield, J. (2022). /Buddhist Ethics: A Philosophical Exploration/. Oxford University Press.
+- Ram-Prasad, C. (2013). /Divine Self, Human Self: The Philosophy of Being in Two Gītā Commentaries/. Bloomsbury.
+- Encyclopedia entries: [SEP: Ethics in Indian and Tibetan Buddhism](https://plato.stanford.edu/entries/ethics-indian-buddhism/), [SEP: Schopenhauer](https://plato.stanford.edu/entries/schopenhauer/), [IEP: Advaita Vedānta](https://iep.utm.edu/advaita-vedanta/); empathy and compassion research: [SEP: Moral Psychology: Empirical Approaches](https://plato.stanford.edu/entries/moral-psych-emp/).
+
+* Lectures (YouTube, checked)
+
+- Swami Sarvapriyananda, [Ethical Foundations of Nondual Spirituality](https://www.youtube.com/watch?v=7ug_GWX2dTg), Association for Spiritual Integrity.
+- Evan Thompson, [Waking, Dreaming, Being](https://www.youtube.com/watch?v=StG-dmBWu7k), Talks at Google (self, no-self and ethics of attention).
+
+* Tags and cross-references
+
+[[id:41ea6574-40a5-819b-b732-e9a3d08305c7][Ethics]] · [[id:424a6574-40a5-81f7-be71-d53cfe65aa53][Non-Duality and Advaita]] · [[id:41ea6574-40a5-8169-be3c-e863d6477b7e][Eastern Thought]] · [[id:41ea6574-40a5-8147-9b88-c907fa4e16f2][Self and Identity]] · [[id:41ea6574-40a5-816a-a51b-fe28850fbcd1][Community]] · [[id:41ea6574-40a5-812e-9cb7-e44528986ee0][Virtue]] · [[id:424a6574-40a5-81ca-8648-c4fa55472562][Ethics of Care]]. See also: [[id:41ea6574-40a5-8115-983f-f22076b33fa0][What is Good?]], [[id:41ea6574-40a5-8111-9708-ea45ff11f8e9][Helping Others]], [[id:41ea6574-40a5-81c8-9ba6-fe31a30ed936][Community Awareness]], [[id:41ea6574-40a5-81af-acc0-eca6b9e87f47][Empathy and Emotional Intelligence]].
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research thread on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: Īśa Upaniṣad and Bhagavad Gītā; Schopenhauer (1840) and SEP 'Schopenhauer'; Śāntideva; SEP 'Ethics in Indian and Tibetan Buddhism'; Goodman (2009); Garfield (2022); Parfit (1984) and SEP 'Personal Identity'; Naess (1987); Schweitzer (1935); Ambedkar (1936); Welwood (1984); Ram-Prasad (2013); IEP 'Advaita Vedānta'; SEP 'Moral Psychology: Empirical Approaches'; videos from the Association for Spiritual Integrity and Talks at Google. The field-of-awareness connection is Daniel Bryan Boice's working concept.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+** AI tools disclosure
+
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 26, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref).
+- Summaries are general AI-prepared overviews of published work, not Daniel's own views, except where a section is marked as Daniel's working concept.
+
+* Français / French :french:
+*Résumé.* Si le soi n'est pas une chose séparée mais la conscience même, ou un point de vue dans un champ unique de conscience, quelles conséquences pour l'éthique ? Cette page réunit les arguments selon lesquels une vision non duelle soutient la compassion et le soin, les principales objections, et les sources classiques. Elle présente des positions à étudier, sans prétendre que la question est tranchée.
+
+*Argument central.* (1) Le soi séparé est en partie une construction (avidyā, anattā, Parfit). (2) La frontière entre mon bien et le vôtre est donc moins profonde qu'il n'y paraît. (3) La raison habituelle de me préférer s'affaiblit ; le souci d'autrui devient la réponse naturelle.
+
+*Sources.* Īśa Upaniṣad 6 ; Bhagavad Gītā 6.29–32 ; Schopenhauer, Le Fondement de la morale (1840) : la compassion repose sur l'idée que l'individualité est apparence ; Śāntideva : la souffrance doit être supprimée, quel qu'en soit le « propriétaire » ; Parfit (1984) ; le « soi écologique » de Naess (1987).
+
+*Objections.* Indifférence (Schweitzer) ; absence de victimes ; écart entre être et devoir ; effacement des différences et des injustices (Ambedkar et la critique des castes) ; « contournement spirituel » (Welwood). Réponses : le karma yoga, la réalité vécue de la souffrance, et l'union de l'intuition non duelle avec la justice (Rawls) et le soin (éthique du care).
+
+*Lien avec le concept de Daniel.* Si chaque « bulle » de conscience est un lieu où l'univers est présentement conscient, nuire à une autre bulle, c'est nuire à un lieu de même nature que le sien ; prendre soin du champ commun, c'est prendre soin des conditions mêmes de la conscience. Proposition de travail, non attribuée à un auteur publié.
+
+Lectures et conférences : voir les listes ci-dessus (en anglais).
+
+** Provenance et outils d'IA (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source (voir la liste ci-dessus). Outils d'IA : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion le 26 novembre 2026 ; tous les liens ont été vérifiés (HTTP, oEmbed YouTube, Crossref). Les résumés sont des aperçus préparés par l'IA, pas les opinions de Daniel, sauf indication contraire. Relecture humaine : en attente de Daniel. Contact : DanBoice@adaptivephilosophy.foundation.

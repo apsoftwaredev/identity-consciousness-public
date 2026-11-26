@@ -1,0 +1,105 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81b8-a44b-c114f2c8fdb6
+:NOTION_ID: 424a657440a581b8a44bc114f2c8fdb6
+:NOTION_URL: https://app.notion.com/p/424a657440a581b8a44bc114f2c8fdb6
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-26 Thu 00:20]
+:PRIVATE_TWIN: 424a6574-40a5-8190-8a38-efad89960c68
+:PRIVATE_NOTION_ID: 424a657440a581908a38efad89960c68
+:SYNC_HASH: f3524de6a45c9e5a
+:SYNC_SOURCE: notion
+:END:
+#+title: Hypnosis and Consciousness Research
+#+filetags: :public:Mythological_Psychological_and_Spiritual:Psychology:Clinical_Psychology_and_Mental_Health:Philosophy_of_Mind:Hypnosis_and_Trance:Consciousness:Theories_of_Consciousness:Free_Will:Brain_and_Nervous_System:Mental_Health:Sub_subtopic:
+#+date: [2026-11-26 Thu 00:20]
+#+language: en
+#+startup: overview
+
+*Version 1.0 · Last public update Nov 26, 2026, 12:20 AM PT ·* [[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][*Version history*]]
+
+Part of [[id:41ea6574-40a5-8154-8b31-c4f8f2788c77][Meditation, Hypnosis, Prayer]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+Hypnosis is a state of focused attention with reduced awareness of the surroundings and an increased response to suggestion. That is the working definition adopted by the American Psychological Association's Division 30 ([Elkins et al., 2015](https://doi.org/10.1080/00207144.2014.961870)). Hypnosis interests consciousness research because a spoken suggestion can change what a person experiences: pain feels less unpleasant, a moved arm feels involuntary, a printed word is read less automatically. This page summarises the main theories, the brain findings, the philosophical questions, and the Milton H. Erickson line of clinical work. It closes with starter readings and verified lectures. Related pages: [[id:424a6574-40a5-81ba-aa46-ed8d9f551ad0][Generative Trance]] and the [[id:424a6574-40a5-8169-82de-f52026892d29][Consciousness Research Directory]].
+
+* Key ideas
+
+- *Hypnotisability is a stable trait.* People differ widely in how strongly they respond to suggestions, and the differences are measured with standard scales (Stanford, Harvard, Hypnotic Induction Profile). About 10 to 15 percent of adults are highly hypnotisable ([Terhune et al., 2017](https://doi.org/10.1016/j.neubiorev.2017.02.002)).
+- *Suggestion changes experience, not just reports.* Hypnotic suggestion reduced the unpleasantness of pain and changed activity in the anterior cingulate cortex, without the same change in the somatosensory cortex ([Rainville et al., 1997](https://doi.org/10.1126/science.277.5328.968)). In highly hypnotisable people, a suggestion that words are meaningless symbols reduced Stroop interference ([Raz et al., 2002](https://doi.org/10.1001/archpsyc.59.12.1155)).
+- *Brain signature.* In highly hypnotisable people, hypnosis was linked with lower activity in the dorsal anterior cingulate, more coupling between the dorsolateral prefrontal cortex and the insula, and less coupling with the default mode network ([Jiang, White, Greicius, Waelde and Spiegel, 2017](https://doi.org/10.1093/cercor/bhw220)). A meta-analysis found reliable but modest and task-dependent brain correlates ([Landry, Lifshitz and Raz, 2017](https://doi.org/10.1016/j.neubiorev.2017.02.020)).
+- *Clinical evidence.* A meta-analysis of 85 controlled experiments found that hypnosis reduces pain, with the largest effects in highly hypnotisable people ([Thompson et al., 2019](https://doi.org/10.1016/j.neubiorev.2019.02.013)).
+
+* Theories: is hypnosis an altered state?
+
+| View | Main claim | Key sources |
+| ----- | ----- | ----- |
+| *State / dissociation* | Hypnosis divides consciousness: a "hidden observer" can register what the hypnotised person does not report. | Hilgard, /Divided Consciousness/ (1977) |
+| *Socio-cognitive* | Responses come from expectation, motivation and role-taking; no special state is needed. | [Kirsch and Lynn, 1995](https://doi.org/10.1037/0003-066X.50.10.846) |
+| *Cold control* | The person carries out the suggested action but forms an inaccurate higher-order thought that they are not doing it on purpose. This ties hypnosis to higher-order theories of consciousness. | Dienes and Perner (2007), in Jamieson (ed.), /Hypnosis and Conscious States/, Oxford University Press |
+| *Top-down regulation* | Hypnosis shows how expectations and metacognition shape conscious experience. | [Terhune et al., 2017](https://doi.org/10.1016/j.neubiorev.2017.02.002) |
+| *Cultural neurophenomenology* | Hypnosis and meditation are shaped by culture, expectation and training; compare them side by side. | Lifshitz and Veissière (lecture below) |
+
+The "state versus non-state" debate has softened: most researchers now accept that brain and experience change, and argue about how much is special to hypnosis.
+
+* Why philosophers care
+
+- *Agency and the sense of will.* Hypnotic "involuntariness" separates doing something from feeling that you do it, which bears on free will and on theories of the sense of agency (see the [[id:424a6574-40a5-815a-b31a-fb8f01383cb4][Free Will]] tag).
+- *Higher-order theories.* Cold control theory is a direct test case for higher-order thought theories of consciousness ([SEP: Higher-Order Theories](https://plato.stanford.edu/entries/consciousness-higher/)).
+- *Unity of consciousness.* Hidden-observer results raise the question of whether one mind can host divided streams ([SEP: The Unity of Consciousness](https://plato.stanford.edu/entries/consciousness-unity/)).
+- *Bibliography:* [PhilPapers: Hypnosis and Consciousness](https://philpapers.org/browse/hypnosis-and-consciousness).
+
+* The Erickson line
+
+Milton H. Erickson (1901–1980) developed a naturalistic, indirect style of clinical hypnosis. He used the client's own language, symptoms and resistance (the "utilization" approach), and relied on stories, metaphor and permissive suggestion rather than formal commands. Key texts: Erickson, Rossi and Rossi, /Hypnotic Realities/ (1976); Jay Haley, /Uncommon Therapy/ (1973); Jeffrey Zeig's work through the [Milton H. Erickson Foundation](https://www.erickson-foundation.org/). Erickson's students include Stephen Gilligan, whose [[id:424a6574-40a5-81ba-aa46-ed8d9f551ad0][Generative Trance]] approach is on its own page. Note: much Ericksonian practice is supported by case reports and clinical experience more than by controlled trials; the controlled evidence above concerns hypnosis in general.
+
+* Starter readings
+
+- Elkins, G. R., Barabasz, A. F., Council, J. R., and Spiegel, D. (2015). [Advancing research and practice: the revised APA Division 30 definition of hypnosis](https://doi.org/10.1080/00207144.2014.961870). /International Journal of Clinical and Experimental Hypnosis/, 63(1).
+- Terhune, D. B., Cleeremans, A., Raz, A., and Lynn, S. J. (2017). [Hypnosis and top-down regulation of consciousness](https://doi.org/10.1016/j.neubiorev.2017.02.002). /Neuroscience and Biobehavioral Reviews/, 81.
+- Nash, M. R., and Barnier, A. J. (eds.) (2008). /The Oxford Handbook of Hypnosis/. Oxford University Press.
+- Jamieson, G. A. (ed.) (2007). /Hypnosis and Conscious States: The Cognitive Neuroscience Perspective/. Oxford University Press.
+- Erickson, M. H., Rossi, E. L., and Rossi, S. I. (1976). /Hypnotic Realities/. Irvington.
+- Haley, J. (1973). /Uncommon Therapy: The Psychiatric Techniques of Milton H. Erickson, M.D./ Norton.
+
+* Lectures (YouTube, checked)
+
+- David Spiegel (Stanford), [Tranceformation: Hypnosis in Brain and Body](https://www.youtube.com/watch?v=W21UjAUtFVA), Florida Institute for Human and Machine Cognition (IHMC).
+- Michael Lifshitz and Samuel Veissière, [Cultural Neurophenomenology of Hypnosis and Meditation](https://www.youtube.com/watch?v=g9di_ZFFepQ), Foundation for Psychocultural Research.
+- [Milton H. Erickson: Going into Trance](https://www.youtube.com/watch?v=HywhydYzMdc), archival clip, Milton H. Erickson Foundation.
+- [Exploring the Genius of Dr. Milton H. Erickson, Part II: The Utilization Approach](https://www.youtube.com/watch?v=-RgMvFHBJPk), CalSouthern Psychology.
+- Jeffrey Zeig, [Ericksonian Psychotherapy and Hypnotherapy](https://www.youtube.com/watch?v=osw3hSPP400), CalSouthern Psychology.
+
+* Tags and cross-references
+
+[[id:424a6574-40a5-81ec-a6c9-d65b71b18956][Hypnosis and Trance]] · [[id:41ea6574-40a5-81fb-8c8f-f4e6aef50c67][Consciousness]] · [[id:424a6574-40a5-81c7-872d-efc230dababf][Theories of Consciousness]] · [[id:424a6574-40a5-815a-b31a-fb8f01383cb4][Free Will]] · [[id:41ea6574-40a5-8181-96f9-d2f21af3dd33][Brain and Nervous System]] · [[id:41ea6574-40a5-814c-ba7a-e1e71d09fbee][Mental Health]]. See also: [[id:424a6574-40a5-81ba-aa46-ed8d9f551ad0][Generative Trance]], [[id:41ea6574-40a5-8154-8b31-c4f8f2788c77][Meditation, Hypnosis, Prayer]], [[id:41ea6574-40a5-812c-b067-f86006acf0bd][Ego States]].
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research thread on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: APA Division 30 definition (Elkins et al., 2015); Terhune et al. (2017); Rainville et al. (1997); Raz et al. (2002); Jiang, Spiegel et al. (2017); Landry, Lifshitz and Raz (2017); Thompson et al. (2019); Kirsch and Lynn (1995); Hilgard (1977); Dienes and Perner (2007); Erickson, Rossi and Rossi (1976); Haley (1973); SEP 'Higher-Order Theories of Consciousness' and 'The Unity of Consciousness'; PhilPapers 'Hypnosis and Consciousness'; Milton H. Erickson Foundation; videos from IHMC, Foundation for Psychocultural Research, Milton H. Erickson Foundation and CalSouthern Psychology.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+** AI tools disclosure
+
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 26, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref).
+- Summaries are general AI-prepared overviews of published work, not Daniel's own views, except where a section is marked as Daniel's working concept.
+
+* Français / French :french:
+*Résumé.* L'hypnose est un état d'attention focalisée, avec une conscience réduite de l'environnement et une plus grande réponse à la suggestion (définition de la Division 30 de l'APA, Elkins et al., 2015). Elle intéresse la recherche sur la conscience parce qu'une simple suggestion peut changer l'expérience : la douleur devient moins désagréable, un geste semble involontaire, la lecture automatique d'un mot diminue.
+
+*Idées clés.* L'hypnotisabilité est un trait stable (10 à 15 % des adultes sont très hypnotisables). La suggestion modifie l'activité du cortex cingulaire antérieur liée à la douleur (Rainville et al., 1997) et réduit l'effet Stroop (Raz et al., 2002). Chez les sujets très hypnotisables, l'hypnose s'accompagne d'une baisse d'activité du cingulaire antérieur dorsal et de changements de connectivité (Jiang, Spiegel et al., 2017). Une méta-analyse de 85 essais montre un effet antidouleur réel (Thompson et al., 2019).
+
+*Théories.* Dissociation et « observateur caché » (Hilgard) ; approche socio-cognitive (Kirsch et Lynn) ; théorie du « contrôle froid » (Dienes et Perner), liée aux théories d'ordre supérieur de la conscience ; régulation descendante (Terhune et al.) ; neurophénoménologie culturelle (Lifshitz et Veissière).
+
+*Enjeux philosophiques.* Le sentiment d'agir, le libre arbitre, l'unité de la conscience.
+
+*La lignée d'Erickson.* Milton H. Erickson (1901–1980) a développé une hypnose indirecte et naturaliste fondée sur l'« utilisation » des ressources du patient, les histoires et les métaphores. Ses élèves incluent Stephen Gilligan (voir la page Transe générative). Les pratiques ericksoniennes reposent surtout sur des études de cas ; les preuves contrôlées concernent l'hypnose en général.
+
+Lectures et conférences : voir les listes ci-dessus (en anglais).
+
+** Provenance et outils d'IA (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source (voir la liste ci-dessus). Outils d'IA : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion le 26 novembre 2026 ; tous les liens ont été vérifiés (HTTP, oEmbed YouTube, Crossref). Les résumés sont des aperçus préparés par l'IA, pas les opinions de Daniel, sauf indication contraire. Relecture humaine : en attente de Daniel. Contact : DanBoice@adaptivephilosophy.foundation.

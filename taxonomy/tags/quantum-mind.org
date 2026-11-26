@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81bd-b67d-e449b5c2060c
+:NOTION_ID: 424a657440a581bdb67de449b5c2060c
+:NOTION_URL: https://app.notion.com/p/424a657440a581bdb67de449b5c2060c
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: 839de003cef299a4
+:SYNC_SOURCE: notion
+:END:
+#+title: Quantum Mind
+#+filetags: :Tag:Quantum_Mind:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Esprit quantique

@@ -1,0 +1,18 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-81ec-a6c9-d65b71b18956
+:NOTION_ID: 424a657440a581eca6c9d65b71b18956
+:NOTION_URL: https://app.notion.com/p/424a657440a581eca6c9d65b71b18956
+:VISIBILITY: public
+:TAXONOMY: Tag
+:SYNC_HASH: d0e95c9ce9087a7e
+:SYNC_SOURCE: notion
+:END:
+#+title: Hypnosis and Trance
+#+filetags: :Tag:Hypnosis_and_Trance:
+#+language: en
+#+startup: overview
+
+Tag
+
+* Français / French :FRENCH:
+Étiquette : Hypnose et transe

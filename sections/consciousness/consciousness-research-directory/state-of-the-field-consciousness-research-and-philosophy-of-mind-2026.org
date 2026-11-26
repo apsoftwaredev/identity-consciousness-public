@@ -1,0 +1,123 @@
+:PROPERTIES:
+:ID: 424a6574-40a5-816e-a556-d9b30f21b21e
+:NOTION_ID: 424a657440a5816ea556d9b30f21b21e
+:NOTION_URL: https://app.notion.com/p/424a657440a5816ea556d9b30f21b21e
+:VISIBILITY: public
+:VERSION: 1.0
+:LAST_UPDATE: [2026-11-25 Wed 23:46]
+:PRIVATE_TWIN: 424a6574-40a5-81ae-91e4-c73938c91d58
+:PRIVATE_NOTION_ID: 424a657440a581ae91e4c73938c91d58
+:SYNC_HASH: 02ef07cd4e1d8b5b
+:SYNC_SOURCE: notion
+:END:
+#+title: State of the Field: Consciousness Research and Philosophy of Mind (2026)
+#+filetags: :public:Consciousness:Philosophy_of_Mind:Biology_and_Neuroscience:Science_Mathematics_and_Computing:Theories_of_Consciousness:Hard_Problem:Qualia_and_Phenomenal_Experience:Physicalism:Dualism:Functionalism:Panpsychism:Illusionism:Embodied_and_Enactive_Mind:Mind_and_Machines:Brain_and_Nervous_System:Sub_subtopic:
+#+date: [2026-11-25 Wed 23:46]
+#+language: en
+#+startup: overview
+
+/Version 1.0 · Last public update Nov 25, 2026, 11:46 PM PT ·/ /[[id:41ea6574-40a5-8152-a122-cafb3b4c1b59][Version history]]/
+
+Part of [[id:424a6574-40a5-8169-82de-f52026892d29][Consciousness Research Directory]] in the [[id:41ea6574-40a5-8183-bd6b-e4d148ab2374][Identity and Consciousness: Public Research Map]].
+
+* Summary
+
+Where consciousness research and philosophy of mind stand in late 2026: the main problems, the leading theories, what recent experiments showed, and where the open debates are (including AI consciousness). This is a map, not a verdict; every claim links to a source so you can check it.
+
+* 1. The core problems
+
+- *The hard problem.* Why is there subjective experience at all, rather than information processing "in the dark"? Named by David Chalmers, who split the "easy problems" (explaining functions such as attention, report, discrimination) from the hard one ([Chalmers 1995](https://consc.net/papers/facing.pdf); [IEP: Hard Problem](https://iep.utm.edu/hard-problem-of-conciousness/)).
+- *What it is like.* Thomas Nagel's point that an organism is conscious if there is "something it is like" to be it ([Nagel 1974](https://doi.org/10.2307/2183914)). Related: qualia ([SEP: Qualia](https://plato.stanford.edu/entries/qualia/)), the knowledge argument ([Jackson 1982](https://doi.org/10.2307/2960077); [SEP](https://plato.stanford.edu/entries/qualia-knowledge/)) and zombies ([SEP: Zombies](https://plato.stanford.edu/entries/zombies/)).
+- *Phenomenal vs access consciousness.* Ned Block's distinction between experience itself and information being available for reasoning and report ([Block 1995](https://doi.org/10.1017/S0140525X00038188)).
+- *The mind–body problem.* Physicalism, dualism, functionalism, identity theory, eliminativism, panpsychism and neutral/Russellian monism ([SEP: Physicalism](https://plato.stanford.edu/entries/physicalism/); [SEP: Dualism](https://plato.stanford.edu/entries/dualism/); [SEP: Functionalism](https://plato.stanford.edu/entries/functionalism/); [SEP: Russellian Monism](https://plato.stanford.edu/entries/russellian-monism/)).
+
+* 2. What philosophers currently believe (data, not opinion)
+
+The 2020 PhilPapers Survey of professional philosophers ([survey2020.philpeople.org](https://survey2020.philpeople.org/)) reported, for "accept or lean towards":
+
+| Question | Results |
+| ----- | ----- |
+| Is there a hard problem of consciousness? | Yes 62.4% · No 29.8% |
+| Mind: physicalism or non-physicalism? | Physicalism 51.9% · Non-physicalism 32.1% |
+| Consciousness | Functionalism 33.0% · Dualism 22.0% · Identity theory 13.3% · Panpsychism 7.6% · Eliminativism 4.5% |
+| Zombies | Conceivable but not metaphysically possible 36.5% · Metaphysically possible 24.4% · Inconceivable 16.4% |
+| Chinese room: does it understand? | Doesn't understand 67.1% · Understands 17.9% |
+| Extended mind | Yes 51.3% · No 37.1% |
+| Mind uploading | Death 54.2% · Survival 27.5% |
+| Other minds (some members conscious?) | Adult humans 95.2% · Cats 88.6% · Fish 65.3% · Flies 34.5% |
+
+* 3. Leading scientific and philosophical theories
+
+| Theory | Core idea | Key people | Start here |
+| ----- | ----- | ----- | ----- |
+| *Global (neuronal) workspace (GWT/GNWT)* | Content becomes conscious when it is "broadcast" brain-wide through a fronto-parietal workspace; marked by late "ignition". | Bernard Baars; Stanislas Dehaene; Jean-Pierre Changeux | [Mashour et al. 2020](https://doi.org/10.1016/j.neuron.2020.01.026); [PhilPapers](https://philpapers.org/browse/global-workspace-theory) |
+| *Integrated information theory (IIT)* | Consciousness is integrated information (Φ), specified by a system's intrinsic cause–effect structure; starts from axioms of experience. | Giulio Tononi; Christof Koch | [Tononi et al. 2016](https://doi.org/10.1038/nrn.2016.44); [IIT 4.0 (2023)](https://doi.org/10.1371/journal.pcbi.1011465); [IEP](https://iep.utm.edu/int-info/) |
+| *Higher-order theories (HOT/HOR)* | A state is conscious when one is suitably aware of being in it (a higher-order thought or representation). | David Rosenthal; Hakwan Lau; Peter Carruthers; Joseph LeDoux | [SEP](https://plato.stanford.edu/entries/consciousness-higher/); [Brown, Lau & LeDoux 2019](https://doi.org/10.1016/j.tics.2019.06.009) |
+| *Recurrent processing theory (RPT)* | Local feedback (recurrent) loops in sensory cortex suffice for phenomenal experience, even without global access. | Victor Lamme; Ned Block (sympathetic) | [Lamme 2006](https://doi.org/10.1016/j.tics.2006.09.001) |
+| *Predictive processing / "controlled hallucination"* | The brain is a prediction machine; experience is the brain's best guess about the causes of its signals, including signals from the body. | Anil Seth; Andy Clark; Jakob Hohwy; Karl Friston | [Clark 2013](https://doi.org/10.1017/S0140525X12000477); [PhilPapers](https://philpapers.org/browse/predictive-processing) |
+| *Attention schema theory (AST)* | Awareness is the brain's simplified model of its own attention. | Michael Graziano | [Graziano & Webb 2015](https://doi.org/10.3389/fpsyg.2015.00500) |
+| *Representationalism* | The character of an experience is fixed by what it represents. | Michael Tye; Fred Dretske (d. 2013) | [SEP](https://plato.stanford.edu/entries/consciousness-representational/) |
+| *Illusionism* | Phenomenal properties, as usually conceived, are an introspective illusion; explain why we think we have them. | Keith Frankish; Daniel Dennett (d. 2024) | [Frankish: Illusionism](https://www.keithfrankish.com/illusionism/); [PhilPapers](https://philpapers.org/browse/illusionism-about-consciousness) |
+| *Panpsychism / Russellian monism* | Experience is fundamental and widespread; physics describes structure, consciousness may be the intrinsic nature. | Philip Goff; Galen Strawson; David Chalmers (sympathetic) | [SEP](https://plato.stanford.edu/entries/panpsychism/); [IEP](https://iep.utm.edu/panpsych/) |
+| *Embodied / enactive / extended mind* | Mind and experience arise from living, acting bodies in environments; cognition can extend into tools. | Evan Thompson; Alva Noë; Andy Clark | [SEP](https://plato.stanford.edu/entries/embodied-cognition/); [Clark & Chalmers 1998](https://doi.org/10.1093/analys/58.1.7) |
+| *Biological / affective views* | Consciousness is rooted in life, homeostasis and feeling (often brainstem-based affect), not only cortex. | Antonio Damasio; Mark Solms; Anil Seth | [SEP: Neuroscience of Consciousness](https://plato.stanford.edu/entries/consciousness-neuroscience/) |
+
+* 4. Neuroscience of consciousness: where the evidence is
+
+- *Neural correlates (NCC).* The field still mostly finds correlates, not explanations; the main dispute is "front vs back" of the brain ([Koch et al. 2016](https://doi.org/10.1038/nrn.2016.22); [Seth & Bayne 2022, a review of theories](https://doi.org/10.1038/s41583-022-00587-4)).
+- *Adversarial collaborations.* The Cogitate Consortium's preregistered test of GNWT vs IIT (256 participants; fMRI, MEG, intracranial EEG) challenged key predictions of /both/ theories: no sustained posterior synchronization as IIT predicted, and no prefrontal "ignition" at stimulus offset as GNWT predicted ([Cogitate Consortium, Nature 2025](https://doi.org/10.1038/s41586-025-08888-1)).
+- *The IIT controversy.* In September 2023, 124 researchers signed an open letter calling IIT "pseudoscience"; many others objected to the label. The dispute is about testability, not settled fact ([Fleming et al. 2023, PsyArXiv](https://doi.org/10.31234/osf.io/zsr78)).
+- *Clinical stakes.* Workspace-style markers are used to detect hidden awareness in unresponsive patients ([Dehaene & Changeux 2011](https://doi.org/10.1016/j.neuron.2011.03.018)).
+- *Animal consciousness.* The 2024 New York Declaration on Animal Consciousness says there is strong support for conscious experience in mammals and birds and at least a realistic possibility in all vertebrates and many invertebrates ([NY Declaration](https://sites.google.com/nyu.edu/nydeclaration/declaration); [SEP: Animal Consciousness](https://plato.stanford.edu/entries/consciousness-animal/)).
+
+* 5. AI consciousness debates
+
+- *Indicator-property approach.* A 2023 multi-author report derived "indicator properties" from GWT, RPT, HOT, predictive processing and AST, concluding no then-current AI system was a strong candidate, but that there were no obvious technical barriers to building ones that satisfy the indicators ([Butlin, Long et al. 2023](https://arxiv.org/abs/2308.08708)).
+- *Large language models.* Chalmers judged it unlikely that 2022-era LLMs were conscious, but took seriously that successors within a decade might be serious candidates ([Chalmers 2023](https://arxiv.org/abs/2303.07103); [NeurIPS 2022 talk](https://neurips.cc/virtual/2022/invited-talk/55867)).
+- *Skeptical views.* IIT implies standard digital computers have next to no consciousness whatever they do; biological views (Seth) tie consciousness to life; Searle's Chinese Room argues syntax is not enough for meaning ([SEP: Chinese Room](https://plato.stanford.edu/entries/chinese-room/); [Searle 1980](https://doi.org/10.1017/S0140525X00005756)).
+- *Practical ethics.* Because experts disagree, researchers such as Jonathan Birch argue for precautionary policies under uncertainty (/The Edge of Sentience/, OUP 2024).
+
+* 6. Open questions to watch
+
+1. Can any theory make risky predictions that could prove it wrong (and survive)?
+2. Front vs back: is prefrontal cortex needed for experience or only for report?
+3. Does consciousness overflow what we can report?
+4. Is consciousness tied to biology, or can the right computation suffice?
+5. Is the hard problem real, a confusion (illusionism), or a sign that experience is fundamental (panpsychism, idealism)?
+
+* Watch (starter lectures)
+
+- [How do you explain consciousness?](https://www.youtube.com/watch?v=uhRhtFFhNzQ) · David Chalmers · TED
+- [The Neuroscience of Consciousness](https://www.youtube.com/watch?v=xRel1JKOEbI) · Anil Seth · The Royal Institution
+- [AI Cognition Won't Work for Consciousness](https://www.youtube.com/watch?v=6lHHxcxurhQ) · Ned Block · Talks at Google
+- [The illusionist View of Consciousness (6 lectures)](https://www.youtube.com/playlist?list=PLiDYw1G3ZEaLizOlf6flLc876ZpsIzmEs) · Keith Frankish · Moscow Center for Consciousness Studies
+- [The Integrated Information Theory of Consciousness](https://cbmm.mit.edu/video/integrated-information-theory-consciousness-11703) · Christof Koch · MIT CBMM
+
+-----
+
+** Provenance
+
+- *Origin:* Daniel Bryan Boice's Identity and Consciousness topic map (started in Roam Research on Aug 29, 2021). Daniel asked for this research build on a voice call on Nov 25, 2026.
+- *Sources credited:* every claim links to its source on this page: Chalmers (1995); Nagel (1974); Jackson (1982); Block (1995); PhilPapers 2020 Survey (Bourget and Chalmers); Mashour et al. (2020); Tononi et al. (2016); Albantakis et al. (2023); Brown, Lau and LeDoux (2019); Lamme (2006); Clark (2013); Graziano and Webb (2015); Koch et al. (2016); Seth and Bayne (2022); Cogitate Consortium (Nature, 2025); Fleming et al. (2023); Dehaene and Changeux (2011); New York Declaration on Animal Consciousness (2024); Butlin et al. (2023); Chalmers (2023); Searle (1980); Birch (2024); SEP, IEP and PhilPapers entries; TED, Royal Institution, Talks at Google, MIT CBMM and Moscow Center for Consciousness Studies videos.
+- *Tools:* Cadmus (Grok Bot AI assistant) researched, drafted, organized and translated this page into French on Nov 25, 2026, with Notion. Every link was checked live (HTTP check; YouTube links checked through YouTube's oEmbed service; DOIs checked through Crossref). Summaries are general AI-prepared overviews, not Daniel's own views.
+- *Human review:* pending Daniel Bryan Boice's review. Corrections welcome: [DanBoice@adaptivephilosophy.foundation](mailto:DanBoice@adaptivephilosophy.foundation).
+
+* Français / French :french:
+*Résumé :* l'état de la recherche sur la conscience et de la philosophie de l'esprit fin 2026 : problèmes centraux, théories principales, résultats expérimentaux récents et débats ouverts (y compris la conscience des IA). C'est une carte, pas un verdict ; chaque affirmation renvoie à une source.
+
+*1. Problèmes centraux.* Le problème difficile (Chalmers 1995) : pourquoi y a-t-il une expérience subjective ? « L'effet que cela fait » (Nagel 1974), les qualia, l'argument de la connaissance (Jackson 1982), les zombies. Conscience phénoménale et conscience d'accès (Block 1995). Le problème corps-esprit : physicalisme, dualisme, fonctionnalisme, théorie de l'identité, éliminativisme, panpsychisme, monisme russellien.
+
+*2. Ce que pensent les philosophes (enquête PhilPapers 2020).* Problème difficile : oui 62,4 %, non 29,8 %. Esprit : physicalisme 51,9 %, non-physicalisme 32,1 %. Conscience : fonctionnalisme 33,0 %, dualisme 22,0 %, théorie de l'identité 13,3 %, panpsychisme 7,6 %, éliminativisme 4,5 %. Chambre chinoise : ne comprend pas 67,1 %. Esprit étendu : oui 51,3 %. Téléchargement de l'esprit : mort 54,2 %.
+
+*3. Théories principales.* Espace de travail global neuronal (Baars, Dehaene, Changeux) ; théorie de l'information intégrée, IIT (Tononi, Koch) ; théories d'ordre supérieur (Rosenthal, Lau, Carruthers, LeDoux) ; traitement récurrent (Lamme) ; traitement prédictif, « hallucination contrôlée » (Seth, Clark, Hohwy, Friston) ; théorie du schéma de l'attention (Graziano) ; représentationnalisme (Tye) ; illusionnisme (Frankish, Dennett †2024) ; panpsychisme et monisme russellien (Goff, Strawson) ; esprit incarné, énactif et étendu (Thompson, Noë, Clark) ; approches biologiques et affectives (Damasio, Solms).
+
+*4. Neurosciences.* On trouve surtout des corrélats neuronaux, pas des explications. La collaboration adversariale Cogitate (Nature 2025, 256 participants) a mis en difficulté des prédictions clés de l'IIT et de l'espace de travail global. En 2023, 124 chercheurs ont qualifié l'IIT de « pseudoscience », ce que d'autres ont contesté. La Déclaration de New York (2024) soutient la conscience des mammifères et des oiseaux et la juge réaliste chez tous les vertébrés et de nombreux invertébrés.
+
+*5. Conscience des IA.* Le rapport Butlin et al. (2023) propose des « propriétés indicatrices » tirées des théories scientifiques : aucun système d'IA actuel n'est un candidat solide, mais pas d'obstacle technique évident. Chalmers (2023) juge peu probable que les grands modèles de langage de 2022 soient conscients, mais envisage que leurs successeurs puissent l'être. L'IIT, les approches biologiques et la chambre chinoise de Searle sont sceptiques. Birch (2024) défend la précaution face à l'incertitude.
+
+*6. Questions ouvertes.* Une théorie peut-elle faire des prédictions risquées et y survivre ? Le cortex préfrontal est-il nécessaire à l'expérience ou seulement au compte rendu ? La conscience déborde-t-elle ce que l'on peut rapporter ? Faut-il la biologie, ou un calcul suffit-il ? Le problème difficile est-il réel, une confusion, ou le signe que l'expérience est fondamentale ?
+
+*À regarder :* conférences de Chalmers (TED), Seth (Royal Institution), Block (Talks at Google), Frankish (6 cours), Koch (MIT CBMM). Liens ci-dessus. Une conférence en français : [L'accès à la conscience (2)](https://www.youtube.com/watch?v=tD06-dheMoM), Stanislas Dehaene, Collège de France.
+
+** Provenance (Français)
+Origine : la carte thématique Identité et conscience de Daniel Bryan Boice (Roam, depuis le 29 août 2021) ; recherche demandée par Daniel le 25 novembre 2026. Sources : chaque affirmation renvoie à sa source. Outils : Cadmus (assistant IA Grok Bot) a recherché, rédigé, organisé et traduit cette page avec Notion ; tous les liens ont été vérifiés. Les résumés sont des aperçus généraux préparés par l'IA, pas les opinions de Daniel. Relecture humaine : en attente de Daniel.
