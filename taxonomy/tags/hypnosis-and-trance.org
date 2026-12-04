@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581eca6c9d65b71b18956
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: hypnosis-and-trance
+:URL_PATH: taxonomy/tags/hypnosis-and-trance
+:ROAM_TITLE: IC/taxonomy/Research Tags/Hypnosis and Trance
+:SITE_URL: https://research.dan.credit/taxonomy/tags/hypnosis-and-trance
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~hypnosis-and-trance
 :SYNC_HASH: d0e95c9ce9087a7e
 :SYNC_SOURCE: notion
 :END:

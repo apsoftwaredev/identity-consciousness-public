@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581a39d17fbbfa77e99f5
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: argument-and-reasoning
+:URL_PATH: taxonomy/tags/argument-and-reasoning
+:ROAM_TITLE: IC/taxonomy/Research Tags/Argument and Reasoning
+:SITE_URL: https://research.dan.credit/taxonomy/tags/argument-and-reasoning
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~argument-and-reasoning
 :SYNC_HASH: 50f28654fc201d10
 :SYNC_SOURCE: notion
 :END:

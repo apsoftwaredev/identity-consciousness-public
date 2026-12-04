@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a5813692c1dee242ab459a
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: justice-and-social-contract
+:URL_PATH: taxonomy/tags/justice-and-social-contract
+:ROAM_TITLE: IC/taxonomy/Research Tags/Justice and Social Contract
+:SITE_URL: https://research.dan.credit/taxonomy/tags/justice-and-social-contract
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~justice-and-social-contract
 :SYNC_HASH: d44fa5f4d4095b27
 :SYNC_SOURCE: notion
 :END:

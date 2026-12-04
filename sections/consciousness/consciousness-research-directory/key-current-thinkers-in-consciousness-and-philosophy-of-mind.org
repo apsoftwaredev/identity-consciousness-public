@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-25 Wed 23:46]
 :PRIVATE_TWIN: 424a6574-40a5-81a8-b33f-db0974e0f37e
 :PRIVATE_NOTION_ID: 424a657440a581a8b33fdb0974e0f37e
+:SLUG: key-current-thinkers-in-consciousness-and-philosophy-of-mind
+:URL_PATH: consciousness/consciousness-research-directory/key-current-thinkers-in-consciousness-and-philosophy-of-mind
+:ROAM_TITLE: IC/Consciousness/Consciousness Research Directory/Key Current Thinkers in Consciousness and Philosophy of Mind
+:SITE_URL: https://research.dan.credit/consciousness/consciousness-research-directory/key-current-thinkers-in-consciousness-and-philosophy-of-mind
+:FIRESTORE_PATH: ic_public/root/byPath/consciousness~consciousness-research-directory~key-current-thinkers-in-consciousness-and-philosophy-of-mind
 :SYNC_HASH: 1a032757d8b3b523
 :SYNC_SOURCE: notion
 :END:

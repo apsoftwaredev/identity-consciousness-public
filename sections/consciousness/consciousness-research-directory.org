@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-25 Wed 23:46]
 :PRIVATE_TWIN: 424a6574-40a5-81c7-89e6-c7e84a241d7b
 :PRIVATE_NOTION_ID: 424a657440a581c789e6c7e84a241d7b
+:SLUG: consciousness-research-directory
+:URL_PATH: consciousness/consciousness-research-directory
+:ROAM_TITLE: IC/Consciousness/Consciousness Research Directory
+:SITE_URL: https://research.dan.credit/consciousness/consciousness-research-directory
+:FIRESTORE_PATH: ic_public/root/byPath/consciousness~consciousness-research-directory
 :SYNC_HASH: f61a5f0000b03690
 :SYNC_SOURCE: notion
 :END:

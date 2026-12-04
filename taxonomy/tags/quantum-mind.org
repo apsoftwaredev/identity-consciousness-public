@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581bdb67de449b5c2060c
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: quantum-mind
+:URL_PATH: taxonomy/tags/quantum-mind
+:ROAM_TITLE: IC/taxonomy/Research Tags/Quantum Mind
+:SITE_URL: https://research.dan.credit/taxonomy/tags/quantum-mind
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~quantum-mind
 :SYNC_HASH: 839de003cef299a4
 :SYNC_SOURCE: notion
 :END:

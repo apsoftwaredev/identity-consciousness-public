@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581f7be71d53cfe65aa53
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: non-duality-and-advaita
+:URL_PATH: taxonomy/tags/non-duality-and-advaita
+:ROAM_TITLE: IC/taxonomy/Research Tags/Non-Duality and Advaita
+:SITE_URL: https://research.dan.credit/taxonomy/tags/non-duality-and-advaita
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~non-duality-and-advaita
 :SYNC_HASH: a031c0ea9bc52537
 :SYNC_SOURCE: notion
 :END:

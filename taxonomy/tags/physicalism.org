@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a58156bc6ef4415c2a114b
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: physicalism
+:URL_PATH: taxonomy/tags/physicalism
+:ROAM_TITLE: IC/taxonomy/Research Tags/Physicalism
+:SITE_URL: https://research.dan.credit/taxonomy/tags/physicalism
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~physicalism
 :SYNC_HASH: 7e5589b83ddcd7d3
 :SYNC_SOURCE: notion
 :END:

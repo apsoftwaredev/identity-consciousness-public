@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 424a6574-40a5-812a-a061-c317579ddb5e
 :PRIVATE_NOTION_ID: 424a657440a5812aa061c317579ddb5e
+:SLUG: hinduism-and-mysticism-in-identity-and-consciousness
+:URL_PATH: philosophical/eastern-philosophy/hinduism-and-mysticism-in-identity-and-consciousness
+:ROAM_TITLE: IC/Philosophical/Eastern Philosophy/Hinduism and Mysticism in Identity and Consciousness
+:SITE_URL: https://research.dan.credit/philosophical/eastern-philosophy/hinduism-and-mysticism-in-identity-and-consciousness
+:FIRESTORE_PATH: ic_public/root/byPath/philosophical~eastern-philosophy~hinduism-and-mysticism-in-identity-and-consciousness
 :SYNC_HASH: 0f29aa750a858a3f
 :SYNC_SOURCE: notion
 :END:

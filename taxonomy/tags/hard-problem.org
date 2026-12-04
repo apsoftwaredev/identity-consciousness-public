@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581c784c0c98fd012c536
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: hard-problem
+:URL_PATH: taxonomy/tags/hard-problem
+:ROAM_TITLE: IC/taxonomy/Research Tags/Hard Problem
+:SITE_URL: https://research.dan.credit/taxonomy/tags/hard-problem
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~hard-problem
 :SYNC_HASH: 5071d9d9be76e1c1
 :SYNC_SOURCE: notion
 :END:

@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581768c33ccbc3ca749c2
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: embodied-and-enactive-mind
+:URL_PATH: taxonomy/tags/embodied-and-enactive-mind
+:ROAM_TITLE: IC/taxonomy/Research Tags/Embodied and Enactive Mind
+:SITE_URL: https://research.dan.credit/taxonomy/tags/embodied-and-enactive-mind
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~embodied-and-enactive-mind
 :SYNC_HASH: 6f23824916f19190
 :SYNC_SOURCE: notion
 :END:

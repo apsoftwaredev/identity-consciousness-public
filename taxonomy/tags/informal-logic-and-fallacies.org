@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a58106b130e9f9d67ccdbb
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: informal-logic-and-fallacies
+:URL_PATH: taxonomy/tags/informal-logic-and-fallacies
+:ROAM_TITLE: IC/taxonomy/Research Tags/Informal Logic and Fallacies
+:SITE_URL: https://research.dan.credit/taxonomy/tags/informal-logic-and-fallacies
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~informal-logic-and-fallacies
 :SYNC_HASH: d817a0a3960d7070
 :SYNC_SOURCE: notion
 :END:

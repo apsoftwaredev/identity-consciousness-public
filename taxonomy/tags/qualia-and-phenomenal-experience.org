@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a58170aa41d2978e25ecfe
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: qualia-and-phenomenal-experience
+:URL_PATH: taxonomy/tags/qualia-and-phenomenal-experience
+:ROAM_TITLE: IC/taxonomy/Research Tags/Qualia and Phenomenal Experience
+:SITE_URL: https://research.dan.credit/taxonomy/tags/qualia-and-phenomenal-experience
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~qualia-and-phenomenal-experience
 :SYNC_HASH: d32c3d75697946c7
 :SYNC_SOURCE: notion
 :END:

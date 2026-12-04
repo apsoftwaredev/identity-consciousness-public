@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 424a6574-40a5-811b-ad55-fa2b51e085f4
 :PRIVATE_NOTION_ID: 424a657440a5811bad55fa2b51e085f4
+:SLUG: non-dual-ethics-what-follows-from-a-field-of-awareness-view
+:URL_PATH: ethics/non-dual-ethics-what-follows-from-a-field-of-awareness-view
+:ROAM_TITLE: IC/Ethics/Non-Dual Ethics: What Follows from a Field-of-Awareness View
+:SITE_URL: https://research.dan.credit/ethics/non-dual-ethics-what-follows-from-a-field-of-awareness-view
+:FIRESTORE_PATH: ic_public/root/byPath/ethics~non-dual-ethics-what-follows-from-a-field-of-awareness-view
 :SYNC_HASH: 9fa4aabc096bfed3
 :SYNC_SOURCE: notion
 :END:

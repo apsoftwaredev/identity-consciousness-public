@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581e0bf77f4ea0093a7d2
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: present-moment-and-time-consciousness
+:URL_PATH: taxonomy/tags/present-moment-and-time-consciousness
+:ROAM_TITLE: IC/taxonomy/Research Tags/Present Moment and Time Consciousness
+:SITE_URL: https://research.dan.credit/taxonomy/tags/present-moment-and-time-consciousness
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~present-moment-and-time-consciousness
 :SYNC_HASH: b28cb3bc3b037a9a
 :SYNC_SOURCE: notion
 :END:

@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581a9bbb8ebad03b57777
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: dualism
+:URL_PATH: taxonomy/tags/dualism
+:ROAM_TITLE: IC/taxonomy/Research Tags/Dualism
+:SITE_URL: https://research.dan.credit/taxonomy/tags/dualism
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~dualism
 :SYNC_HASH: 9d6b20cad9fca764
 :SYNC_SOURCE: notion
 :END:

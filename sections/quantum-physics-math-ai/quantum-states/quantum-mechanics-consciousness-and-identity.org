@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 424a6574-40a5-81f0-aa08-c4b8ea6eeaab
 :PRIVATE_NOTION_ID: 424a657440a581f0aa08c4b8ea6eeaab
+:SLUG: quantum-mechanics-consciousness-and-identity
+:URL_PATH: quantum-physics-math-ai/quantum-states/quantum-mechanics-consciousness-and-identity
+:ROAM_TITLE: IC/Quantum Physics, Mathematics and Statistics, Data Science, AI, and Computers/Quantum States/Quantum Mechanics, Consciousness and Identity
+:SITE_URL: https://research.dan.credit/quantum-physics-math-ai/quantum-states/quantum-mechanics-consciousness-and-identity
+:FIRESTORE_PATH: ic_public/root/byPath/quantum-physics-math-ai~quantum-states~quantum-mechanics-consciousness-and-identity
 :SYNC_HASH: b2b851e91b15f3da
 :SYNC_SOURCE: notion
 :END:

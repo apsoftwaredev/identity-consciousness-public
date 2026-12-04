@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-25 Wed 23:46]
 :PRIVATE_TWIN: 424a6574-40a5-8122-9f0a-ef4aacaca0f3
 :PRIVATE_NOTION_ID: 424a657440a581229f0aef4aacaca0f3
+:SLUG: reading-lists-by-topic-consciousness-and-philosophy-of-mind
+:URL_PATH: consciousness/consciousness-research-directory/reading-lists-by-topic-consciousness-and-philosophy-of-mind
+:ROAM_TITLE: IC/Consciousness/Consciousness Research Directory/Reading Lists by Topic: Consciousness and Philosophy of Mind
+:SITE_URL: https://research.dan.credit/consciousness/consciousness-research-directory/reading-lists-by-topic-consciousness-and-philosophy-of-mind
+:FIRESTORE_PATH: ic_public/root/byPath/consciousness~consciousness-research-directory~reading-lists-by-topic-consciousness-and-philosophy-of-mind
 :SYNC_HASH: d9ae3eb2b42c0376
 :SYNC_SOURCE: notion
 :END:

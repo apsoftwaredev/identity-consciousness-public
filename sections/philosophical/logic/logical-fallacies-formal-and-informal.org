@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-25 Wed 23:46]
 :PRIVATE_TWIN: 424a6574-40a5-81ad-b00a-d8575193b2df
 :PRIVATE_NOTION_ID: 424a657440a581adb00ad8575193b2df
+:SLUG: logical-fallacies-formal-and-informal
+:URL_PATH: philosophical/logic/logical-fallacies-formal-and-informal
+:ROAM_TITLE: IC/Philosophical/Logic/Logical Fallacies: Formal and Informal
+:SITE_URL: https://research.dan.credit/philosophical/logic/logical-fallacies-formal-and-informal
+:FIRESTORE_PATH: ic_public/root/byPath/philosophical~logic~logical-fallacies-formal-and-informal
 :SYNC_HASH: a7e4b6bc17c82500
 :SYNC_SOURCE: notion
 :END:

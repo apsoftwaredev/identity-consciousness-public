@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a58162a0bdc172623d6903
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: intentionality
+:URL_PATH: taxonomy/tags/intentionality
+:ROAM_TITLE: IC/taxonomy/Research Tags/Intentionality
+:SITE_URL: https://research.dan.credit/taxonomy/tags/intentionality
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~intentionality
 :SYNC_HASH: 6f8c22f4fe8c88ae
 :SYNC_SOURCE: notion
 :END:

@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581b2b057d3015d8cd597
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: illusionism
+:URL_PATH: taxonomy/tags/illusionism
+:ROAM_TITLE: IC/taxonomy/Research Tags/Illusionism
+:SITE_URL: https://research.dan.credit/taxonomy/tags/illusionism
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~illusionism
 :SYNC_HASH: 2b2289a54c9c6927
 :SYNC_SOURCE: notion
 :END:

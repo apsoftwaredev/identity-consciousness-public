@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a5818d8c69e1844bcbd3c2
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: panpsychism
+:URL_PATH: taxonomy/tags/panpsychism
+:ROAM_TITLE: IC/taxonomy/Research Tags/Panpsychism
+:SITE_URL: https://research.dan.credit/taxonomy/tags/panpsychism
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~panpsychism
 :SYNC_HASH: 1eb86bb43cbd068b
 :SYNC_SOURCE: notion
 :END:

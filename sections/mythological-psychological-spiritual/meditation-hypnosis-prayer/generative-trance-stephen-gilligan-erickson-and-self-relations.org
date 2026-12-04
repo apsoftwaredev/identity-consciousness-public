@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 424a6574-40a5-81fc-9057-f7ec66f693e2
 :PRIVATE_NOTION_ID: 424a657440a581fc9057f7ec66f693e2
+:SLUG: generative-trance-stephen-gilligan-erickson-and-self-relations
+:URL_PATH: mythological-psychological-spiritual/meditation-hypnosis-prayer/generative-trance-stephen-gilligan-erickson-and-self-relations
+:ROAM_TITLE: IC/Mythological, Psychological, and Spiritual/Meditation, Hypnosis, Prayer/Generative Trance: Stephen Gilligan, Erickson and Self-Relations
+:SITE_URL: https://research.dan.credit/mythological-psychological-spiritual/meditation-hypnosis-prayer/generative-trance-stephen-gilligan-erickson-and-self-relations
+:FIRESTORE_PATH: ic_public/root/byPath/mythological-psychological-spiritual~meditation-hypnosis-prayer~generative-trance-stephen-gilligan-erickson-and-self-relations
 :SYNC_HASH: f3a68eab6e2c8a98
 :SYNC_SOURCE: notion
 :END:

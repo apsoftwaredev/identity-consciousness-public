@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a5815ab31afb8f01383cb4
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: free-will
+:URL_PATH: taxonomy/tags/free-will
+:ROAM_TITLE: IC/taxonomy/Research Tags/Free Will
+:SITE_URL: https://research.dan.credit/taxonomy/tags/free-will
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~free-will
 :SYNC_HASH: 26c295613747d490
 :SYNC_SOURCE: notion
 :END:

@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581dd81f1c089da2e1b7d
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: mysticism-and-religious-experience
+:URL_PATH: taxonomy/tags/mysticism-and-religious-experience
+:ROAM_TITLE: IC/taxonomy/Research Tags/Mysticism and Religious Experience
+:SITE_URL: https://research.dan.credit/taxonomy/tags/mysticism-and-religious-experience
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~mysticism-and-religious-experience
 :SYNC_HASH: 9ffc06ed203fae17
 :SYNC_SOURCE: notion
 :END:

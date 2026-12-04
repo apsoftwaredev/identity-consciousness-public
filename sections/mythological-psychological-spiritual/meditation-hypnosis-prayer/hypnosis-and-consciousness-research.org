@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 424a6574-40a5-8190-8a38-efad89960c68
 :PRIVATE_NOTION_ID: 424a657440a581908a38efad89960c68
+:SLUG: hypnosis-and-consciousness-research
+:URL_PATH: mythological-psychological-spiritual/meditation-hypnosis-prayer/hypnosis-and-consciousness-research
+:ROAM_TITLE: IC/Mythological, Psychological, and Spiritual/Meditation, Hypnosis, Prayer/Hypnosis and Consciousness Research
+:SITE_URL: https://research.dan.credit/mythological-psychological-spiritual/meditation-hypnosis-prayer/hypnosis-and-consciousness-research
+:FIRESTORE_PATH: ic_public/root/byPath/mythological-psychological-spiritual~meditation-hypnosis-prayer~hypnosis-and-consciousness-research
 :SYNC_HASH: f3524de6a45c9e5a
 :SYNC_SOURCE: notion
 :END:

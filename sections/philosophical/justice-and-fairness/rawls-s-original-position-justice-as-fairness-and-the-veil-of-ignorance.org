@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 424a6574-40a5-81c0-9730-ddac2ac075aa
 :PRIVATE_NOTION_ID: 424a657440a581c09730ddac2ac075aa
+:SLUG: rawls-s-original-position-justice-as-fairness-and-the-veil-of-ignorance
+:URL_PATH: philosophical/justice-and-fairness/rawls-s-original-position-justice-as-fairness-and-the-veil-of-ignorance
+:ROAM_TITLE: IC/Philosophical/Justice and Fairness/Rawls's Original Position: Justice as Fairness and the Veil of Ignorance
+:SITE_URL: https://research.dan.credit/philosophical/justice-and-fairness/rawls-s-original-position-justice-as-fairness-and-the-veil-of-ignorance
+:FIRESTORE_PATH: ic_public/root/byPath/philosophical~justice-and-fairness~rawls-s-original-position-justice-as-fairness-and-the-veil-of-ignorance
 :SYNC_HASH: d5ad900a2caf6f62
 :SYNC_SOURCE: notion
 :END:

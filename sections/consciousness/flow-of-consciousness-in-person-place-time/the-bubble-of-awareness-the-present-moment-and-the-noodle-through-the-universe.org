@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 424a6574-40a5-81a9-91c2-dec84ab64c45
 :PRIVATE_NOTION_ID: 424a657440a581a991c2dec84ab64c45
+:SLUG: the-bubble-of-awareness-the-present-moment-and-the-noodle-through-the-universe
+:URL_PATH: consciousness/flow-of-consciousness-in-person-place-time/the-bubble-of-awareness-the-present-moment-and-the-noodle-through-the-universe
+:ROAM_TITLE: IC/Consciousness/Flow of Consciousness in Person, Place, Time/The Bubble of Awareness: The Present Moment and the 'Noodle' Through the Universe
+:SITE_URL: https://research.dan.credit/consciousness/flow-of-consciousness-in-person-place-time/the-bubble-of-awareness-the-present-moment-and-the-noodle-through-the-universe
+:FIRESTORE_PATH: ic_public/root/byPath/consciousness~flow-of-consciousness-in-person-place-time~the-bubble-of-awareness-the-present-moment-and-the-noodle-through-the-universe
 :SYNC_HASH: c407c6bf82ed8dcf
 :SYNC_SOURCE: notion
 :END:

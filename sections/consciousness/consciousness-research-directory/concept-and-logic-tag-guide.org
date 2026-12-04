@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 424a6574-40a5-810b-b918-c1d562126748
 :PRIVATE_NOTION_ID: 424a657440a5810bb918c1d562126748
+:SLUG: concept-and-logic-tag-guide
+:URL_PATH: consciousness/consciousness-research-directory/concept-and-logic-tag-guide
+:ROAM_TITLE: IC/Consciousness/Consciousness Research Directory/Concept and Logic Tag Guide
+:SITE_URL: https://research.dan.credit/consciousness/consciousness-research-directory/concept-and-logic-tag-guide
+:FIRESTORE_PATH: ic_public/root/byPath/consciousness~consciousness-research-directory~concept-and-logic-tag-guide
 :SYNC_HASH: 077a1c15ba54a502
 :SYNC_SOURCE: notion
 :END:

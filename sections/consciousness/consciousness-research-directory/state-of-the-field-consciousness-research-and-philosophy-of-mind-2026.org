@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-25 Wed 23:46]
 :PRIVATE_TWIN: 424a6574-40a5-81ae-91e4-c73938c91d58
 :PRIVATE_NOTION_ID: 424a657440a581ae91e4c73938c91d58
+:SLUG: state-of-the-field-consciousness-research-and-philosophy-of-mind-2026
+:URL_PATH: consciousness/consciousness-research-directory/state-of-the-field-consciousness-research-and-philosophy-of-mind-2026
+:ROAM_TITLE: IC/Consciousness/Consciousness Research Directory/State of the Field: Consciousness Research and Philosophy of Mind (2026)
+:SITE_URL: https://research.dan.credit/consciousness/consciousness-research-directory/state-of-the-field-consciousness-research-and-philosophy-of-mind-2026
+:FIRESTORE_PATH: ic_public/root/byPath/consciousness~consciousness-research-directory~state-of-the-field-consciousness-research-and-philosophy-of-mind-2026
 :SYNC_HASH: 02ef07cd4e1d8b5b
 :SYNC_SOURCE: notion
 :END:

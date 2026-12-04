@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581c7872defc230dababf
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: theories-of-consciousness
+:URL_PATH: taxonomy/tags/theories-of-consciousness
+:ROAM_TITLE: IC/taxonomy/Research Tags/Theories of Consciousness
+:SITE_URL: https://research.dan.credit/taxonomy/tags/theories-of-consciousness
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~theories-of-consciousness
 :SYNC_HASH: dbd8522e19bf0584
 :SYNC_SOURCE: notion
 :END:

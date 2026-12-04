@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-26 Thu 00:20]
 :PRIVATE_TWIN: 424a6574-40a5-8165-9d6c-e08bfa8564c3
 :PRIVATE_NOTION_ID: 424a657440a581659d6ce08bfa8564c3
+:SLUG: carol-gilligan-and-the-ethics-of-care
+:URL_PATH: ethics/carol-gilligan-and-the-ethics-of-care
+:ROAM_TITLE: IC/Ethics/Carol Gilligan and the Ethics of Care
+:SITE_URL: https://research.dan.credit/ethics/carol-gilligan-and-the-ethics-of-care
+:FIRESTORE_PATH: ic_public/root/byPath/ethics~carol-gilligan-and-the-ethics-of-care
 :SYNC_HASH: 8ba36a383b6f9fee
 :SYNC_SOURCE: notion
 :END:

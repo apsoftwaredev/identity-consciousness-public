@@ -7,6 +7,11 @@
 :LAST_UPDATE: [2026-11-25 Wed 23:46]
 :PRIVATE_TWIN: 424a6574-40a5-819c-b792-e5a2dcf8ee54
 :PRIVATE_NOTION_ID: 424a657440a5819cb792e5a2dcf8ee54
+:SLUG: reference-library-sep-iep-and-philpapers-entries
+:URL_PATH: consciousness/consciousness-research-directory/reference-library-sep-iep-and-philpapers-entries
+:ROAM_TITLE: IC/Consciousness/Consciousness Research Directory/Reference Library: SEP, IEP and PhilPapers Entries
+:SITE_URL: https://research.dan.credit/consciousness/consciousness-research-directory/reference-library-sep-iep-and-philpapers-entries
+:FIRESTORE_PATH: ic_public/root/byPath/consciousness~consciousness-research-directory~reference-library-sep-iep-and-philpapers-entries
 :SYNC_HASH: cddc697e611404c4
 :SYNC_SOURCE: notion
 :END:

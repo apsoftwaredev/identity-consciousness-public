@@ -4,6 +4,11 @@
 :NOTION_URL: https://app.notion.com/p/424a657440a581ca8648c4fa55472562
 :VISIBILITY: public
 :TAXONOMY: Tag
+:SLUG: ethics-of-care
+:URL_PATH: taxonomy/tags/ethics-of-care
+:ROAM_TITLE: IC/taxonomy/Research Tags/Ethics of Care
+:SITE_URL: https://research.dan.credit/taxonomy/tags/ethics-of-care
+:FIRESTORE_PATH: ic_public/root/byPath/taxonomy~tags~ethics-of-care
 :SYNC_HASH: 1da72b8f598cba25
 :SYNC_SOURCE: notion
 :END:
